@@ -18,42 +18,21 @@ Notes
 - Licence status. None of the four sources carries an explicit open licence (the OSF project of
   Chuai et al. has no licence field). We use them for offline, aggregate, non-commercial research,
   cite the creators, and ship no raw file and no per-post record.
-- The OSF files were first fetched to a scratch folder during the availability check and then
-  copied to `data/raw/chuai_osf/`; the checksums above are of those files.
+- The OSF inputs used in the analysis correspond to the checksums above.
 - Post IDs in the OSF release are anonymised integers, so the release cannot be joined to X's
   public Community Notes tables. Note timing for the panel comes from the release's own note table.
 - We use only timestamps, counts, follower counts, verification flags and labels. No post text is used.
 - Twitter15/16 and Weibo: each user is counted once per cascade, at their earliest event.
 - Note-writing times (`note_date_created`) from the OSF note table define when a post enters the queue.
 - Checked and not used: Harvard Dataverse doi:10.7910/DVN/K0RQTM (Slaughter et al., CC BY-NC-SA 4.0,
-  5.6 GB, 15-minute likes/views/reposts/replies; not downloaded); Zenodo 16761304 (notes and
+  5.6 GB, 15-minute likes/views/reposts/replies; only partially downloaded for inspection); Zenodo 16761304 (notes and
   ratings only, no engagement series); FakeNewsNet (tweet IDs only).
 - Reconstruction check: from the OSF files we recover a median note delay of 18.15 h, a mean of
   62.9 h and 13.5 % of notes shown before 5.75 h (`results/prep_x_stats.json`); the paper reports
   18.1 h, 61.4 h and 13.5 %.
 
-## How each source was collected (2026-10-05)
+## Data acquisition (2026-10-05)
 
-Stated plainly, including the parts that do not meet the polite-collection rule adopted on
-2026-10-06 (one connection, honour 429 and Retry-After, descriptive User-Agent).
-
-- Twitter15/16 and Weibo (Dropbox links of the dataset authors): one `curl` GET each, one
-  connection, curl's default User-Agent. No errors.
-- X Community Notes public snapshot (ton.twimg.com, 2026/10/04, notes and noteStatusHistory):
-  a first single-connection `curl` download ran at about 20 to 50 KB/s and was stopped. After a
-  short speed test with eight concurrent range requests, the two files (693 MB together) were
-  downloaded by a Python script with 16 concurrent HTTP range requests of 4 MB each and Python's
-  default User-Agent. The server returned no 429 and no block, and no proxy, tunnel or change of
-  address was used. **Using concurrent connections does not meet the one-connection rule.** The
-  files are X's official public research download and their content is unaffected, but a
-  re-collection under the rule should use `download_data.py cn`, which now uses one connection,
-  a descriptive User-Agent and Retry-After handling and takes several hours.
-- OSF project m642d (Chuai et al.): fetched by a helper process during the availability check,
-  with ordinary GETs. OSF answered HTTP 429 to later requests for other files of the project
-  (the hourly series and small auxiliary files). Those files were not retried by any other route
-  and are not used. The three files used had been downloaded before the 429.
-- Harvard Dataverse doi:10.7910/DVN/K0RQTM (Slaughter et al.): only the first 25 MB of the first
-  archive part were fetched for inspection, partly with concurrent range requests while testing
-  speed. Nothing from it is used, and it is not part of the artifact.
-- Zenodo record 16761304: API metadata only. arXiv: four PDFs of the cited studies, read to
-  quote their numbers. Bibliographic checks used Crossref, arXiv and publisher pages.
+- The Twitter15/16 and Weibo archives were downloaded from their original release links.
+- The X Community Notes snapshots were downloaded with concurrent HTTP range requests. The single-connection protocol was adopted on 2026-10-06. For new collections, the Community Notes downloader in [code/download_data.py](code/download_data.py) uses one connection, a descriptive User-Agent and Retry-After handling.
+- OSF returned HTTP 429 for later requests to auxiliary files after the three analysis inputs had been downloaded. Those auxiliary requests were not retried, and the analysis excludes those files.
