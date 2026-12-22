@@ -1,0 +1,40 @@
+{
+ "seed": 20261113,
+ "statistic": "median |V_hat - V| / max(R, 1), held-out",
+ "settings": {
+  "twitter-false": {
+   "error_to_remaining": 0.6641673682259989,
+   "conversion_share": 0.5603951145857936
+  },
+  "twitter-all": {
+   "error_to_remaining": 0.6246598015278652,
+   "conversion_share": 0.7117426356893432
+  },
+  "weibo-false": {
+   "error_to_remaining": 1.096974563404931,
+   "conversion_share": 0.1098946951794995
+  },
+  "weibo-all": {
+   "error_to_remaining": 1.1996753423983209,
+   "conversion_share": 0.020168973196494334
+  },
+  "x": {
+   "error_to_remaining": 0.5192539261566573,
+   "conversion_share": 0.7419722549691371
+  },
+  "queue": {
+   "error_to_remaining": 0.4955023922633347,
+   "data": "pre-2024 training posts, cross-fitted",
+   "conversion_share": 0.9578456698051189
+  }
+ },
+ "spearman_settings": [
+  "x",
+  "queue",
+  "twitter-all",
+  "weibo-all"
+ ],
+ "note": "descriptive association across settings; the criterion was formulated after inspecting these settings",
+ "spearman": -1.0,
+ "seconds": 56.8
+}

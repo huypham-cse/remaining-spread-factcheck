@@ -1,0 +1,21 @@
+{
+  "attempt1": "Relative runpy __file__ failed provenance bind after private baseline saved; no fit and no aggregate result promoted. Preserved unreceipted cache, reran absolute script path.",
+  "same_source_both_preparation_attempts": true,
+  "all_baseline_arrays_exact_equal": {
+    "row": true,
+    "k": true,
+    "a": true,
+    "pi": true,
+    "fold": true,
+    "ids": true,
+    "created": true,
+    "x": true,
+    "rscore": true,
+    "velocity": true,
+    "region": true
+  },
+  "timing_source_snapshot_sha256": "a8e48697a29c5d5ba4aa1e5184e810756e3e18c9eb332adde84d07445acf9115",
+  "current_source_sha256": "c96c51eae6f3cfa026ceca051bc612dcc546c195dc396c49fef5df8bb21f860d",
+  "prepare_peak_working_set_bytes": 392167424,
+  "effect_fit_performed": false
+}

@@ -1,0 +1,110 @@
+{
+  "source_input_hashes": {
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_queue_stress_v5.py": "7cdc0e004c3d0ac06e67d42e2ad38d3164156cd4e8e516fe01567df7b4b212b1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_research_queue_stress_v5.py": "27e1a776ef3732418341ad44f3a9176e12f50872b4c2c6c7bd0593c2db2bee67",
+    "revision-work\\EXECUTION-v5\\STRESS-PROTOCOL.md": "b0940f5ee337f85472ae5b11e12e363f60bda1323e7c387771cd51863f6b6d19",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_queue_v2.py": "fd93a26ac9ede4142d22c6d9410fac90b40301e83e9a4a142153d7eb4c966997",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\rerun-20261011\\x_noted_cf_rerun.npz": "338ebb84af503b3bb7fe44b757ea98daccfaadcff81f1637a726c8e301dbb170",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\cache_binding.json": "6fb4d7e5bf67cfb7c1a30e30a95d079a6525a786d6abce0e40971cb5c4b07c82",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\tuning.json": "e71eac849450ca79a61e4699abbcc2d482f975b2a4ac1baed0a097931404c422",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\population.json": "be7906d769d5e84f7f73a1284ae43b79fbc67d50e6a2388234b035a4ddce41f5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\reproduction.json": "0b5fb662c7bd9c8c646178b7054e0a6558d872fa6c0c1015bbe3559e6b51abca",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue-r2\\run_manifest.json": "520d389d95ebf10cb2911f9020fa53db25ad849b6d4a05453c06f9e9520a7dcb",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed0_corrected.npz": "1988eefe65768cc8e5d8542c395d14f656bd32f5f4edc6e1dd2e2912842f2dda",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed1_corrected.npz": "3083fc1339513b84f419edfec98eb13cad0b0dc91f057e7cfdcdef5219684bea",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed2_corrected.npz": "c2d2a6b9cb167323c974e0fb1009216398e5c4a1f3d0abedc396cb333d41b526",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed0.joblib": "74b00ada6217a727ca2733edfe32dbb07d38e28d76cdbc2613635311b240ffa4",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed1.joblib": "6ba24f91233e4b2e324a6316841c16fd0dba3b8f095b12b08185d445a5a752ed",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed2.joblib": "9db644aea5ab013d658313c353893310437249db85141052b5b2c1b45985bc9b"
+  },
+  "scenario": "NEW midrank follower stress; not old archive repair",
+  "assignment": {
+    "encoding": "sorted ID string TAB float64.hex newline",
+    "new_midrank_id_rho_sha256": "4df2289bbb8ced708ddcc65402a36adf6b24ead5446819fadd568357b45f3ef7",
+    "original_nested_argsort_id_rho_sha256": "b1ec0701531707adb8073e4465b8381b9c145780df59f1d2dc2ae17c9833f78a",
+    "n_changed_effect_assignments": 88868,
+    "maximum_absolute_effect_change": 0.0025300110000478493,
+    "effect_min": 0.1011119613563537,
+    "effect_max": 0.5999641302788272,
+    "effect_mean": 0.3499999999999999
+  },
+  "capacity_grid": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "lag_h": 0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "policies": [
+    "random",
+    "fifo",
+    "fifo_stale",
+    "newest_flag",
+    "followers",
+    "size_so_far",
+    "pred_virality",
+    "pred_virality_pois_minus_N",
+    "velocity",
+    "hawkes",
+    "hoarc",
+    "pred_remaining",
+    "pred_remaining_x_rho",
+    "greedy_oracle"
+  ],
+  "static_seed_convention": "original static policies seed0 only; allfive learned rules seeds0/1/2; observed-note comparator seed0",
+  "greedy_credit": "ceil(age)+lag",
+  "observed_credit": "original k_display+1",
+  "rho_formula": ".60-.50*((rankdata(f,method=average)-.5)/n)",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threads": 1,
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ]
+  },
+  "no_models_fit": true,
+  "no_score_tables_created_or_duplicated": true,
+  "original_archive_failed_checks_retained": 50,
+  "archive_promotion_gate_remains_failed": true
+}

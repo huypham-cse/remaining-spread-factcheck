@@ -1,0 +1,122 @@
+{
+ "seed": 20261112,
+ "n_draws": 20,
+ "budget": 0.1,
+ "cells": {
+  "twitter-C0-false": {
+   "target_gap": 0.12355869980141296,
+   "conversion": 0.07076360436372428,
+   "true_share": 0.2588273590416735,
+   "observable_share": 0.20580297924019986,
+   "conversion_fraction": 0.5727124393301123
+  },
+  "twitter-C0-all": {
+   "target_gap": 0.2261608097944076,
+   "conversion": 0.16152746260139297,
+   "true_share": 0.21563389687009044,
+   "observable_share": 0.16834519042993176,
+   "conversion_fraction": 0.7142150876990145
+  },
+  "twitter-C1-false": {
+   "target_gap": 0.12160838217223109,
+   "conversion": 0.0704805205377486,
+   "true_share": 0.2826825493381792,
+   "observable_share": 0.2527636123584337,
+   "conversion_fraction": 0.579569592809225
+  },
+  "twitter-C1-all": {
+   "target_gap": 0.20141000315514623,
+   "conversion": 0.14956038707237754,
+   "true_share": 0.2452916247665565,
+   "observable_share": 0.20779074169699535,
+   "conversion_fraction": 0.7425668275133837
+  },
+  "twitter-C2-false": {
+   "target_gap": 0.16277116244190745,
+   "conversion": 0.08109067144565792,
+   "true_share": 0.12492318914259189,
+   "observable_share": 0.07230594955975353,
+   "conversion_fraction": 0.498188193959719
+  },
+  "twitter-C2-all": {
+   "target_gap": 0.235380770993301,
+   "conversion": 0.16370305408402652,
+   "true_share": 0.10950558716831875,
+   "observable_share": 0.0602352121165826,
+   "conversion_fraction": 0.6954818500814817
+  },
+  "twitter-C4-false": {
+   "target_gap": 0.08070986532379877,
+   "conversion": 0.049379537688039384,
+   "true_share": 0.3870901105707308,
+   "observable_share": 0.33513627677170077,
+   "conversion_fraction": 0.6118153894810048
+  },
+  "twitter-C4-all": {
+   "target_gap": 0.16101241486480472,
+   "conversion": 0.11582247211729998,
+   "true_share": 0.3342147352291461,
+   "observable_share": 0.2832626308817688,
+   "conversion_fraction": 0.7193387678493686
+  },
+  "weibo-C0-false": {
+   "target_gap": 0.09791285666770153,
+   "conversion": 0.005663827291594703,
+   "true_share": 0.33562798998497023,
+   "observable_share": 0.16776221930459512,
+   "conversion_fraction": 0.057845593360805574
+  },
+  "weibo-C0-all": {
+   "target_gap": 0.11253056681469534,
+   "conversion": 0.0037575067480507653,
+   "true_share": 0.2440116003806375,
+   "observable_share": 0.10975005195790888,
+   "conversion_fraction": 0.0333909874837676
+  },
+  "weibo-C1-false": {
+   "target_gap": 0.05313830053368764,
+   "conversion": -0.03394060314532534,
+   "true_share": 0.4506702902128413,
+   "observable_share": 0.2695693303330303,
+   "conversion_fraction": -0.6387220292039317
+  },
+  "weibo-C1-all": {
+   "target_gap": 0.08277490374713306,
+   "conversion": -0.013625735978265408,
+   "true_share": 0.32496701624148516,
+   "observable_share": 0.18760472073008078,
+   "conversion_fraction": -0.16461192174732478
+  },
+  "weibo-C2-false": {
+   "target_gap": 0.0841900524382099,
+   "conversion": -0.013755549414027391,
+   "true_share": 0.36409595728093447,
+   "observable_share": 0.18763036104100267,
+   "conversion_fraction": -0.1633868731002761
+  },
+  "weibo-C2-all": {
+   "target_gap": 0.09829134288852963,
+   "conversion": -0.008133731958330942,
+   "true_share": 0.2676564935268705,
+   "observable_share": 0.1271709187055426,
+   "conversion_fraction": -0.08275125478298995
+  },
+  "weibo-C4-false": {
+   "target_gap": 0.06906178335827126,
+   "conversion": -0.02446594629127293,
+   "true_share": 0.48139525867213023,
+   "observable_share": 0.3086660833103667,
+   "conversion_fraction": -0.35426172191863536
+  },
+  "weibo-C4-all": {
+   "target_gap": 0.08006434636826187,
+   "conversion": -0.006267523475746872,
+   "true_share": 0.3661239978186785,
+   "observable_share": 0.21217487435107193,
+   "conversion_fraction": -0.0782810796570915
+  }
+ },
+ "spearman_true_share_vs_conversion_fraction": -0.5470588235294118,
+ "spearman_observable_share_vs_conversion_fraction": -0.0411764705882353,
+ "seconds": 758.6
+}

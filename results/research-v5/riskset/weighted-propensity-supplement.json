@@ -1,0 +1,346 @@
+{
+  "scope": "HT-weighted risk-set propensity distribution estimates and reliability; no outcome fit",
+  "quantile_levels": [
+    0,
+    0.01,
+    0.1,
+    0.5,
+    0.9,
+    0.99,
+    1
+  ],
+  "regions": {
+    "overall": {
+      "e1_HT_quantiles": [
+        7.275633986719511e-06,
+        1.1966116238964789e-05,
+        0.0001864237679933582,
+        0.0006129413534025956,
+        0.0033871253462917656,
+        0.016822002325035595,
+        0.5822054164046203
+      ],
+      "e1_A1_quantiles": [
+        0.00010569154274849296,
+        0.0002653590187828499,
+        0.0006970993334815981,
+        0.004356310833018578,
+        0.02758545617495565,
+        0.1258792503701244,
+        0.5822054164046203
+      ],
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.0001,
+          "sample_n": 9201,
+          "HT_mass": 460050.0,
+          "A1_cases": 0,
+          "weighted_predicted": 2.5167774246241997e-05,
+          "weighted_observed": 0.0
+        },
+        {
+          "lower": 0.0001,
+          "upper": 0.0005,
+          "sample_n": 57300,
+          "HT_mass": 2831925.0,
+          "A1_cases": 675,
+          "weighted_predicted": 0.00031453879735886134,
+          "weighted_observed": 0.00023835376996212822
+        },
+        {
+          "lower": 0.0005,
+          "upper": 0.001,
+          "sample_n": 38454,
+          "HT_mass": 1859686.0,
+          "A1_cases": 1286,
+          "weighted_predicted": 0.0007126965375122147,
+          "weighted_observed": 0.0006915145890220177
+        },
+        {
+          "lower": 0.001,
+          "upper": 0.002,
+          "sample_n": 26701,
+          "HT_mass": 1249496.0,
+          "A1_cases": 1746,
+          "weighted_predicted": 0.001397253252789808,
+          "weighted_observed": 0.001397363416929706
+        },
+        {
+          "lower": 0.002,
+          "upper": 0.005,
+          "sample_n": 19757,
+          "HT_mass": 855452.0,
+          "A1_cases": 2702,
+          "weighted_predicted": 0.0030816661371784256,
+          "weighted_observed": 0.003158564127502186
+        },
+        {
+          "lower": 0.005,
+          "upper": 0.01,
+          "sample_n": 8418,
+          "HT_mass": 313933.0,
+          "A1_cases": 2183,
+          "weighted_predicted": 0.006892120381772975,
+          "weighted_observed": 0.006953713053422227
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.02,
+          "sample_n": 4106,
+          "HT_mass": 122931.0,
+          "A1_cases": 1681,
+          "weighted_predicted": 0.013603357977611006,
+          "weighted_observed": 0.013674337636560346
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.05,
+          "sample_n": 2086,
+          "HT_mass": 47215.0,
+          "A1_cases": 1165,
+          "weighted_predicted": 0.028498589064368196,
+          "weighted_observed": 0.02467436196124113
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.1,
+          "sample_n": 490,
+          "HT_mass": 7546.0,
+          "A1_cases": 346,
+          "weighted_predicted": 0.06627111633983272,
+          "weighted_observed": 0.04585210707659687
+        },
+        {
+          "lower": 0.1,
+          "upper": 1.0,
+          "sample_n": 224,
+          "HT_mass": 2331.0,
+          "A1_cases": 181,
+          "weighted_predicted": 0.16074223200455096,
+          "weighted_observed": 0.07764907764907765
+        }
+      ]
+    },
+    "R_only": {
+      "e1_HT_quantiles": [
+        9.392387380416159e-06,
+        1.2086663493177933e-05,
+        0.0001674134814677551,
+        0.001435370617084266,
+        0.007816736565681548,
+        0.03432633545229417,
+        0.2099736187448062
+      ],
+      "e1_A1_quantiles": [
+        0.0001711950077017822,
+        0.0006663623025522194,
+        0.00220273634494683,
+        0.009045274946917219,
+        0.03692029009000997,
+        0.18088548453993766,
+        0.2099736187448062
+      ],
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.0001,
+          "sample_n": 141,
+          "HT_mass": 7050.0,
+          "A1_cases": 0,
+          "weighted_predicted": 2.068822009868864e-05,
+          "weighted_observed": 0.0
+        },
+        {
+          "lower": 0.0001,
+          "upper": 0.0005,
+          "sample_n": 203,
+          "HT_mass": 10052.0,
+          "A1_cases": 2,
+          "weighted_predicted": 0.0003193861758133159,
+          "weighted_observed": 0.00019896538002387584
+        },
+        {
+          "lower": 0.0005,
+          "upper": 0.001,
+          "sample_n": 283,
+          "HT_mass": 13856.0,
+          "A1_cases": 6,
+          "weighted_predicted": 0.0007373540359415798,
+          "weighted_observed": 0.0004330254041570439
+        },
+        {
+          "lower": 0.001,
+          "upper": 0.002,
+          "sample_n": 338,
+          "HT_mass": 16018.0,
+          "A1_cases": 18,
+          "weighted_predicted": 0.001430431799641223,
+          "weighted_observed": 0.0011237357972281184
+        },
+        {
+          "lower": 0.002,
+          "upper": 0.005,
+          "sample_n": 416,
+          "HT_mass": 18105.0,
+          "A1_cases": 55,
+          "weighted_predicted": 0.003132563652716876,
+          "weighted_observed": 0.0030378348522507597
+        },
+        {
+          "lower": 0.005,
+          "upper": 0.01,
+          "sample_n": 252,
+          "HT_mass": 8827.0,
+          "A1_cases": 77,
+          "weighted_predicted": 0.00682233716393616,
+          "weighted_observed": 0.008723235527359239
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.02,
+          "sample_n": 150,
+          "HT_mass": 4119.0,
+          "A1_cases": 69,
+          "weighted_predicted": 0.013832668740623765,
+          "weighted_observed": 0.016751638747268753
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.05,
+          "sample_n": 80,
+          "HT_mass": 1452.0,
+          "A1_cases": 52,
+          "weighted_predicted": 0.029741472470260117,
+          "weighted_observed": 0.03581267217630854
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.1,
+          "sample_n": 14,
+          "HT_mass": 308.0,
+          "A1_cases": 8,
+          "weighted_predicted": 0.06827038120844751,
+          "weighted_observed": 0.025974025974025976
+        },
+        {
+          "lower": 0.1,
+          "upper": 1.0,
+          "sample_n": 8,
+          "HT_mass": 57.0,
+          "A1_cases": 7,
+          "weighted_predicted": 0.1794497613143716,
+          "weighted_observed": 0.12280701754385964
+        }
+      ]
+    },
+    "velocity_only": {
+      "e1_HT_quantiles": [
+        1.0917254387693474e-05,
+        1.470422377209584e-05,
+        0.00013335970805350281,
+        0.0005332120741525281,
+        0.002671970313777258,
+        0.011161928917090233,
+        0.07385561045985438
+      ],
+      "e1_A1_quantiles": [
+        0.0002694812455994438,
+        0.0002694812455994438,
+        0.000515437982319043,
+        0.0032451038893817224,
+        0.012816923484126126,
+        0.07385561045985438,
+        0.07385561045985438
+      ],
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.0001,
+          "sample_n": 84,
+          "HT_mass": 4200.0,
+          "A1_cases": 0,
+          "weighted_predicted": 4.368674922113896e-05,
+          "weighted_observed": 0.0
+        },
+        {
+          "lower": 0.0001,
+          "upper": 0.0005,
+          "sample_n": 667,
+          "HT_mass": 33007.0,
+          "A1_cases": 7,
+          "weighted_predicted": 0.0002818127334511372,
+          "weighted_observed": 0.00021207622625503682
+        },
+        {
+          "lower": 0.0005,
+          "upper": 0.001,
+          "sample_n": 359,
+          "HT_mass": 17411.0,
+          "A1_cases": 11,
+          "weighted_predicted": 0.0007167626588707436,
+          "weighted_observed": 0.0006317845040491643
+        },
+        {
+          "lower": 0.001,
+          "upper": 0.002,
+          "sample_n": 236,
+          "HT_mass": 11310.0,
+          "A1_cases": 10,
+          "weighted_predicted": 0.0013733976026517323,
+          "weighted_observed": 0.0008841732979664014
+        },
+        {
+          "lower": 0.002,
+          "upper": 0.005,
+          "sample_n": 159,
+          "HT_mass": 7117.0,
+          "A1_cases": 17,
+          "weighted_predicted": 0.0029915988435705847,
+          "weighted_observed": 0.00238864690178446
+        },
+        {
+          "lower": 0.005,
+          "upper": 0.01,
+          "sample_n": 72,
+          "HT_mass": 2767.0,
+          "A1_cases": 17,
+          "weighted_predicted": 0.006595120678111023,
+          "weighted_observed": 0.006143838091796169
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.02,
+          "sample_n": 23,
+          "HT_mass": 611.0,
+          "A1_cases": 11,
+          "weighted_predicted": 0.013870780680539527,
+          "weighted_observed": 0.01800327332242226
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.05,
+          "sample_n": 6,
+          "HT_mass": 251.0,
+          "A1_cases": 1,
+          "weighted_predicted": 0.023983745286634692,
+          "weighted_observed": 0.00398406374501992
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.1,
+          "sample_n": 2,
+          "HT_mass": 2.0,
+          "A1_cases": 2,
+          "weighted_predicted": 0.06488035683915944,
+          "weighted_observed": 1.0
+        }
+      ]
+    }
+  },
+  "private_inputs": {
+    "work\\research-v5\\riskset\\baseline_sample.npz": "777032fb359cf3110835cd4604dd8bb30aca1d07d40aefc124d478f495603482",
+    "work\\research-v5\\riskset\\oof_propensity.npz": "a0967a2da170e56632c35815329ac8551e526597123712f1ee675a086e33f590"
+  },
+  "algorithm": "Inverse weighted empirical CDF quantiles; fixed propensity bins; HT1/pi means; all A1 cases retained."
+}

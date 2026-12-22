@@ -1,0 +1,87 @@
+{
+ "seed": 20261115,
+ "draws": 2,
+ "grid_size": 36,
+ "selection": "inner 80/20 split of fold-0 training rows, validation MSE on own log1p target",
+ "chosen": [
+  {
+   "R": {
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 200
+   },
+   "V": {
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 200
+   },
+   "R2": {
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 20
+   },
+   "V2": {
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 200
+   }
+  },
+  {
+   "R": {
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 200
+   },
+   "V": {
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 200
+   },
+   "R2": {
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 20
+   },
+   "V2": {
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 200
+   }
+  }
+ ],
+ "values": {
+  "0.02": {
+   "R": 0.890894027961457,
+   "V": 0.7170995879305264,
+   "R2": 0.8742660722345426,
+   "V2": 0.7910038433595351,
+   "conv": 0.8402272406719931,
+   "velocity": 0.866817160404431
+  },
+  "0.05": {
+   "R": 0.9059299147622408,
+   "V": 0.7694716856295172,
+   "R2": 0.8965895706151015,
+   "V2": 0.8095510143472959,
+   "conv": 0.8760944941522276,
+   "velocity": 0.8876679026058835
+  },
+  "0.1": {
+   "R": 0.9297541480232305,
+   "V": 0.8232557344619278,
+   "R2": 0.9223190289128893,
+   "V2": 0.8498461886111319,
+   "conv": 0.9079681376016842,
+   "velocity": 0.9104238383232304
+  },
+  "0.2": {
+   "R": 0.9618500414449281,
+   "V": 0.8987278517131029,
+   "R2": 0.9593391252339266,
+   "V2": 0.9127370497592253,
+   "conv": 0.9434771550129251,
+   "velocity": 0.9503398524642648
+  }
+ },
+ "seconds": 1025.6
+}

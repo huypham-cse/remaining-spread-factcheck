@@ -1,0 +1,20 @@
+{
+  "treated": {
+    "n": 26523,
+    "rho": 0.5069701453441477,
+    "archived_rho": 0.5069701502045443,
+    "absolute_rho_difference": 4.860396529693389e-09,
+    "paired_top10": 45.81428634726617,
+    "archived_paired_top10": 45.81428634726656,
+    "passed": true
+  },
+  "placebo": {
+    "n": 26523,
+    "rho": -0.013404934979374339,
+    "archived_rho": -0.013404895544581769,
+    "absolute_rho_difference": 3.943479257029203e-08,
+    "paired_top10": -6.567683915244997,
+    "archived_paired_top10": -6.567683915244954,
+    "passed": true
+  }
+}

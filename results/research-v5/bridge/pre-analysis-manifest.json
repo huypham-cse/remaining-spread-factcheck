@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_bridge_v5.py": "522fc484ebc42bedaaed71d9be1c5261fd8f351fd908f94610ab559c00f1fed2",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\revision-20261105\\joint_pairs.npz": "890f59b33789b5c2e140011900de9b7df9eaeb46902d4f5c3b41cf6a9ac53858",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\revision-20261105\\joint_diagnostics.json": "e7252b2f8062dfb331a04a6d90bc73d823c8221feb9a1d16d89877fb232c1855",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\research-v5\\recovery\\20261130\\models.pkl": "1d807fe562245d720636411951471c613e3c4a92e6001a07dd0c5f0f1b14a046",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\recovery\\20261130\\roles-before-fit.json": "4ad60ea9c6e3b1168556d1c24f59bfa6f3db54e9cc90012020fe5ea6b92ae4f6",
+    "<WORKSPACE>\\revision-work\\EXECUTION-v5\\BRIDGE-PROTOCOL.md": "38de2d3db9031a6effe87d6766d1dbeaf6be85ff7fdf93a2757157878b5c8372",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_recovery_v5.py": "ae740bb3935095d8f842464850f62eb87853ee049cf8006caa742b678c25934a",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\revision_joint.py": "4860306564c0526caecfaafe947837a7960457eb551353c80ea7f654cf48af71",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_v2.py": "a47852cb968975f193eac5144beabaf0ab4dde279c4f8d18c5699b9fe58cb84a"
+  },
+  "scope": "Retrospective mechanical comparison, no fits/causal identification/promotion",
+  "split_seed": 20261130,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "draws": 2000,
+  "draw_seed": 20261201,
+  "threads": 1
+}

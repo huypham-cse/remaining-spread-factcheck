@@ -1,0 +1,55 @@
+{
+  "source_url": "https://dataverse.harvard.edu/api/access/datafile/12126210",
+  "source_sha256": "9985d559a02e5e6dc98a2860acec36e02f5f596a0aa4494b2ddd0016ae6b28ec",
+  "prefix_sha256": "ece9cea690a05d8120d4b230ddf1898fcb18873e079be6dbdce753721b8eab57",
+  "prefix_bytes": 67108864,
+  "limits": {
+    "new_compressed_bytes": 536870912,
+    "wall_seconds": 150,
+    "extracted_member_bytes": 268435456
+  },
+  "free_bytes_before": 6979624960,
+  "members": [
+    {
+      "name": "data",
+      "bytes": 0
+    },
+    {
+      "name": "data/tweet_metadata.parquet",
+      "bytes": 24394080
+    },
+    {
+      "name": "data/README.md",
+      "bytes": 787
+    },
+    {
+      "name": "data/cn_effect_output",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20/final_treatment_effects.parquet",
+      "bytes": 194909708
+    }
+  ],
+  "selected": [],
+  "full_archive_checksum_verified": false,
+  "bulk_archive_stored": false,
+  "single_connection": true,
+  "http_status": 206,
+  "content_range": "bytes 67108864-603979775/2097152000",
+  "redirect_host": "dvn-cloud-iqss.s3.amazonaws.com",
+  "status": "bounded_stop_or_error",
+  "error": "Capped('wall_seconds')",
+  "new_compressed_bytes_read": 19210240,
+  "new_compressed_stream_sha256": "0949bab97ef852c1f4429e1f95ed2a2d852e125bfa9c87ef367094f5a08e3f85",
+  "wall_seconds": 150.06299999996554,
+  "interpretation": "Complete selected member checksum only; archive transport and published full archive MD5 remain unverified. Cached estimated effects are not causal ground truth."
+}

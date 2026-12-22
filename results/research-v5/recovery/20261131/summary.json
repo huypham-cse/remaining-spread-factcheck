@@ -1,0 +1,27 @@
+{
+  "seed": 20261131,
+  "binding": "072f0f841620b0d220558174cefd5632cb98272b81c23f7b6c4172fd96b33541",
+  "matching_Q_n": 16818,
+  "matching_E_n": 16818,
+  "whole_E_orthogonal_n": 16818,
+  "Q_RMSE_order_no_selection": [
+    "log_gbm",
+    "poisson",
+    "plain",
+    "linear"
+  ],
+  "E_RMSE_order_no_selection": [
+    "log_gbm",
+    "poisson",
+    "plain",
+    "linear"
+  ],
+  "families_all_retained": [
+    "plain",
+    "log_gbm",
+    "linear",
+    "poisson"
+  ],
+  "all_scenarios_bias_identity_checked": true,
+  "scope": "retrospective role-split sensitivity; no real-note causal or nominal-CI claim"
+}

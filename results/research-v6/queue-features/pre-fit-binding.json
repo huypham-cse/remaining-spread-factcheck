@@ -1,0 +1,393 @@
+{
+  "sources_inputs": {
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_queue_features_v6.py": "38721a38b623520227ad7c5e66291aed435ac0184ab3c74a108cd15fdebdf2b3",
+    "revision-work\\EXECUTION-v6\\QUEUE-PROTOCOL.md": "861918cc271269d03ffeb3b41814e2dafc766df1611fdfb2ce1c15a36a7a3e59",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_research_queue_features_v6.py": "69f00c5767c6b51749be15f3314c36d61265ca37672971a621519759b31bdecf",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_queue_v2.py": "fd93a26ac9ede4142d22c6d9410fac90b40301e83e9a4a142153d7eb4c966997",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_recovery_v5.py": "ae740bb3935095d8f842464850f62eb87853ee049cf8006caa742b678c25934a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_queue_stress_v5.py": "7cdc0e004c3d0ac06e67d42e2ad38d3164156cd4e8e516fe01567df7b4b212b1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\rerun-20261011\\x_noted_cf_rerun.npz": "338ebb84af503b3bb7fe44b757ea98daccfaadcff81f1637a726c8e301dbb170",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\cache_binding.json": "6fb4d7e5bf67cfb7c1a30e30a95d079a6525a786d6abce0e40971cb5c4b07c82",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\population.json": "be7906d769d5e84f7f73a1284ae43b79fbc67d50e6a2388234b035a4ddce41f5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\tuning.json": "e71eac849450ca79a61e4699abbcc2d482f975b2a4ac1baed0a097931404c422",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\reproduction.json": "0b5fb662c7bd9c8c646178b7054e0a6558d872fa6c0c1015bbe3559e6b51abca",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\manifest.json": "861f1530bc98219e598272cb5098bc9a85c9268691c4f39fc69474f9765eea77",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed0.joblib": "74b00ada6217a727ca2733edfe32dbb07d38e28d76cdbc2613635311b240ffa4",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed0_corrected.npz": "1988eefe65768cc8e5d8542c395d14f656bd32f5f4edc6e1dd2e2912842f2dda",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.02_l0.json": "8ca5f00b0f1e0ef4442aeb7d489b07b0683bb901fc0fc67e246310f70a8cccfb",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.02_l0.json": "8359fefac17f9b6eaa947f03e45036175b4bb24d692f8f041d183a24699b38c6",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.05_l0.json": "414c8e952e95dae4d335cea35a23bddb1b0eb2cdb1080bfd61f040372064381b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.05_l0.json": "6767685ca714eb94b8167c341a4cd2c2b92d4c810f98bd7fa587964d356affa1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l0.json": "712a52ab3ed9d24941d93cf182f43309750e9cf7e21a38ea8db02c3fd34a9c12",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l0.json": "30485f6a1ae19fbba612acd488611317bbf59f7e82a28312a78233c4e6ee0541",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.15_l0.json": "7ff2a03cd197a1a00c648663b5506ce9ca96216d237414c183fd5888404cdb23",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.15_l0.json": "d4b411f2a778231e193d7ae0fa82cca94398e6f36fa35853f13915cd9c76fc32",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.2_l0.json": "6e4591c44944dbc089aaa05a0c17487897d5aa888677686df1d269b6af82ce06",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.2_l0.json": "a7364b4ce8eabdc809bdb0d774d4f385199bd9be9127020e701ed3de136370f6",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.5_l0.json": "c23c78934ff34493f32a1c0a3d2079c4dd806ddbb84fccf388d6bab5687a0443",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.5_l0.json": "ebce9ae5e7679d01692d1044b2ad5076b40e25a6b84479cb6e045bc8e2e9d4c2",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l2.json": "f5c58d8bff51506e3e807fec202af4c4955dfc72f418218435c598035d9f7d20",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l2.json": "90be149ffe76a0727143c665c208b3c9a2a1fa684a4d0b4a16fb79fb65fee524",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l6.json": "a4b1582b13a263c06700f60779af1ca5a9db188c962f10c1a8ab1c13a7ee4c5d",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l6.json": "f5f54d71b5675248400d2b3736626f59c4bfcedbe95d6f7fe8f895251378964c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l7.json": "a3487fa24c166208c61719816c4f75e0013f02d0a5caa9a0b04e9640fbdb8544",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l7.json": "69be21031782722ed7958e0fb94e5332390f146abec9e322e846335356ad5f1d",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.15_l7.json": "f794ac8d179d63cf3317ed2bcde34ee72551327ab97a36c062d61a1362ee5a40",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.15_l7.json": "c84b5be2a53d9ad915fadc1cde851a9e55ebbfaf5c3b6581692709f6afe30348",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.02_l0.json": "cc3f95f5030086389f0eb7282575b380add0951d1b4afa06c6695d6ac677652a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.02_l0.json": "f286c108dbf1221460190ad1b32f36841cae81a91fe8e0f122342a52775852dd",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.05_l0.json": "46cc47cd45d83f37e318ad2e5be4eadb5d5977f7292657f9ebf74e9b34d77477",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.05_l0.json": "c3be2cc69601307a9225960ceefa64a6c6f8706b14df832a2b87419d253c990d",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.1_l0.json": "6df55bdb20efad2e7c958b58f8ac8ebecddd17c804d75242c51d12cf72eba108",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.1_l0.json": "fa656168ff9433fe29554c7d63610e0193940e95bacf70cdda4f70ddb68a6936",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.2_l0.json": "fe3b7b069a390d50c98c732beaffa811109443ed3c5cd6e3205d4235ace72cf3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.2_l0.json": "9a9b4dd62c6f339ae5efbe90452fef4e1786703d728016e65311e98039e45b54",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.5_l0.json": "6bcf1dbf139c263b14986f19eb1d8df87acf7301d803915ac241a82dbe0b7f0b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.5_l0.json": "e504f9d26ee725b3e91739d388fdc0afbc0ea311f32500281817bfdb5e7ca740",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.02_l0.json": "b7e74311ee17d130e6da0c4dcd878f9ed073a39c3a8de29aeab9878905fabf22",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.02_l0.json": "3688e3a12a21ca2d5f45029a0ca4c8ae9afaf50df3ff8c800bff925bced22fc1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.05_l0.json": "1f3942d7c5fbe94fbfb813d1ef1402359cec9fc3ca5e61e4b6ead65b6049b944",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.05_l0.json": "87e5bd94fae93c9177a474fe3d9f26829a10d003ff298bd1f2c9691666ad576f",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.1_l0.json": "a6e44897b1c6dcec9f9ad3cbdb7bb11c70d2cb9e9abc54335fe18fcf7c17c31e",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.1_l0.json": "39f09c7333ea1f1cfa8d10065a4a4b066b1c17becaa5606523fe4b304ee79ffd",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.2_l0.json": "3e87faf029a5ea010bdc0a253d6525a9e6431d2dc188e089e635dfeeeda03e81",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.2_l0.json": "3e1e7f6a4b48a84a5776c7961663add467cdee7084cbdba245208270c7fa55d7",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.5_l0.json": "606cb388c45e6c5a42f444c73e5b7f55858debc27fb32a3c8bf360188f488f81",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.5_l0.json": "8ef698296e49f7d88455b3dc520a91b6ad30912bb89006eae90ff9757b2e9530",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-0-capacity-0.02.json": "c58f4af602d83c4748216b83c88f501ab6ec65553d66256fa4fa80a46c306a11",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-0-capacity-0.05.json": "56366f4996aeb052a1c355c074d5511c94bb0dff14b3ec74079c48373bcf27df",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-0-capacity-0.1.json": "0b7d4f917519a1f7505cabd099946323aa5aeed5e3919110f7d3a83447878035",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-0-capacity-0.2.json": "b0a6af3eccae8c1dfbfb82d83a1f889cce2918ccd999e59f548b22f561b73065",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-0-capacity-0.5.json": "1153a7e67d83330d54297d7a3bd48a6b8c69f695600c1479302424de7e3e57e9",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed1.joblib": "6ba24f91233e4b2e324a6316841c16fd0dba3b8f095b12b08185d445a5a752ed",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed1_corrected.npz": "3083fc1339513b84f419edfec98eb13cad0b0dc91f057e7cfdcdef5219684bea",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.02_l0.json": "6669a70a98e2f70cab64654668551e14ae8c1b448c599afeb7373c3028dda4f1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.02_l0.json": "517b799d5b6dc31fa02add72cd85731e1ae74aa2efbcc912a9ce089cac588aa2",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.05_l0.json": "af8579e121125720d9f5e018c084673b44b0bdf0b3cb3aa5cd42d8ac51057d8c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.05_l0.json": "c465d74df49c1e8b745ca0447e66aad217e50eadda29aaa4ebba9441c1e0f7d5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l0.json": "c264bcb17b73de368e1475e4f974af0ce7dd77b828de591de8cd1d53c0cd575a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l0.json": "a8fcea8061cf4d6d0270dca759aa9d7535e0a46b0cf565b668479f5575c5081b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.15_l0.json": "a99726cd17c4007d91c28de3ad97961f03cef0cacc4e19d9b6f51bcc8e25a4c5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.15_l0.json": "103d43e573666aee621ccf7c757639f1a3adc19ac7336b5d97bbf8c749c9164a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.2_l0.json": "7280bdf6f4e749d707111ba5b4016cf3ab6122009efdac4f5e67128a1a60a41f",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.2_l0.json": "322cce90e73c44ae79cb45c0b494d2509a4ff97202e7386d042343bce8744e35",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.5_l0.json": "e0aa35433fe88f74e7ed9a241f0a4f2a614372db8930dfb755ac7fb71bf525fa",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.5_l0.json": "e3a2964202e68ef3a1da4ac47424f89cc64a6136058da42734d5b62100d3700b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l2.json": "586a53940ca8a22e563a0dd1d070644eb241aa25a7c6a68f380447acf1dcc454",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l2.json": "fbd26650073ed773b3420e17613f08da6bd861ee99999d46dac4006ef6577f65",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l6.json": "3e7789825ae10b5f778b7737f8e9480afed288033ab6c3debabf1c6d9ca48688",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l6.json": "73bd2b379b7b1900e8b044e628747df40c58f1804038b2ea5b3c2fcca7951af3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l7.json": "c3b1e43ecd5bd6bddaee13b3ea8c0f3b73582d4e23c7184d1d30be4ac8b7632e",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l7.json": "a97bbb813e5e4a496c4d6298a2c10d54fd14a5a5514969ba4039dc6321f0d2e9",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.15_l7.json": "731b8e433f62048cf884b7cf6ec2689906f97665e1734eea8d679c157425cd36",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.15_l7.json": "1f8088c43d97d59a17199a8f110ae7ad6a0d5f80a0e29f2fb0f617b0f5953f02",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.02_l0.json": "ee2fbaa1d6373cefcc672cc5540336f4d93d07242f8655e5605ce4a0c76415a2",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.02_l0.json": "e11a2055c640a10a2c5d6410ffe4eb0791549230e731f2d209292d7d148df16a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.05_l0.json": "64890ef838529855793989879ef5966423d058716819474ba6df3127efb68c8c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.05_l0.json": "2dc7ab23b464f0adb20704de92e75839d227ccab4713102dbb0f43d656db87b5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.1_l0.json": "161034885b2b90138237f59975bed61b28377ee266c78b4c79f7f7869d303c93",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.1_l0.json": "47d1128cb3d6610c7ea5de2171eeb78edc1c12c399689f31694ca0a29d4a3d80",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.2_l0.json": "0dfe8518272114b27ab106033fad9fe8fe433a72216163cdf6ac5a071e1a597a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.2_l0.json": "ec4bc5d01740fd12b93ae4c187910504e4318b0d38c086b10532e630271fad54",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.5_l0.json": "36b9295396b04eab81ba8df818c20e2991458adbb3415965eed045ffb4d392d0",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.5_l0.json": "c16c28552be8fc672523f8e433b6da82e4d06f38cad026019c09624026b622ee",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.02_l0.json": "d7e66a74132f76022c88a86ad77352ad3c9a4ee302c2efcad46cd342b065f096",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.02_l0.json": "8d1ceecea24f33a6453a6f3b6eb06ab15294554af73b3ed26b74544ca9156986",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.05_l0.json": "9e157ad613920358ed8b113f29966cc3f4f687f0c0e8046ac25168700a9b9a0e",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.05_l0.json": "cae7bcc07c8a3e7aae69cf7c76e794ddcf848531a818c18177bae79a9419bd37",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.1_l0.json": "6464e036b49470a2206f882a2335706b760393f1cd8bddb73baa2de9018721dc",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.1_l0.json": "0cf09b816c351e55f5156c24985515c157684f3a3dceae140dd5c659116af52d",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.2_l0.json": "fdbed8276210267de41ff9fce0048dc9c40194ebd8c168768c8b30a42506b89f",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.2_l0.json": "d14bd427371494f706a72f278cb4ca3e55b85e07df66b6117018daf86e9efc97",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.5_l0.json": "aa979625918a52566f7edd7e473c78d0f1e113a52db754d85f4f133213cad130",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.5_l0.json": "9699be7bd0dc33f59b7adca74244c2d9ea1d4ee1de635d4d3482e90024c196e6",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-1-capacity-0.02.json": "74abb6bc591ebe168f5d82d6f85e985e6ccb199b36bca2c7a4ba0dff79fa79ac",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-1-capacity-0.05.json": "54ad7ee6571e2bcc75117f989258a36ee55914f4e210683e83d4b669aa0ed30a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-1-capacity-0.1.json": "b0a76387b06860577d1628f17110c467c5da4ca99b5651b060a927d5aa44839a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-1-capacity-0.2.json": "04a77d037fd9cdcf53e5c8103b5554cb96481e36f5c155a7864a330944b6ff31",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-1-capacity-0.5.json": "5c8a631a29c932dfef6fb223a525e97bad3e4dad32fb67f5dbdac17cb46f7f5f",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\models_seed2.joblib": "9db644aea5ab013d658313c353893310437249db85141052b5b2c1b45985bc9b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed2_corrected.npz": "c2d2a6b9cb167323c974e0fb1009216398e5c4a1f3d0abedc396cb333d41b526",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.02_l0.json": "025fc71eba040d9855c9177a4e0c652c358ac29f9f189007a06223189da5048c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.02_l0.json": "58147ad118ecbc318b4ead0153616a938b222fea58debfb2b7f64b5c8fa75a7b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.05_l0.json": "e39052ff438b61efe7bf943ca43d24866ad567676332258cce40ced99d3522b3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.05_l0.json": "c22c53b8b5ee73a4debf2da062dfd3a5f876c7f161bd68246b05e6fd7774328c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l0.json": "aa218aeac0180434d6e3c5b1963e8f72f2b68f2a301641fc5425161f5171dde2",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l0.json": "46c0a471d014ca577e36a09ba65295f399279318b4fa086961ee5d2af20d0397",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.15_l0.json": "41260fed210e448f341fefbf172b23bb1feb206aa218a47c49c92dfb6f14a4ea",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.15_l0.json": "b86dcae392ec401b1ee11ad02f9e692b29dffc8e0d58d1bd114dca2311790a69",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.2_l0.json": "c9d02b52e99a40302b1475c9bf4423a10d50a1af98b4c613157d5a2329b153ef",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.2_l0.json": "398f815015b9ab76f10627cc7a8e28cdd9e1cd04eb6ae448116af74b895b5036",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.5_l0.json": "8525eb9abbfc96eab99b0e0e6095905c88f664cabdd938def0faec95459844be",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.5_l0.json": "6f33cae76b69475886e898be04277b5831fe683b4203c941f9171c5a1042b1e6",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l2.json": "9b06b807c51684cc90e9d6e8369042743039d891cbc0f2c14a2bcee6cf7a624c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l2.json": "c03f02cfaf84c6a070372dd3bab556c6367124652284fb1cf68d2f1b0462d6d1",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l6.json": "79cbb178c78ede8f8f2cbfb80f4c32c0116fc751eb52c18fc962724a49a27b19",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l6.json": "0d62553a64a38669f909a45154295f51d99a3791c32fcfa89966ec7303b62a53",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l7.json": "2b7dcb07290f75f125dbf19130a9ad8ceef1911befd98d097af97987760af6fd",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l7.json": "590d58728e5685672b3d62621f847c2fd06347e6fab3a2a626a4cac49c42795c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.15_l7.json": "be3612ebd54a4f6902f1f6cb18e0b9ca99b758e8dd14d820407ed9a8213fe382",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.15_l7.json": "d337158ec1402f46d71ea061d9d0654ba43178919954998b82e754e1e510f5ed",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.02_l0.json": "b3623bdd71503bd14085d0e062c92c0fe9d4cb9e19f49f15d17aa2a31feaf413",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.02_l0.json": "0e9fd6eb4998de5548d3f445c53b6718a8132b9921c014f41f4681d941466e9c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.05_l0.json": "300bb7fedd23b6b06cbc041133add40e53a09df3378753fdd458c69338a32de3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.05_l0.json": "c60e853ebbf8df689b720e7abb2c8786915a8b002cdc43b1ac89917f7f2f6e01",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.1_l0.json": "db8873c54d5a5de2534c41bdf60c00e07f66cca85226fca2e04645be9f49c75b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.1_l0.json": "5ccce51b7a94033908d4a7c8afb25c593a0bdee185b2dd5a41b0f3e37a596b25",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.2_l0.json": "aefa2dd5607aa803550ff62fd1011e9a86fd805b64344031ae3cc0b44e4be9e3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.2_l0.json": "ce9b23cf2cc4dba46b10d0ce69ada7452c191f5c48501900854cb228457779c7",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.5_l0.json": "d7d4111741b48862964730bb771e9ab05cb327a9f0e298b227e3cd5ae3e00019",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.5_l0.json": "c27b38f52d2a289a85f8e97c085a39d45f7316b7813565fe20024d439a9427a2",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.02_l0.json": "993dbae0992a941e53c557644274f38bfee2d963297088fedb03e2d937a81910",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.02_l0.json": "db3ee72375d2d7eb2470d3d51485e245169f3c41ed7deddd16addb4fcb5d9eb3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.05_l0.json": "9824b9a20aaea6f3ad2fe306812249300628e79f3d52dfd485f768db10926e6b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.05_l0.json": "2963ab20126f50a65811c9d5e1c19f98d4da148f4566a21bbfc4e489c301fd7d",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.1_l0.json": "68fe2213aa4d573ebd76a32cb0d1e7533de6576d15ecfa036d2bf7a03966a291",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.1_l0.json": "d8207d72c4c9e2b4f7f3e091436ce80f0baa97b360780ddc50e24d33fe9f4561",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.2_l0.json": "fed3a1d6ee14f1228a5d254e5ee0ddc04f1c796e2a878a42167d69919a58841b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.2_l0.json": "d11d151c6a36ae94aa2d0cecdf1e53ed2b75b57da0055cbcd0462c8bc087dfb9",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.5_l0.json": "b8c79939d6e0810388eab08b431b6e1598adb232fe67979e84061d74d71229ab",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.5_l0.json": "ec95dfe9fa573c2693c37597f00088a99d7930de07fd187cc4d81dab2fcfa40b",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-2-capacity-0.02.json": "33d3ea41e02e9a7eb017c890df164a05ceef93b7ad1e8a6291725fe5d5f40d90",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-2-capacity-0.05.json": "eef0a17166e80a71398826fc4fca6f993cbf1138b46281f2d7ab7817b215a912",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-2-capacity-0.1.json": "4861c0ca548436be98547baa518323c955910575c91ba22beb7435ce766147b7",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-2-capacity-0.2.json": "e7f7e6da6b71988daa74a61de265c793eac700ad035558a8c7715e1332243620",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\research-v5\\stress\\seed-2-capacity-0.5.json": "ea3eaa16d96f5ccf57dd6a05653d2d8dcaa30bd782e819d1cc3503a5ffe80105"
+  },
+  "configs": [
+    [
+      "const",
+      0.02,
+      0.0
+    ],
+    [
+      "const",
+      0.05,
+      0.0
+    ],
+    [
+      "const",
+      0.1,
+      0.0
+    ],
+    [
+      "const",
+      0.15,
+      0.0
+    ],
+    [
+      "const",
+      0.2,
+      0.0
+    ],
+    [
+      "const",
+      0.5,
+      0.0
+    ],
+    [
+      "const",
+      0.1,
+      2.0
+    ],
+    [
+      "const",
+      0.1,
+      6.0
+    ],
+    [
+      "const",
+      0.1,
+      7.0
+    ],
+    [
+      "const",
+      0.15,
+      7.0
+    ],
+    [
+      "followers_published",
+      0.02,
+      0.0
+    ],
+    [
+      "followers_published",
+      0.05,
+      0.0
+    ],
+    [
+      "followers_published",
+      0.1,
+      0.0
+    ],
+    [
+      "followers_published",
+      0.2,
+      0.0
+    ],
+    [
+      "followers_published",
+      0.5,
+      0.0
+    ],
+    [
+      "followers_stress",
+      0.02,
+      0.0
+    ],
+    [
+      "followers_stress",
+      0.05,
+      0.0
+    ],
+    [
+      "followers_stress",
+      0.1,
+      0.0
+    ],
+    [
+      "followers_stress",
+      0.2,
+      0.0
+    ],
+    [
+      "followers_stress",
+      0.5,
+      0.0
+    ],
+    [
+      "followers_midrank_stress",
+      0.02,
+      0.0
+    ],
+    [
+      "followers_midrank_stress",
+      0.05,
+      0.0
+    ],
+    [
+      "followers_midrank_stress",
+      0.1,
+      0.0
+    ],
+    [
+      "followers_midrank_stress",
+      0.2,
+      0.0
+    ],
+    [
+      "followers_midrank_stress",
+      0.5,
+      0.0
+    ]
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "paired_contrasts": [
+    [
+      "age_velocity",
+      "pred_remaining"
+    ],
+    [
+      "age_velocity",
+      "velocity"
+    ],
+    [
+      "age_velocity",
+      "velocity_horizon"
+    ],
+    [
+      "velocity_horizon",
+      "velocity"
+    ],
+    [
+      "velocity_horizon",
+      "pred_remaining"
+    ],
+    [
+      "age_velocity_x_rho",
+      "pred_remaining_x_rho"
+    ],
+    [
+      "pred_remaining",
+      "size_so_far"
+    ],
+    [
+      "pred_remaining",
+      "pred_virality"
+    ],
+    [
+      "age_velocity",
+      "pred_virality"
+    ],
+    [
+      "age_velocity",
+      "pred_virality_pois_minus_N"
+    ],
+    [
+      "age_velocity",
+      "hoarc"
+    ]
+  ],
+  "threads_source_enforced": 1,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "new_models": 3,
+  "planned_schedules": 205,
+  "dense_capacities": [
+    0.08,
+    0.09,
+    0.11,
+    0.12
+  ],
+  "original_archive_failed_checks": 50,
+  "no_manuscript_or_original_mutation": true
+}

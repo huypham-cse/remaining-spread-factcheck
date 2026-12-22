@@ -1,0 +1,120 @@
+{
+  "source_hashes": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_forecasts_v5.py": "513e967483b0d0bc30b4e72adf160d3009547bfbbebb5766f39aa65689337253",
+    "<WORKSPACE>\\EXECUTION-PLAN-v5.md": "303f75f86c3bd950484a567477f84bde071c306a45095e554cc859995b2bf94d",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\primary_pairs.npz": "02f539465c59aa8bd456b2b3b12b6c4937315915d6a1bc933b4a2b7567540666",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_age_velocity_v3.py": "65cf90cc0c4c8dd93d8bb7e40548bba8767d974160ba52359a7dfb948fc8506f",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_v2.py": "a47852cb968975f193eac5144beabaf0ab4dde279c4f8d18c5699b9fe58cb84a",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\revision_joint.py": "4860306564c0526caecfaafe947837a7960457eb551353c80ea7f654cf48af71",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261106.pkl": "a0e6e534411412d655cbb627e5323cafe49c5fcadd47078a8c81821f9eb0d76c",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261111.pkl": "bd066dd7f257402e035793a0aad96a851e4a0749151ae63f3b4f50239b622490",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261112.pkl": "a595954990ccce05ffc71408528ce77515038ce8d2f39e5bd2a09c464cac935d",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261113.pkl": "388577334b33cef249736c21fb390d2de9949b1c4215b267a7203ec09ba579ac",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261114.pkl": "55c0abef79c197c3789cf84d6412bd8610c336ac92bd643fb318376e2e3e6c64",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261115.pkl": "7f023ba9442ea2d847e8d74fee21d3bc97fa09e0603304addbf2f32b311b66b5",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261106.json": "b0ed3fd47ead401dbaf2f9f31320c536623509df0122bd003380f6ce363e5fa0",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261111.json": "19e0372cb2c65a7abe2c5da920e57f3b88ba217bea08fa53c4d9f7e65eb100bb",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261112.json": "123099b40cb960e983ed38de08285132cc5dd8478c7f609a705fe018809219bb",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261113.json": "6b2147ba7302996c9418fdd172bb51592690fea5c120399de68ca479e40b4db3",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261114.json": "e63e3d597de21d2c050f20cdb5eef36b208f2b3ae27c13a446c31e9f1b7806f4",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261115.json": "e2f202974440e3d159c641f9a768c4cf6799eaa674ce04696ddbd609f61ed52e"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threads": 1,
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ]
+  },
+  "seeds": [
+    20261106,
+    20261111,
+    20261112,
+    20261113,
+    20261114,
+    20261115
+  ],
+  "model_seed": 1,
+  "fit_age_seed": 20261109,
+  "validation_age_seed": 20261108,
+  "bootstrap_seeds": [
+    20261120,
+    20261121,
+    20261122
+  ],
+  "learner_parameters": {
+    "categorical_features": "from_dtype",
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.08,
+    "loss": "squared_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 1,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_columns": {
+    "age_only": [
+      1
+    ],
+    "age_velocity": [
+      1,
+      3
+    ]
+  },
+  "acceleration": "log1p(last15min)-log1p((last60min-last15min)/3)",
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "draws": 2000,
+  "signature": "4855befa566b4a2688e624204d22fd721f85617a6a02276559d99f084cde4ef4"
+}

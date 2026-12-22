@@ -1,0 +1,32 @@
+{
+  "binding": {
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/code/research_riskset_v5.py": "c96c51eae6f3cfa026ceca051bc612dcc546c195dc396c49fef5df8bb21f860d",
+    "revision-work/EXECUTION-v5/RISKSET-PROTOCOL.md": "844cc3777f1e176769b0795311ed3c01a99a223216803cdd535e767ce3868abb",
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/work/research-v3/age_velocity/models.pkl": "a2b84662d41cfb5ba4e7e2183a5de534890336880ce3e772e5f9746e627a1770",
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/data/raw/chuai_osf/tweet_feature_data.parquet": "6c81609c4c9c007db88e91880e9b5821753601a142a0c212e247bc2933f9aec8",
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/data/raw/chuai_osf/note_feature_data.parquet": "7cdb5ad9d8c4766c6a56f40e343edeb5c5d64d19c4f5a70673e2cabba329ba35",
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/data/raw/chuai_osf/retweet_ts_quarter_hour_data.parquet": "27ceaf5f30b3ef1ba060f04d0b5f51983a26bff7dba7a2f68082fef6f0fb5d76"
+  },
+  "spec": {
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "learning_rate": 0.08,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261128
+  },
+  "sample_weights": "1/inclusion_probability",
+  "fold_unit": "actual post identity",
+  "no_effect_fit": true,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  }
+}

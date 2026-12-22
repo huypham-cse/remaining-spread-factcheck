@@ -1,0 +1,117 @@
+{
+  "inputs": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_cross_source_v6.py": "18bd2a9631d9a448e025451ef0df242e1507937a284d22f2772c3e2eb2bb12fd",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_research_cross_source_v6.py": "0a2bdb3290fbd2fd1dba67b04b479e5fb9e0ecaeae3b32ab8902f6915e9d304b",
+    "<WORKSPACE>\\revision-work\\EXECUTION-v6\\CROSS-SOURCE-PROTOCOL.md": "a41a6ab697f4690f5eb4b667288245dce4d4e85a186f48f40aba983e09f3e0e2",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\semi_synth.py": "7dbab770b93137c6355d61a00634a0edcdbf7932e1b44a3f33dd8bb88b1aa1b1",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\data\\processed\\twitter.npz": "127656ea21b3afc0a330537eca303ba372059dd0fc5338d05b76e94984e58bf7",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\data\\processed\\weibo.npz": "a7ccb5596296d5a36bc40ac84bfb74a0d59bb3dcde98a60576e1404bb3899b23",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\cn_delays.npz": "4a4016eece2f60d971eeafe0c2829d507c851d93e7d7178e61d7da845541c198",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\descriptives.json": "e92397980b7e322c400bfa6ec1894f3ae8cc7529e796811c12fa2be91db5ed19"
+  },
+  "settings": {
+    "categorical_features": "from_dtype",
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.08,
+    "loss": "squared_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 20261005,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "draws": 40,
+  "bootstraps_per_draw": 200,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "rules": [
+    "full_remaining",
+    "age_velocity",
+    "full_terminal",
+    "velocity",
+    "velocity_horizon",
+    "size_so_far",
+    "oracle_terminal"
+  ],
+  "pairs": [
+    [
+      "full_remaining",
+      "full_terminal"
+    ],
+    [
+      "full_remaining",
+      "age_velocity"
+    ],
+    [
+      "age_velocity",
+      "full_terminal"
+    ],
+    [
+      "full_remaining",
+      "velocity"
+    ],
+    [
+      "age_velocity",
+      "velocity"
+    ],
+    [
+      "full_remaining",
+      "size_so_far"
+    ]
+  ],
+  "rng": "SeedSequence([20261141,dataset_index,clock_index,draw_index,stream_tag]); delay0/bootstrap1",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ]
+  },
+  "new_lineage": "new matched delay streams and stable-ID ties; does not overwrite/reproduce old random-tie aggregate numbers"
+}

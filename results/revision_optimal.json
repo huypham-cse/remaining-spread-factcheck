@@ -1,0 +1,59 @@
+{
+  "scope": "First full week of January, March, May 2024, untreated posts created in the week; no carry-in, full 36h follow-up. Same constant capacity clock and eligibility for greedy and optimum.",
+  "solver": "HiGHS linear program of bipartite post-epoch assignment; constraint matrix is totally unimodular. Unit post capacity and integer epoch capacities imply an integral optimum.",
+  "capacity": 0.1,
+  "lag_h": 0,
+  "rho": 0.461,
+  "weeks": [
+    {
+      "week_start": "2024-01-01",
+      "n": 4212,
+      "epochs": 817,
+      "positive_edges": 170523,
+      "greedy_value": 1039088.929,
+      "optimal_value": 1046261.1669999986,
+      "greedy_over_optimal": 0.9931448875039833,
+      "legacy_greedy_value": 1039088.929,
+      "legacy_greedy_over_optimal": 0.9931448875039833,
+      "integrality_max_error": 0.0,
+      "constraint_violation": 0.0
+    },
+    {
+      "week_start": "2024-03-04",
+      "n": 3529,
+      "epochs": 813,
+      "positive_edges": 120125,
+      "greedy_value": 948930.2370000001,
+      "optimal_value": 952166.457,
+      "greedy_over_optimal": 0.9966012035225476,
+      "legacy_greedy_value": 948930.2370000001,
+      "legacy_greedy_over_optimal": 0.9966012035225476,
+      "integrality_max_error": 0.0,
+      "constraint_violation": 0.0
+    },
+    {
+      "week_start": "2024-05-06",
+      "n": 3804,
+      "epochs": 816,
+      "positive_edges": 139431,
+      "greedy_value": 908425.3940000001,
+      "optimal_value": 913061.2100000007,
+      "greedy_over_optimal": 0.9949227763163867,
+      "legacy_greedy_value": 908425.3940000001,
+      "legacy_greedy_over_optimal": 0.9949227763163867,
+      "integrality_max_error": 0.0,
+      "constraint_violation": 0.0
+    }
+  ],
+  "provenance": {
+    "seed": 20261815,
+    "script_sha256": "62258e4fd5215113f96d0f05b76fe2de556e3c4831b5d28b91dffb425083eb34",
+    "versions": {
+      "python": "3.14.6",
+      "numpy": "2.5.3",
+      "sklearn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "panel_sha256": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74"
+  }
+}

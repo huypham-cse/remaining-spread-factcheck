@@ -1,0 +1,61 @@
+{
+ "seed": 20261111,
+ "epochs": 8,
+ "device": "cpu",
+ "draws": 1,
+ "model": "1-layer GRU (hidden 32) on log1p per-bin reposts up to the review bin + [log age, log followers, verified] -> MLP; MSE on log1p target",
+ "bench_remaining_spread": {
+  "0.02": {
+   "gru_remaining": 0.8732516059953825,
+   "gru_final": 0.7330325212110828,
+   "gru_final_minus_N": 0.8332550437290984,
+   "velocity": 0.8610696354470211
+  },
+  "0.05": {
+   "gru_remaining": 0.8957187263654413,
+   "gru_final": 0.7667898485681629,
+   "gru_final_minus_N": 0.8652067900041329,
+   "velocity": 0.881531485764299
+  },
+  "0.1": {
+   "gru_remaining": 0.9231201311746782,
+   "gru_final": 0.8133810882497959,
+   "gru_final_minus_N": 0.8951552514392583,
+   "velocity": 0.9087270822189802
+  },
+  "0.2": {
+   "gru_remaining": 0.9600267255278012,
+   "gru_final": 0.8921060308034023,
+   "gru_final_minus_N": 0.9341473988919765,
+   "velocity": 0.9499582974006915
+  }
+ },
+ "displayed_averted_reposts": {
+  "0.02": {
+   "gru_remaining": 0.8125549045435045,
+   "gru_final": 0.6455686632243443,
+   "gru_final_minus_N": 0.8206845671139097
+  },
+  "0.05": {
+   "gru_remaining": 0.8619055489380136,
+   "gru_final": 0.7138420719416456,
+   "gru_final_minus_N": 0.864241583247082
+  },
+  "0.1": {
+   "gru_remaining": 0.8772213707629489,
+   "gru_final": 0.7671931687379343,
+   "gru_final_minus_N": 0.8737058662826825
+  },
+  "0.2": {
+   "gru_remaining": 0.9040058075488308,
+   "gru_final": 0.8226912702396967,
+   "gru_final_minus_N": 0.90213352520554
+  },
+  "display >= 12 h": {
+   "gru_remaining": 0.8693747687411683,
+   "gru_final": 0.711820226120437,
+   "gru_final_minus_N": 0.8654051177790592
+  }
+ },
+ "seconds": 1615.8
+}

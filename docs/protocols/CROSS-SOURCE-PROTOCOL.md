@@ -1,0 +1,23 @@
+# F3: cross-source matched feature/target study, before fitting
+
+07-11-2026 Asia/Saigon. New outputs only research-v6/cross-source; no old rerun file overwritten. This protocol precedes all new scores. Original Twitter/Weibo main runs with40delaydraws×200bootstrap are retained as a separately named lineage, not numerically replaced by a changed RNG/tie convention.
+
+## Question, targets and fixed grid
+
+Primary: matched-clock false-cascade top10% oracle-normalized future-spread value, separately on Twitter and Weibo. Does changing forecast target(final versus remaining spread) matter more than adding history features beyond age+recent velocity? Report all matched/raw clocks×false/all subsets×5/10/20% budgets. Primary false cohort is source-configuredprimary_label, not chosen from results; training uses allcascades with heldoutCVprediction, same as legacy. Dataset sizes/labelcounts are asserted and hashed, allrows/arrays private.
+
+Same observed event times and horizons as legacy semi_synth.py: matched scale from descriptives.json, rawscale1; truncate at36*60*scale minutes, velocitywindow60*scale; draw empirical CommunityNote delays<36hours and multiply byscale. All40draws retained. Delay RNG uses SeedSequence([20261141,datasetindex,clockindex,drawindex,0]); bootstrap uses the same namespace with stream_tag1. Separate stream tags avoid adjacent-draw integer-seed collisions and neither stream is consumed by the other's operations. This differs from legacy RNG consumption and is explicitly a new matched design. Matchedscale is descriptive calibration from the false-cascade timescale, not prospective outcome-blind preprocessing.
+
+Models perdraw: full10-prefix-feature remaining forecast, samefullfeatures horizon-terminal-count forecast, age+velocity remaining forecast(columns1,3 of Cascades.features, log1p minutes/log1pcount). The terminal-count target is C.V after horizon truncation, not unbounded lifetime popularity. Alluse identical5fold KFold(shuffle=True, random_state=20261005+1000*drawindex), identicaltrain/testrows, log1ptarget and originalHGB max_iter200,learningrate.08,max_leaf_nodes31,min_samples_leaf50,modelrandom_state=samefoldseed; all other defaultsrecorded. No hyperparametertuning or winnerselection. Counterfactual/correctionmodels are not involved. Unfitted rawvelocity, velocity×max(H−tau,0) and size-so-far also reported; timeleft uses only the declared horizon and currentage. Groundtruth terminalsize and remaining-spread oracles are diagnostics, not feasiblebaselines. Platform reduced models are fitted separately; no X-to-platform modeltransfer is asserted.
+
+## Metrics and uncertainty
+
+At budgetq, K=max(1,round(q*nsubset)); value=sum(selectedtrueR)/sum(trueRoracle_topK). Stable originalID/source-row ties are shared acrossrules. Allabsolute selectedmeans and totals are recorded. This is observed future spread under modeled decisionages; constant proportional effect cancels, so it is not an estimatedactualnoteeffect.
+
+Perdraw200paired bootstrap samples of cascadeidentities within eachsubset; sameindices and samefixedscores acrossallrules. Mainpoint=meanof40drawpoints; ranges=2.5/97.5percentiles of8000draw-specificbootstrapstatistics, parallelinglegacyconditionalmixture but not asserting nominalcoverage. Bootstrap fits/delays are not re-estimated. Bootstrap stream_tag1 is fixed for allrules; source IDs remain shared in bootcopies and duplicate copies have samegain. False/all overlap, and clocks/draws reuse cascades; eight cells are not eight independent dataset replications.
+
+Report paired fullR−fullV(targetchoice), fullR−agevR(featureincrement), agevR−fullV(the direct difference between those increments), fullR−velocity, agevR−velocity, fullR−size. Allthreebudgets/all8cells retained, invalidzerooracle denominators explicit. No equivalenceclaim from a range including0. Same-panel delaydraws are sensitivityreplications, not40newdatasets. Report allnegativecounterexamples; do not selectfavorableclocks/subsets.
+
+## Execution and integrity
+
+CPU1thread; cache perdraw OOFscores/trueR/ages privately for replay; checkpoint perclock/subset summaries, newsource/protocol/data/config/delay/descriptivehashes beforefits and actualmodelget_params/n_iter. Expected2datasets×2clocks×40draws×5folds×3models=2400HGBfits, smalln<5000. No assumption that2features are faster. Benchmarking/timingfirstdraw is logged, not a result-dependent gate; all40draws remain required unless a resource/failure receipt explicitly stops the study. Keep failedfits, no silentNaNs/clipping. Prefixfeaturefuture-invariance and heldoutfoldmembership tests beforefit. Finalindependent numericalreview beforepaperpromotion.

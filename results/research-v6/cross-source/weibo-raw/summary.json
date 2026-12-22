@@ -1,0 +1,1778 @@
+{
+  "cells": {
+    "false": {
+      "n_eval": 2313,
+      "n_delay_draws": 40,
+      "n_bootstrap_per_draw": 200,
+      "budgets": {
+        "0.05": {
+          "K": 116,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.7651235812260315,
+                "conditional_mixture_range": [
+                  0.6019489328327178,
+                  0.8769910391935372
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2949.5831896551726,
+                "conditional_mixture_range": [
+                  1741.4226293103447,
+                  4465.827586206896
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.7513721979455437,
+                "conditional_mixture_range": [
+                  0.5867511014270221,
+                  0.8696666169033936
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2898.7017241379313,
+                "conditional_mixture_range": [
+                  1712.3607758620692,
+                  4456.186206896551
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.6463139364648252,
+                "conditional_mixture_range": [
+                  0.4511377369679248,
+                  0.8018106850797916
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2492.321120689655,
+                "conditional_mixture_range": [
+                  1371.0239224137931,
+                  3961.7834051724135
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.7557834990011677,
+                "conditional_mixture_range": [
+                  0.5984362903858761,
+                  0.8727067645046513
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2913.1392241379313,
+                "conditional_mixture_range": [
+                  1747.9239224137932,
+                  4429.4073275862065
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.7570877166083039,
+                "conditional_mixture_range": [
+                  0.5957474014234461,
+                  0.8680312725823197
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2917.598922413793,
+                "conditional_mixture_range": [
+                  1744.2808189655173,
+                  4432.982543103448
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.563180701352658,
+                "conditional_mixture_range": [
+                  0.3667801932976368,
+                  0.731732745357321
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2172.314655172414,
+                "conditional_mixture_range": [
+                  1104.9025862068966,
+                  3531.5689655172414
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.8906686058863373,
+                "conditional_mixture_range": [
+                  0.8247778460646247,
+                  0.9322997532639085
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 3433.913362068966,
+                "conditional_mixture_range": [
+                  2148.5984913793104,
+                  5050.7823275862065
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.11880964476120655,
+                "conditional_mixture_range": [
+                  0.0027243445255122818,
+                  0.27260629520640023
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 457.2620689655173,
+                "conditional_mixture_range": [
+                  11.173275862069307,
+                  1106.0732758620688
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.013751383280488106,
+                "conditional_mixture_range": [
+                  -0.08736594939641634,
+                  0.13174074358391322
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 50.88146551724144,
+                "conditional_mixture_range": [
+                  -347.54439655172433,
+                  497.586422413793
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.10505826148071844,
+                "conditional_mixture_range": [
+                  -0.03839038891509984,
+                  0.2713056790530111
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 406.3806034482758,
+                "conditional_mixture_range": [
+                  -143.49827586206908,
+                  1094.108620689655
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.009340082224863936,
+                "conditional_mixture_range": [
+                  -0.11331237158415824,
+                  0.1308873283487081
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 36.443965517241416,
+                "conditional_mixture_range": [
+                  -430.3282327586204,
+                  512.1622844827589
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.00441130105562417,
+                "conditional_mixture_range": [
+                  -0.11936860469324187,
+                  0.08517028341959575
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -14.437500000000023,
+                "conditional_mixture_range": [
+                  -444.0450431034482,
+                  340.2428879310331
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.2019428798733737,
+                "conditional_mixture_range": [
+                  0.06040290381408972,
+                  0.38951586566681295
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 777.2685344827586,
+                "conditional_mixture_range": [
+                  230.99892241379303,
+                  1617.291810344827
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        },
+        "0.1": {
+          "K": 231,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.8206498251597569,
+                "conditional_mixture_range": [
+                  0.7012176512941651,
+                  0.900170634220545
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1767.1731601731603,
+                "conditional_mixture_range": [
+                  1125.500974025974,
+                  2567.010714285714
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8115860189654903,
+                "conditional_mixture_range": [
+                  0.6862694730239715,
+                  0.8917779961490379
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1747.5848484848484,
+                "conditional_mixture_range": [
+                  1106.9824675324676,
+                  2550.4846320346314
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.7211311246510647,
+                "conditional_mixture_range": [
+                  0.5741022659268826,
+                  0.8291497103692773
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1553.4301948051948,
+                "conditional_mixture_range": [
+                  941.4570346320346,
+                  2321.388744588744
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8151114210358859,
+                "conditional_mixture_range": [
+                  0.6952634159233341,
+                  0.8921752141728201
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1755.6583333333333,
+                "conditional_mixture_range": [
+                  1111.304761904762,
+                  2562.871536796537
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.8197541622592798,
+                "conditional_mixture_range": [
+                  0.6998311092471529,
+                  0.8925346801888537
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1764.7098484848484,
+                "conditional_mixture_range": [
+                  1121.43658008658,
+                  2559.1887445887446
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.6590240418453129,
+                "conditional_mixture_range": [
+                  0.4826776983668077,
+                  0.7869122435823364
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1420.3984848484847,
+                "conditional_mixture_range": [
+                  814.2619047619048,
+                  2173.7116883116882
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.922210553551119,
+                "conditional_mixture_range": [
+                  0.8791347002813455,
+                  0.9473588718061885
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1985.152489177489,
+                "conditional_mixture_range": [
+                  1315.4908008658008,
+                  2816.7713203463204
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.09951870050869216,
+                "conditional_mixture_range": [
+                  0.021016120518748672,
+                  0.2284269090396575
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 213.74296536796538,
+                "conditional_mixture_range": [
+                  43.10281385281396,
+                  521.2690476190476
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.009063806194266513,
+                "conditional_mixture_range": [
+                  -0.06042237854853445,
+                  0.09027846468343624
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 19.58831168831167,
+                "conditional_mixture_range": [
+                  -144.3324675324676,
+                  200.89329004329008
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.09045489431442563,
+                "conditional_mixture_range": [
+                  -0.0008126440541762501,
+                  0.22031208939047253
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 194.15465367965368,
+                "conditional_mixture_range": [
+                  -1.6938311688311547,
+                  489.91807359307353
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.005538404123870877,
+                "conditional_mixture_range": [
+                  -0.06472990808236803,
+                  0.06244590451509683
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 11.51482683982682,
+                "conditional_mixture_range": [
+                  -136.19123376623386,
+                  133.74945887445895
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.0035254020703956363,
+                "conditional_mixture_range": [
+                  -0.07474760992365492,
+                  0.049238075968190534
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -8.07348484848485,
+                "conditional_mixture_range": [
+                  -165.56309523809537,
+                  106.12619047619043
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.16162578331444394,
+                "conditional_mixture_range": [
+                  0.0526587689310527,
+                  0.3383897584491656
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 346.7746753246753,
+                "conditional_mixture_range": [
+                  109.63008658008653,
+                  752.9235930735929
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        },
+        "0.2": {
+          "K": 463,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.8703809606922126,
+                "conditional_mixture_range": [
+                  0.778889702852311,
+                  0.9247529552628159
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1007.507667386609,
+                "conditional_mixture_range": [
+                  677.2740280777538,
+                  1418.98439524838
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8527126251727266,
+                "conditional_mixture_range": [
+                  0.7479335611598104,
+                  0.9122442487384036
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 986.921544276458,
+                "conditional_mixture_range": [
+                  658.7835313174945,
+                  1402.012041036717
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.7898998953649228,
+                "conditional_mixture_range": [
+                  0.6748721494135872,
+                  0.8694706285009521
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 914.731101511879,
+                "conditional_mixture_range": [
+                  595.9188444924406,
+                  1317.1523758099352
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8559568238160147,
+                "conditional_mixture_range": [
+                  0.7520454669483182,
+                  0.914518377876804
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 990.7382829373652,
+                "conditional_mixture_range": [
+                  662.2993520518359,
+                  1403.478293736501
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.8632537762519895,
+                "conditional_mixture_range": [
+                  0.7657419649225786,
+                  0.9192823693113288
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 999.0550215982721,
+                "conditional_mixture_range": [
+                  668.956857451404,
+                  1409.5928725701935
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.731182326673166,
+                "conditional_mixture_range": [
+                  0.5914720548752552,
+                  0.8302707173250186
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 846.4659827213821,
+                "conditional_mixture_range": [
+                  534.5920086393088,
+                  1243.6634989200863
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.9465610473409136,
+                "conditional_mixture_range": [
+                  0.9233998015128918,
+                  0.963346693102001
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1095.2030777537798,
+                "conditional_mixture_range": [
+                  761.1914686825054,
+                  1515.9910367170623
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.08048106532728982,
+                "conditional_mixture_range": [
+                  0.01845673476416432,
+                  0.17719517303197665
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 92.77656587473,
+                "conditional_mixture_range": [
+                  21.64924406047515,
+                  209.47305615550752
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.017668335519486093,
+                "conditional_mixture_range": [
+                  -0.02467959212628084,
+                  0.0890738583270079
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 20.586123110151185,
+                "conditional_mixture_range": [
+                  -28.44546436285098,
+                  106.28682505399568
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.06281272980780374,
+                "conditional_mixture_range": [
+                  -0.007290255106694182,
+                  0.16741530110685773
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 72.19044276457882,
+                "conditional_mixture_range": [
+                  -8.741198704103661,
+                  192.6102591792655
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.014424136876198024,
+                "conditional_mixture_range": [
+                  -0.031412184027025544,
+                  0.0842473006885367
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 16.769384449244043,
+                "conditional_mixture_range": [
+                  -34.26792656587474,
+                  99.69784017278604
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.003244198643288068,
+                "conditional_mixture_range": [
+                  -0.049106709677195264,
+                  0.03320719761874497
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -3.8167386609071428,
+                "conditional_mixture_range": [
+                  -55.48461123110149,
+                  36.09573434125269
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.1391986340190467,
+                "conditional_mixture_range": [
+                  0.05639240379407325,
+                  0.2677491565938661
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 161.04168466522677,
+                "conditional_mixture_range": [
+                  66.66592872570189,
+                  326.2075593952482
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        }
+      },
+      "scope": "Known future spread with generated decision ages; conditional draw/bootstrap mixtures, not causal benefits or nominal CIs"
+    },
+    "all": {
+      "n_eval": 4664,
+      "n_delay_draws": 40,
+      "n_bootstrap_per_draw": 200,
+      "budgets": {
+        "0.05": {
+          "K": 233,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.7787195195352913,
+                "conditional_mixture_range": [
+                  0.6388400619114997,
+                  0.8684997298506332
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2059.2324034334765,
+                "conditional_mixture_range": [
+                  1393.6010729613736,
+                  2843.8248927038626
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.754199994817535,
+                "conditional_mixture_range": [
+                  0.6275238879969448,
+                  0.8500835278629013
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1995.1623390557943,
+                "conditional_mixture_range": [
+                  1346.337339055794,
+                  2778.4489270386257
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.6646986657814637,
+                "conditional_mixture_range": [
+                  0.5122688955296572,
+                  0.7857679587006685
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1758.365236051502,
+                "conditional_mixture_range": [
+                  1131.6628755364807,
+                  2518.076502145923
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.7559153081127624,
+                "conditional_mixture_range": [
+                  0.6374167458472948,
+                  0.8491297946283438
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1998.3094420600858,
+                "conditional_mixture_range": [
+                  1367.5361587982834,
+                  2774.592167381974
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.7495746188627942,
+                "conditional_mixture_range": [
+                  0.6311293336252585,
+                  0.8423647830796303
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1981.7944206008585,
+                "conditional_mixture_range": [
+                  1343.3541845493562,
+                  2751.819635193133
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.566862697736686,
+                "conditional_mixture_range": [
+                  0.41663075798003735,
+                  0.7023667748433053
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1498.734442060086,
+                "conditional_mixture_range": [
+                  943.8591201716738,
+                  2213.9203862660943
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.8853091533840795,
+                "conditional_mixture_range": [
+                  0.8357787446143656,
+                  0.920442371865569
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 2341.1991416309015,
+                "conditional_mixture_range": [
+                  1633.6416309012875,
+                  3194.3043991416307
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.11402085375382746,
+                "conditional_mixture_range": [
+                  0.024125417724783618,
+                  0.23867065770700324
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 300.8671673819743,
+                "conditional_mixture_range": [
+                  61.40096566523607,
+                  650.5965665236051
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.024519524717756296,
+                "conditional_mixture_range": [
+                  -0.06176928948506512,
+                  0.11947307721681857
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 64.07006437768243,
+                "conditional_mixture_range": [
+                  -164.27939914163082,
+                  310.3876609442061
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.08950132903607115,
+                "conditional_mixture_range": [
+                  -0.01136858359356445,
+                  0.22486476333923677
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 236.79710300429178,
+                "conditional_mixture_range": [
+                  -28.12403433476409,
+                  622.0312231759655
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.022804211422528798,
+                "conditional_mixture_range": [
+                  -0.07523224598665258,
+                  0.12156955145136504
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 60.92296137339056,
+                "conditional_mixture_range": [
+                  -200.2801502145922,
+                  323.14806866952733
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.0017153132952274996,
+                "conditional_mixture_range": [
+                  -0.09087722205698738,
+                  0.0723929492715811
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -3.14710300429187,
+                "conditional_mixture_range": [
+                  -237.29227467811174,
+                  201.50772532188762
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.2118568217986052,
+                "conditional_mixture_range": [
+                  0.09059660106365301,
+                  0.3476392373845834
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 560.4979613733906,
+                "conditional_mixture_range": [
+                  228.946137339056,
+                  987.9221030042918
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        },
+        "0.1": {
+          "K": 466,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.8280904629938612,
+                "conditional_mixture_range": [
+                  0.7294656505393227,
+                  0.8915496870167795
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1229.3719420600858,
+                "conditional_mixture_range": [
+                  881.5786480686695,
+                  1630.3246781115877
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8092065724442197,
+                "conditional_mixture_range": [
+                  0.708096960076478,
+                  0.8793734393222913
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1201.6138412017167,
+                "conditional_mixture_range": [
+                  856.323551502146,
+                  1617.4173819742487
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.7241263164294576,
+                "conditional_mixture_range": [
+                  0.5988893295793895,
+                  0.8119549213750451
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1075.6375536480687,
+                "conditional_mixture_range": [
+                  741.5027896995708,
+                  1468.6280579399138
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8125495775379491,
+                "conditional_mixture_range": [
+                  0.7185883417188745,
+                  0.8775936880781159
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1206.1646995708156,
+                "conditional_mixture_range": [
+                  863.8534334763948,
+                  1613.0024678111586
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.8109191629435017,
+                "conditional_mixture_range": [
+                  0.7178955728174595,
+                  0.8756303895777687
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1203.7810085836911,
+                "conditional_mixture_range": [
+                  860.7635729613734,
+                  1605.5271995708151
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.6416144180443372,
+                "conditional_mixture_range": [
+                  0.505358767822979,
+                  0.7518202452934937
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 952.9637339055795,
+                "conditional_mixture_range": [
+                  631.9302575107296,
+                  1333.4113197424892
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.9018583056321969,
+                "conditional_mixture_range": [
+                  0.862967099654334,
+                  0.9283117417176362
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 1339.296888412017,
+                "conditional_mixture_range": [
+                  972.4372317596566,
+                  1776.8104613733904
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.10396414656440367,
+                "conditional_mixture_range": [
+                  0.04349215206323279,
+                  0.2062467916206257
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 153.73438841201715,
+                "conditional_mixture_range": [
+                  64.9262875536481,
+                  314.42875536480676
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.018883890549641683,
+                "conditional_mixture_range": [
+                  -0.041862411569833974,
+                  0.08557171866934113
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 27.75810085836907,
+                "conditional_mixture_range": [
+                  -65.4377682403433,
+                  128.95783261802566
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.08508025601476198,
+                "conditional_mixture_range": [
+                  0.013950015352099795,
+                  0.1883473478544799
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 125.97628755364808,
+                "conditional_mixture_range": [
+                  20.137553648068746,
+                  288.5442596566523
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.015540885455912113,
+                "conditional_mixture_range": [
+                  -0.04879500811743649,
+                  0.07192106022031468
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 23.207242489270392,
+                "conditional_mixture_range": [
+                  -74.61239270386275,
+                  106.31673819742507
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.00334300509372957,
+                "conditional_mixture_range": [
+                  -0.06676950007627201,
+                  0.051124825063537174
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -4.550858369098674,
+                "conditional_mixture_range": [
+                  -96.57419527897005,
+                  79.23953862660954
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.18647604494952424,
+                "conditional_mixture_range": [
+                  0.09418476773391019,
+                  0.31546172584034815
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 276.4082081545064,
+                "conditional_mixture_range": [
+                  137.4104613733905,
+                  493.6037553648069
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        },
+        "0.2": {
+          "K": 933,
+          "rules": {
+            "full_remaining": {
+              "oracle_normalized_value": {
+                "point": 0.8768526088552239,
+                "conditional_mixture_range": [
+                  0.8080470180606157,
+                  0.9196306037860194
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 710.5805734190783,
+                "conditional_mixture_range": [
+                  534.1671489817792,
+                  921.7056002143622
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8511218083764411,
+                "conditional_mixture_range": [
+                  0.7658037482797466,
+                  0.9003183355242557
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 689.7291800643086,
+                "conditional_mixture_range": [
+                  514.8299571275456,
+                  901.3252143622723
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.7848666313536576,
+                "conditional_mixture_range": [
+                  0.6791983597016039,
+                  0.8520869175938764
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 636.3543944265809,
+                "conditional_mixture_range": [
+                  460.64761521972133,
+                  845.7570471596997
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity": {
+              "oracle_normalized_value": {
+                "point": 0.8548900874346194,
+                "conditional_mixture_range": [
+                  0.7754827248167084,
+                  0.9028581811327772
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 692.8462486602358,
+                "conditional_mixture_range": [
+                  517.5613344051446,
+                  906.0369774919614
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "velocity_horizon": {
+              "oracle_normalized_value": {
+                "point": 0.8582622554360789,
+                "conditional_mixture_range": [
+                  0.7821847254393095,
+                  0.9057503215055668
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 695.5416934619508,
+                "conditional_mixture_range": [
+                  519.0591371918542,
+                  907.6210342979633
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "size_so_far": {
+              "oracle_normalized_value": {
+                "point": 0.7266996099805121,
+                "conditional_mixture_range": [
+                  0.612168945376165,
+                  0.8099977008622944
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 589.2396302250803,
+                "conditional_mixture_range": [
+                  415.57449088960345,
+                  789.620659163987
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "oracle_terminal": {
+              "oracle_normalized_value": {
+                "point": 0.9218446789222245,
+                "conditional_mixture_range": [
+                  0.8979428764625454,
+                  0.9416810086913361
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_per_selected": {
+                "point": 747.1663451232582,
+                "conditional_mixture_range": [
+                  564.7469721329046,
+                  968.284887459807
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.09198597750156619,
+                "conditional_mixture_range": [
+                  0.024028472173207593,
+                  0.1805398437535803
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 74.2261789924973,
+                "conditional_mixture_range": [
+                  20.858708467309707,
+                  147.6217309753483
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-age_velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.02573080047878268,
+                "conditional_mixture_range": [
+                  -0.009623442003596947,
+                  0.08289693539487081
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 20.85139335476955,
+                "conditional_mixture_range": [
+                  -7.893863879957109,
+                  67.93202036441579
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-full_terminal": {
+              "oracle_normalized_value_difference": {
+                "point": 0.06625517702278352,
+                "conditional_mixture_range": [
+                  -0.004510238746981411,
+                  0.1566371613950935
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 53.37478563772775,
+                "conditional_mixture_range": [
+                  -3.8673901393354777,
+                  129.23660235798508
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": 0.021962521420604543,
+                "conditional_mixture_range": [
+                  -0.012420870113751125,
+                  0.07986362121477797
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 17.734324758842426,
+                "conditional_mixture_range": [
+                  -9.961361200428724,
+                  64.3640407288318
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "age_velocity-velocity": {
+              "oracle_normalized_value_difference": {
+                "point": -0.0037682790581781366,
+                "conditional_mixture_range": [
+                  -0.038939713238818445,
+                  0.025767981736408777
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": -3.11706859592712,
+                "conditional_mixture_range": [
+                  -32.61321007502679,
+                  20.731779206859578
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            },
+            "full_remaining-size_so_far": {
+              "oracle_normalized_value_difference": {
+                "point": 0.15015299887471167,
+                "conditional_mixture_range": [
+                  0.06457307274402027,
+                  0.25664105990512276
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              },
+              "mean_remaining_difference": {
+                "point": 121.34094319399784,
+                "conditional_mixture_range": [
+                  53.53057341907824,
+                  213.92486602357977
+                ],
+                "invalid_point_draws": 0,
+                "invalid_bootstrap_replicates": 0,
+                "status": "supported"
+              }
+            }
+          }
+        }
+      },
+      "scope": "Known future spread with generated decision ages; conditional draw/bootstrap mixtures, not causal benefits or nominal CIs"
+    }
+  }
+}

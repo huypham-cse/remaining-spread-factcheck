@@ -1,0 +1,31 @@
+{
+  "split_seed": 20261132,
+  "binding": "072f0f841620b0d220558174cefd5632cb98272b81c23f7b6c4172fd96b33541",
+  "status": "before_fit",
+  "roles": {
+    "R": {
+      "n": 33971,
+      "ids_sha256": "774e3ca7b19e53253ab76422c4860e89e4cd301837825ad8cea9aa2094f37b55"
+    },
+    "N": {
+      "n": 33971,
+      "ids_sha256": "2914915a5d3635640b61d81674fe9fe1e38d6e4e1d2412a57850d4a7860b2e6e"
+    },
+    "D": {
+      "n": 67943,
+      "ids_sha256": "e49276069e91cb8be22cb6b278e3f32bdf9853f625a850d3ecb4fad3ace05b84"
+    },
+    "Q": {
+      "n": 16985,
+      "ids_sha256": "0d68da79f51d29e5c18b09dfaf56ef36054c54102508e8fd556cabc4066a0798"
+    },
+    "E": {
+      "n": 16989,
+      "ids_sha256": "3c785c567f5c79addb0a8a56f2966fa3674c84e40337a5cce3bdd4210f9d4a85"
+    }
+  },
+  "target_late_flag_exclusions": {
+    "Q": 180,
+    "E": 170
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_recovery_v5.py": "ae740bb3935095d8f842464850f62eb87853ee049cf8006caa742b678c25934a",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_research_recovery_v5.py": "d8845d9363e6de83836140af3fdb604624fdb99f91e42d631642481d7274861e",
+    "<WORKSPACE>\\revision-work\\EXECUTION-v5\\RECOVERY-PROTOCOL.md": "fb78c265bc201c58176f78446ae5f648d848ca3018533c5e1fd3313c7b4fbf9c",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_effects.py": "a794de3de252c1d9d91bf27b678b30f9c88f1e69cfd47e540c44bc196917922a",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threads": 1
+  },
+  "splits": [
+    20261130,
+    20261131,
+    20261132
+  ],
+  "target_age_seed": 20261133,
+  "ranking_age_seed": 20261134,
+  "nuisance_age_seed": 20261135,
+  "signature": "072f0f841620b0d220558174cefd5632cb98272b81c23f7b6c4172fd96b33541"
+}

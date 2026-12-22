@@ -1,0 +1,65 @@
+{
+  "sources": [
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.02_l0.json": "b7e74311ee17d130e6da0c4dcd878f9ed073a39c3a8de29aeab9878905fabf22",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.02_l0.json": "3688e3a12a21ca2d5f45029a0ca4c8ae9afaf50df3ff8c800bff925bced22fc1"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.05_l0.json": "1f3942d7c5fbe94fbfb813d1ef1402359cec9fc3ca5e61e4b6ead65b6049b944",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.05_l0.json": "87e5bd94fae93c9177a474fe3d9f26829a10d003ff298bd1f2c9691666ad576f"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.1_l0.json": "a6e44897b1c6dcec9f9ad3cbdb7bb11c70d2cb9e9abc54335fe18fcf7c17c31e",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.1_l0.json": "39f09c7333ea1f1cfa8d10065a4a4b066b1c17becaa5606523fe4b304ee79ffd"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.2_l0.json": "3e87faf029a5ea010bdc0a253d6525a9e6431d2dc188e089e635dfeeeda03e81",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.2_l0.json": "3e1e7f6a4b48a84a5776c7961663add467cdee7084cbdba245208270c7fa55d7"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.5_l0.json": "606cb388c45e6c5a42f444c73e5b7f55858debc27fb32a3c8bf360188f488f81",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.5_l0.json": "8ef698296e49f7d88455b3dc520a91b6ad30912bb89006eae90ff9757b2e9530"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.02_l0.json": "d7e66a74132f76022c88a86ad77352ad3c9a4ee302c2efcad46cd342b065f096",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.02_l0.json": "8d1ceecea24f33a6453a6f3b6eb06ab15294554af73b3ed26b74544ca9156986"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.05_l0.json": "9e157ad613920358ed8b113f29966cc3f4f687f0c0e8046ac25168700a9b9a0e",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.05_l0.json": "cae7bcc07c8a3e7aae69cf7c76e794ddcf848531a818c18177bae79a9419bd37"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.1_l0.json": "6464e036b49470a2206f882a2335706b760393f1cd8bddb73baa2de9018721dc",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.1_l0.json": "0cf09b816c351e55f5156c24985515c157684f3a3dceae140dd5c659116af52d"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.2_l0.json": "fdbed8276210267de41ff9fce0048dc9c40194ebd8c168768c8b30a42506b89f",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.2_l0.json": "d14bd427371494f706a72f278cb4ca3e55b85e07df66b6117018daf86e9efc97"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.5_l0.json": "aa979625918a52566f7edd7e473c78d0f1e113a52db754d85f4f133213cad130",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.5_l0.json": "9699be7bd0dc33f59b7adca74244c2d9ea1d4ee1de635d4d3482e90024c196e6"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.02_l0.json": "993dbae0992a941e53c557644274f38bfee2d963297088fedb03e2d937a81910",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.02_l0.json": "db3ee72375d2d7eb2470d3d51485e245169f3c41ed7deddd16addb4fcb5d9eb3"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.05_l0.json": "9824b9a20aaea6f3ad2fe306812249300628e79f3d52dfd485f768db10926e6b",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.05_l0.json": "2963ab20126f50a65811c9d5e1c19f98d4da148f4566a21bbfc4e489c301fd7d"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.1_l0.json": "68fe2213aa4d573ebd76a32cb0d1e7533de6576d15ecfa036d2bf7a03966a291",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.1_l0.json": "d8207d72c4c9e2b4f7f3e091436ce80f0baa97b360780ddc50e24d33fe9f4561"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.2_l0.json": "fed3a1d6ee14f1228a5d254e5ee0ddc04f1c796e2a878a42167d69919a58841b",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.2_l0.json": "d11d151c6a36ae94aa2d0cecdf1e53ed2b75b57da0055cbcd0462c8bc087dfb9"
+    },
+    {
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.5_l0.json": "b8c79939d6e0810388eab08b431b6e1598adb232fe67979e84061d74d71229ab",
+      "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.5_l0.json": "ec95dfe9fa573c2693c37597f00088a99d7930de07fd187cc4d81dab2fcfa40b"
+    }
+  ],
+  "interpretation": "locally rerun original-rho scenario with actual aligned greedy; not claiming archived gx10 stress equivalence"
+}

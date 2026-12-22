@@ -1,0 +1,1205 @@
+{
+  "scope": "Paired fixed-path/fixed-score scenario sensitivity versus local original-rho rerun, not archived equivalence or causal/truth bounds",
+  "cells": [
+    {
+      "capacity": 0.02,
+      "lag_h": 0.0,
+      "invalid_denominator_draws": 0,
+      "policies": {
+        "random": {
+          "old_local_value": 327558.0206362206,
+          "new_value": 327536.61247372295,
+          "difference": -21.40816249769523,
+          "paired_week_absolute_range": [
+            -139.5143951345228,
+            99.81893814010509
+          ],
+          "change_fraction_of_scenario_specific_greedy": -8.766999609999271e-06,
+          "paired_week_normalized_range": [
+            -2.8436697492987585e-05,
+            1.0652962818457654e-05
+          ]
+        },
+        "fifo": {
+          "old_local_value": 1310.5531019888276,
+          "new_value": 1309.1356645950605,
+          "difference": -1.4174373937670515,
+          "paired_week_absolute_range": [
+            -4.292129497397403,
+            0.6890573701410222
+          ],
+          "change_fraction_of_scenario_specific_greedy": -2.3918118029680807e-07,
+          "paired_week_normalized_range": [
+            -6.944575211073589e-07,
+            7.937356030559907e-08
+          ]
+        },
+        "fifo_stale": {
+          "old_local_value": 334106.3927261948,
+          "new_value": 334201.797593329,
+          "difference": 95.40486713408245,
+          "paired_week_absolute_range": [
+            -9.899201474121035,
+            229.30471632111315
+          ],
+          "change_fraction_of_scenario_specific_greedy": 9.025688277070065e-06,
+          "paired_week_normalized_range": [
+            -4.7423499816165445e-06,
+            2.6179501063558474e-05
+          ]
+        },
+        "newest_flag": {
+          "old_local_value": 473260.2848959388,
+          "new_value": 473353.49840656854,
+          "difference": 93.21351062972008,
+          "paired_week_absolute_range": [
+            -48.12319313859591,
+            262.44299100224816
+          ],
+          "change_fraction_of_scenario_specific_greedy": 6.359249579493409e-06,
+          "paired_week_normalized_range": [
+            -1.0576697175546448e-05,
+            2.4713168772900676e-05
+          ]
+        },
+        "followers": {
+          "old_local_value": 844404.7859906203,
+          "new_value": 844798.2716488951,
+          "difference": 393.485658274838,
+          "paired_week_absolute_range": [
+            -1111.4383031355824,
+            1852.7424103018789
+          ],
+          "change_fraction_of_scenario_specific_greedy": 4.616186381364851e-05,
+          "paired_week_normalized_range": [
+            -0.00016321984738090002,
+            0.00024131768668387147
+          ]
+        },
+        "size_so_far": {
+          "old_local_value": 3027761.514906044,
+          "new_value": 3028295.137957218,
+          "difference": 533.6230511745416,
+          "paired_week_absolute_range": [
+            -590.9010845840912,
+            1720.9675955943871
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.107120151063514e-05,
+          "paired_week_normalized_range": [
+            -6.71141430486813e-05,
+            0.00012452142278829013
+          ]
+        },
+        "pred_virality": {
+          "old_local_value": 4386177.380197082,
+          "new_value": 4386848.1625274625,
+          "difference": 670.7823303809128,
+          "paired_week_absolute_range": [
+            -733.6328444344842,
+            2174.0228642608618
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.9340527188170817e-05,
+          "paired_week_normalized_range": [
+            -7.417860184510683e-05,
+            0.00012233207262201117
+          ]
+        },
+        "pred_virality_pois_minus_N": {
+          "old_local_value": 5115012.93490957,
+          "new_value": 5115759.859839996,
+          "difference": 746.9249304269397,
+          "paired_week_absolute_range": [
+            -797.0043816524287,
+            2336.920661521164
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.880308218911054e-05,
+          "paired_week_normalized_range": [
+            -6.570761471350606e-05,
+            0.00011180231298524854
+          ]
+        },
+        "velocity": {
+          "old_local_value": 5394502.965212428,
+          "new_value": 5395165.685762746,
+          "difference": 662.7205503184086,
+          "paired_week_absolute_range": [
+            -877.9020140587378,
+            2280.7677360055964
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.1217210502678654e-05,
+          "paired_week_normalized_range": [
+            -8.299686888089963e-05,
+            9.2758699340717e-05
+          ]
+        },
+        "hawkes": {
+          "old_local_value": 5435772.94707907,
+          "new_value": 5436461.30505756,
+          "difference": 688.3579784895919,
+          "paired_week_absolute_range": [
+            -854.8750390547787,
+            2291.588442926285
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.4455110035282992e-05,
+          "paired_week_normalized_range": [
+            -7.975174748609814e-05,
+            9.290633878937802e-05
+          ]
+        },
+        "hoarc": {
+          "old_local_value": 5428835.334825911,
+          "new_value": 5429589.9492422715,
+          "difference": 754.6144163608114,
+          "paired_week_absolute_range": [
+            -806.4900172191341,
+            2401.7966537269326
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.472553696863944e-05,
+          "paired_week_normalized_range": [
+            -7.353576849454535e-05,
+            0.00010891925098707733
+          ]
+        },
+        "pred_remaining": {
+          "old_local_value": 5388135.22720621,
+          "new_value": 5388967.006351265,
+          "difference": 831.779145055254,
+          "paired_week_absolute_range": [
+            -746.3989230822029,
+            2442.554657259471
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.723319725956742e-05,
+          "paired_week_normalized_range": [
+            -6.090531987935632e-05,
+            0.00012027686971834428
+          ]
+        },
+        "pred_remaining_x_rho": {
+          "old_local_value": 5991221.808405696,
+          "new_value": 5992597.699910039,
+          "difference": 1375.8915043431698,
+          "paired_week_absolute_range": [
+            -1563.7759484215826,
+            4309.338369684574
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.00011052127342370266,
+          "paired_week_normalized_range": [
+            -0.00028259415626401,
+            0.0005308455059414074
+          ]
+        },
+        "greedy_oracle": {
+          "old_local_value": 6524293.443222808,
+          "new_value": 6525006.438444303,
+          "difference": 712.9952214955119,
+          "paired_week_absolute_range": [
+            -600.2859423817731,
+            2127.945927594039
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.0,
+          "paired_week_normalized_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "community_notes_observed": {
+          "old_local_value": 2256569.655154644,
+          "new_value": 2256739.4527878948,
+          "difference": 169.79763325040403,
+          "paired_week_absolute_range": [
+            -86.11825167752285,
+            417.99797843538863
+          ],
+          "change_fraction_of_scenario_specific_greedy": -1.1771232249713215e-05,
+          "paired_week_normalized_range": [
+            -7.82783246387711e-05,
+            5.046880166706678e-05
+          ]
+        }
+      },
+      "paired_normalized_gap_changes": {
+        "pred_remaining-velocity": {
+          "point": 2.6015986756685585e-05,
+          "paired_week_range": [
+            2.4527150790543456e-06,
+            4.761511007384943e-05
+          ]
+        },
+        "pred_remaining-pred_virality_pois_minus_N": {
+          "point": 8.430115070207078e-06,
+          "paired_week_range": [
+            -7.239848057869272e-06,
+            2.0012014603314672e-05
+          ]
+        },
+        "pred_remaining-hoarc": {
+          "point": 1.2507660290815223e-05,
+          "paired_week_range": [
+            -9.836987462156577e-06,
+            3.510337858571121e-05
+          ]
+        }
+      }
+    },
+    {
+      "capacity": 0.05,
+      "lag_h": 0.0,
+      "invalid_denominator_draws": 0,
+      "policies": {
+        "random": {
+          "old_local_value": 907433.6707414209,
+          "new_value": 907448.9547314954,
+          "difference": 15.283990074411122,
+          "paired_week_absolute_range": [
+            -205.85462008899194,
+            187.91426891510056
+          ],
+          "change_fraction_of_scenario_specific_greedy": -4.442534973378431e-06,
+          "paired_week_normalized_range": [
+            -1.960006359954178e-05,
+            8.048923008686922e-06
+          ]
+        },
+        "fifo": {
+          "old_local_value": 6676.084260409078,
+          "new_value": 6671.447598277298,
+          "difference": -4.63666213177752,
+          "paired_week_absolute_range": [
+            -14.317167737756249,
+            1.4012692422083295
+          ],
+          "change_fraction_of_scenario_specific_greedy": -4.593775392425616e-07,
+          "paired_week_normalized_range": [
+            -1.374761524684776e-06,
+            8.794964712480332e-08
+          ]
+        },
+        "fifo_stale": {
+          "old_local_value": 921231.746402717,
+          "new_value": 921413.4872606234,
+          "difference": 181.7408579063267,
+          "paired_week_absolute_range": [
+            78.3997217216247,
+            279.3713747225316
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.0424691398405739e-05,
+          "paired_week_normalized_range": [
+            -4.3010641212152395e-06,
+            2.5241690339573505e-05
+          ]
+        },
+        "newest_flag": {
+          "old_local_value": 1103249.5308046392,
+          "new_value": 1103476.821987431,
+          "difference": 227.29118279168324,
+          "paired_week_absolute_range": [
+            14.897021712673638,
+            450.14377134513455
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.3350698908592973e-05,
+          "paired_week_normalized_range": [
+            -1.7056942981163308e-06,
+            3.219458069286043e-05
+          ]
+        },
+        "followers": {
+          "old_local_value": 1592499.0698432878,
+          "new_value": 1592830.2088271226,
+          "difference": 331.13898383471314,
+          "paired_week_absolute_range": [
+            -1502.3905100446768,
+            1924.885792033127
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9545509595098043e-05,
+          "paired_week_normalized_range": [
+            -0.0001252233775283995,
+            0.0001413908565121847
+          ]
+        },
+        "size_so_far": {
+          "old_local_value": 6130489.5952529125,
+          "new_value": 6131145.879503027,
+          "difference": 656.2842501146733,
+          "paired_week_absolute_range": [
+            -1011.2501525545022,
+            2238.8363189154848
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9674801198799052e-05,
+          "paired_week_normalized_range": [
+            -5.182126945453003e-05,
+            7.471133034301635e-05
+          ]
+        },
+        "pred_virality": {
+          "old_local_value": 8363961.600280771,
+          "new_value": 8364778.798228112,
+          "difference": 817.1979473408501,
+          "paired_week_absolute_range": [
+            -1046.9336430540134,
+            2597.905888913577
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.981806560968913e-05,
+          "paired_week_normalized_range": [
+            -3.9123929945891754e-05,
+            6.988661190262533e-05
+          ]
+        },
+        "pred_virality_pois_minus_N": {
+          "old_local_value": 9475156.233555946,
+          "new_value": 9476001.45671736,
+          "difference": 845.2231614144985,
+          "paired_week_absolute_range": [
+            -1016.5105674608058,
+            2675.8431184287792
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.5214384869732811e-05,
+          "paired_week_normalized_range": [
+            -3.2900370230185e-05,
+            6.141156976781359e-05
+          ]
+        },
+        "velocity": {
+          "old_local_value": 9598596.468438856,
+          "new_value": 9599504.04991373,
+          "difference": 907.5814748733392,
+          "paired_week_absolute_range": [
+            -964.8652319258588,
+            2737.021696900209
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.0025964980074917e-05,
+          "paired_week_normalized_range": [
+            -3.07291145762556e-05,
+            6.863039509702739e-05
+          ]
+        },
+        "hawkes": {
+          "old_local_value": 9693558.824937142,
+          "new_value": 9694454.052594291,
+          "difference": 895.2276571498514,
+          "paired_week_absolute_range": [
+            -1000.7960687983242,
+            2750.062216386902
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.8307395699967977e-05,
+          "paired_week_normalized_range": [
+            -3.1248960860125186e-05,
+            6.561674040767296e-05
+          ]
+        },
+        "hoarc": {
+          "old_local_value": 9725378.39865659,
+          "new_value": 9726288.94328756,
+          "difference": 910.5446309705148,
+          "paired_week_absolute_range": [
+            -1000.9798042989714,
+            2746.6241429281404
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9479648467268795e-05,
+          "paired_week_normalized_range": [
+            -2.945629199402333e-05,
+            6.678690153612553e-05
+          ]
+        },
+        "pred_remaining": {
+          "old_local_value": 9798118.041101433,
+          "new_value": 9799004.532385375,
+          "difference": 886.4912839438402,
+          "paired_week_absolute_range": [
+            -998.8704325397033,
+            2730.215088459615
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.6852336715111882e-05,
+          "paired_week_normalized_range": [
+            -3.082776354684513e-05,
+            6.31428635896325e-05
+          ]
+        },
+        "pred_remaining_x_rho": {
+          "old_local_value": 10441958.361975204,
+          "new_value": 10442335.307441875,
+          "difference": 376.9454666727688,
+          "paired_week_absolute_range": [
+            -2141.88957711798,
+            2635.757925942254
+          ],
+          "change_fraction_of_scenario_specific_greedy": -3.305523411878397e-05,
+          "paired_week_normalized_range": [
+            -0.0002750514240482921,
+            0.00015357324828408624
+          ]
+        },
+        "greedy_oracle": {
+          "old_local_value": 11129232.152064728,
+          "new_value": 11130026.028110925,
+          "difference": 793.876046197227,
+          "paired_week_absolute_range": [
+            -981.20269046924,
+            2696.888176863912
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.0,
+          "paired_week_normalized_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "community_notes_observed": {
+          "old_local_value": 2256569.655154644,
+          "new_value": 2256739.4527878948,
+          "difference": 169.79763325040403,
+          "paired_week_absolute_range": [
+            -61.24735345179651,
+            420.9153177875247
+          ],
+          "change_fraction_of_scenario_specific_greedy": 7.934266551823388e-07,
+          "paired_week_normalized_range": [
+            -3.056212109003864e-05,
+            3.221124536926176e-05
+          ]
+        }
+      },
+      "paired_normalized_gap_changes": {
+        "pred_remaining-velocity": {
+          "point": -3.1736282648624214e-06,
+          "paired_week_range": [
+            -1.3527391535717286e-05,
+            5.9817509560396255e-06
+          ]
+        },
+        "pred_remaining-pred_virality_pois_minus_N": {
+          "point": 1.637951845497032e-06,
+          "paired_week_range": [
+            -5.988588386475653e-06,
+            9.291195764029447e-06
+          ]
+        },
+        "pred_remaining-hoarc": {
+          "point": -2.627311752012064e-06,
+          "paired_week_range": [
+            -1.0481746272431426e-05,
+            4.1575605951871216e-06
+          ]
+        }
+      }
+    },
+    {
+      "capacity": 0.1,
+      "lag_h": 0.0,
+      "invalid_denominator_draws": 0,
+      "policies": {
+        "random": {
+          "old_local_value": 1968515.6097607492,
+          "new_value": 1968492.6351568343,
+          "difference": -22.974603915017724,
+          "paired_week_absolute_range": [
+            -298.46420386321944,
+            209.04807790002556
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.506879072166628e-06,
+          "paired_week_normalized_range": [
+            -1.9507007754877847e-05,
+            3.648320659492554e-06
+          ]
+        },
+        "fifo": {
+          "old_local_value": 19111.95393952086,
+          "new_value": 19106.31236527493,
+          "difference": -5.641574245930002,
+          "paired_week_absolute_range": [
+            -22.671561248896044,
+            4.65522375198246
+          ],
+          "change_fraction_of_scenario_specific_greedy": -4.2634442282509823e-07,
+          "paired_week_normalized_range": [
+            -1.466913205736887e-06,
+            2.550143453997263e-07
+          ]
+        },
+        "fifo_stale": {
+          "old_local_value": 1706067.80719693,
+          "new_value": 1706124.2964746668,
+          "difference": 56.489277736847725,
+          "paired_week_absolute_range": [
+            -161.68359353890818,
+            239.39388167351805
+          ],
+          "change_fraction_of_scenario_specific_greedy": -1.522251175375966e-06,
+          "paired_week_normalized_range": [
+            -1.7194418165631525e-05,
+            1.3497035091750843e-05
+          ]
+        },
+        "newest_flag": {
+          "old_local_value": 2332860.745986441,
+          "new_value": 2333148.4061345533,
+          "difference": 287.6601481120524,
+          "paired_week_absolute_range": [
+            -81.11195045680996,
+            680.9434982263986
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.1644455727877201e-05,
+          "paired_week_normalized_range": [
+            -5.985507676375262e-06,
+            3.0082250142578198e-05
+          ]
+        },
+        "followers": {
+          "old_local_value": 2756361.6517626005,
+          "new_value": 2756865.939046711,
+          "difference": 504.2872841108583,
+          "paired_week_absolute_range": [
+            -1242.578691791523,
+            2250.193316277362
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.4482920643276174e-05,
+          "paired_week_normalized_range": [
+            -6.998091498023815e-05,
+            0.00011588747073560529
+          ]
+        },
+        "size_so_far": {
+          "old_local_value": 9922982.55941382,
+          "new_value": 9923717.999533616,
+          "difference": 735.440119795574,
+          "paired_week_absolute_range": [
+            -1188.951974490655,
+            2655.3281492416104
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.768794306689081e-05,
+          "paired_week_normalized_range": [
+            -3.1730101009611045e-05,
+            6.431208603012162e-05
+          ]
+        },
+        "pred_virality": {
+          "old_local_value": 12633727.295738988,
+          "new_value": 12634594.848206196,
+          "difference": 867.552467206493,
+          "paired_week_absolute_range": [
+            -1046.5763955046598,
+            2852.792963426102
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.8032326063899262e-05,
+          "paired_week_normalized_range": [
+            -1.7660375334238587e-05,
+            5.6211585974350044e-05
+          ]
+        },
+        "pred_virality_pois_minus_N": {
+          "old_local_value": 14060256.596581507,
+          "new_value": 14061215.74575377,
+          "difference": 959.1491722616338,
+          "paired_week_absolute_range": [
+            -984.5769217241275,
+            2989.66719591198
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9653399719099518e-05,
+          "paired_week_normalized_range": [
+            -1.030385500807862e-05,
+            5.8671940592475144e-05
+          ]
+        },
+        "velocity": {
+          "old_local_value": 13920719.18759223,
+          "new_value": 13921627.382075042,
+          "difference": 908.1944828109554,
+          "paired_week_absolute_range": [
+            -1038.1730360459228,
+            2911.730448391283
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.6755404853019407e-05,
+          "paired_week_normalized_range": [
+            -1.4485524380400404e-05,
+            5.5607465956164486e-05
+          ]
+        },
+        "hawkes": {
+          "old_local_value": 13998975.18690469,
+          "new_value": 13999936.481303737,
+          "difference": 961.2943990488857,
+          "paired_week_absolute_range": [
+            -1002.8629885067883,
+            3003.2926915605613
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9980377243489222e-05,
+          "paired_week_normalized_range": [
+            -1.247914119485438e-05,
+            5.9208360587706395e-05
+          ]
+        },
+        "hoarc": {
+          "old_local_value": 14022628.53807946,
+          "new_value": 14023586.327174969,
+          "difference": 957.7890955087496,
+          "paired_week_absolute_range": [
+            -986.0560612897592,
+            2944.9830650908602
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.9679525321891767e-05,
+          "paired_week_normalized_range": [
+            -1.205795435090251e-05,
+            5.873056240129903e-05
+          ]
+        },
+        "pred_remaining": {
+          "old_local_value": 14130299.28301476,
+          "new_value": 14131245.323629716,
+          "difference": 946.0406149583723,
+          "paired_week_absolute_range": [
+            -999.9788654483203,
+            2981.6318622621548
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.8584520003139815e-05,
+          "paired_week_normalized_range": [
+            -1.180016108197346e-05,
+            5.7780279978114625e-05
+          ]
+        },
+        "pred_remaining_x_rho": {
+          "old_local_value": 14747596.867549483,
+          "new_value": 14748864.797236305,
+          "difference": 1267.929686822623,
+          "paired_week_absolute_range": [
+            -1692.2193959708907,
+            4450.664614252306
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.7697950420634285e-05,
+          "paired_week_normalized_range": [
+            -8.158090420671005e-05,
+            0.0001479494703087863
+          ]
+        },
+        "greedy_oracle": {
+          "old_local_value": 15329149.586997524,
+          "new_value": 15329866.822387917,
+          "difference": 717.2353903949697,
+          "paired_week_absolute_range": [
+            -1178.6394716106047,
+            2784.0422315445835
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.0,
+          "paired_week_normalized_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "community_notes_observed": {
+          "old_local_value": 2256569.655154644,
+          "new_value": 2256739.4527878948,
+          "difference": 169.79763325040403,
+          "paired_week_absolute_range": [
+            -55.462931690743055,
+            405.2852915113339
+          ],
+          "change_fraction_of_scenario_specific_greedy": 4.188883329203641e-06,
+          "paired_week_normalized_range": [
+            -1.3865029045904281e-05,
+            2.330103768167015e-05
+          ]
+        }
+      },
+      "paired_normalized_gap_changes": {
+        "pred_remaining-velocity": {
+          "point": 1.829115150198471e-06,
+          "paired_week_range": [
+            -1.7260203177068329e-06,
+            5.696094367924758e-06
+          ]
+        },
+        "pred_remaining-pred_virality_pois_minus_N": {
+          "point": -1.0688797157957716e-06,
+          "paired_week_range": [
+            -4.117774645303338e-06,
+            1.979690210571974e-06
+          ]
+        },
+        "pred_remaining-hoarc": {
+          "point": -1.0950053185507236e-06,
+          "paired_week_range": [
+            -6.858945408795384e-06,
+            4.669614648314953e-06
+          ]
+        }
+      }
+    },
+    {
+      "capacity": 0.2,
+      "lag_h": 0.0,
+      "invalid_denominator_draws": 0,
+      "policies": {
+        "random": {
+          "old_local_value": 4040932.1843556776,
+          "new_value": 4040838.6496853195,
+          "difference": -93.534670358109,
+          "paired_week_absolute_range": [
+            -497.9258783920421,
+            258.6263403031674
+          ],
+          "change_fraction_of_scenario_specific_greedy": -1.4462366323353404e-05,
+          "paired_week_normalized_range": [
+            -3.3453936671654084e-05,
+            3.0013008890636237e-09
+          ]
+        },
+        "fifo": {
+          "old_local_value": 52732.73097925202,
+          "new_value": 52721.15585689801,
+          "difference": -11.575122354008045,
+          "paired_week_absolute_range": [
+            -43.80999995294156,
+            11.626602640863853
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.209722794297713e-07,
+          "paired_week_normalized_range": [
+            -2.489308774265169e-06,
+            4.802007360264563e-07
+          ]
+        },
+        "fifo_stale": {
+          "old_local_value": 3580661.6079682317,
+          "new_value": 3580834.712686028,
+          "difference": 173.10471779613,
+          "paired_week_absolute_range": [
+            -249.1296367008319,
+            605.2568841837393
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.431007337406644e-07,
+          "paired_week_normalized_range": [
+            -1.1843894715656e-05,
+            1.2557660625461817e-05
+          ]
+        },
+        "newest_flag": {
+          "old_local_value": 5079817.96534786,
+          "new_value": 5080325.059338519,
+          "difference": 507.09399065930484,
+          "paired_week_absolute_range": [
+            -80.02028481084362,
+            1233.9426929394704
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.3929072091078964e-05,
+          "paired_week_normalized_range": [
+            -8.55681626329291e-06,
+            3.8621075511285906e-05
+          ]
+        },
+        "followers": {
+          "old_local_value": 5255304.36757282,
+          "new_value": 5255913.612656085,
+          "difference": 609.2450832648756,
+          "paired_week_absolute_range": [
+            -1086.9804518421145,
+            2426.481873063901
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.8760575494936038e-05,
+          "paired_week_normalized_range": [
+            -4.461762168039701e-05,
+            8.46699609538537e-05
+          ]
+        },
+        "size_so_far": {
+          "old_local_value": 15223257.169132754,
+          "new_value": 15224118.05710458,
+          "difference": 860.8879718265234,
+          "paired_week_absolute_range": [
+            -892.1673283891239,
+            2850.977911441066
+          ],
+          "change_fraction_of_scenario_specific_greedy": 7.880335733290167e-06,
+          "paired_week_normalized_range": [
+            -1.0664657703729486e-05,
+            2.636966724264e-05
+          ]
+        },
+        "pred_virality": {
+          "old_local_value": 17512073.47209335,
+          "new_value": 17512976.960381724,
+          "difference": 903.4882883695827,
+          "paired_week_absolute_range": [
+            -900.2147460020991,
+            2934.4889019537595
+          ],
+          "change_fraction_of_scenario_specific_greedy": 4.601693507688687e-06,
+          "paired_week_normalized_range": [
+            -5.3144799224497105e-06,
+            1.4038698873800045e-05
+          ]
+        },
+        "pred_virality_pois_minus_N": {
+          "old_local_value": 18633902.747538608,
+          "new_value": 18634830.145825796,
+          "difference": 927.3982871905318,
+          "paired_week_absolute_range": [
+            -896.8546383127803,
+            2974.1681471307975
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.1504683372096665e-06,
+          "paired_week_normalized_range": [
+            -3.4217139697395592e-06,
+            9.00080800704528e-06
+          ]
+        },
+        "velocity": {
+          "old_local_value": 18506339.548902757,
+          "new_value": 18507245.734924212,
+          "difference": 906.1860214539047,
+          "paired_week_absolute_range": [
+            -910.8465371250953,
+            2957.4854920419157
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.3648861733338578e-06,
+          "paired_week_normalized_range": [
+            -4.912244898647166e-06,
+            8.797689684497678e-06
+          ]
+        },
+        "hawkes": {
+          "old_local_value": 18565880.486365937,
+          "new_value": 18566794.45301243,
+          "difference": 913.9666464881448,
+          "paired_week_absolute_range": [
+            -897.6513370242559,
+            2954.36186645822
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.6225721663220014e-06,
+          "paired_week_normalized_range": [
+            -3.981773153016732e-06,
+            8.327428709839491e-06
+          ]
+        },
+        "hoarc": {
+          "old_local_value": 18600781.438955277,
+          "new_value": 18601701.128548253,
+          "difference": 919.6895929762104,
+          "paired_week_absolute_range": [
+            -904.563220471429,
+            2971.5766113644513
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.8333586009621214e-06,
+          "paired_week_normalized_range": [
+            -3.930751753020156e-06,
+            8.94460202094105e-06
+          ]
+        },
+        "pred_remaining": {
+          "old_local_value": 18683110.450550683,
+          "new_value": 18684033.133876216,
+          "difference": 922.6833255329402,
+          "paired_week_absolute_range": [
+            -890.8459306592092,
+            2956.5556696332696
+          ],
+          "change_fraction_of_scenario_specific_greedy": 2.790544000319528e-06,
+          "paired_week_normalized_range": [
+            -3.7144774652858593e-06,
+            8.541259308275649e-06
+          ]
+        },
+        "pred_remaining_x_rho": {
+          "old_local_value": 19070739.264288634,
+          "new_value": 19071736.246539492,
+          "difference": 996.9822508593206,
+          "paired_week_absolute_range": [
+            -794.0689253235105,
+            3073.1675117347663
+          ],
+          "change_fraction_of_scenario_specific_greedy": 5.683544623158454e-06,
+          "paired_week_normalized_range": [
+            -2.2954688099713348e-05,
+            3.5316690230191564e-05
+          ]
+        },
+        "greedy_oracle": {
+          "old_local_value": 19453588.879848816,
+          "new_value": 19454493.08654672,
+          "difference": 904.2066978991788,
+          "paired_week_absolute_range": [
+            -921.9668481043839,
+            2984.670033664596
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.0,
+          "paired_week_normalized_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "community_notes_observed": {
+          "old_local_value": 2256569.655154644,
+          "new_value": 2256739.4527878948,
+          "difference": 169.79763325040403,
+          "paired_week_absolute_range": [
+            -39.39438475525458,
+            423.6277744469087
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.336598107930855e-06,
+          "paired_week_normalized_range": [
+            -8.298369319626257e-06,
+            1.7182485470196296e-05
+          ]
+        }
+      },
+      "paired_normalized_gap_changes": {
+        "pred_remaining-velocity": {
+          "point": 4.256578269769967e-07,
+          "paired_week_range": [
+            -1.861333822542879e-06,
+            2.8269630275676726e-06
+          ]
+        },
+        "pred_remaining-pred_virality_pois_minus_N": {
+          "point": -3.599243369638641e-07,
+          "paired_week_range": [
+            -1.47995392012298e-06,
+            6.407745997051181e-07
+          ]
+        },
+        "pred_remaining-hoarc": {
+          "point": -4.2814600596623176e-08,
+          "paired_week_range": [
+            -1.4385960600539005e-06,
+            1.251208269137914e-06
+          ]
+        }
+      }
+    },
+    {
+      "capacity": 0.5,
+      "lag_h": 0.0,
+      "invalid_denominator_draws": 0,
+      "policies": {
+        "random": {
+          "old_local_value": 10466154.176405326,
+          "new_value": 10466358.889816046,
+          "difference": 204.71341072001087,
+          "paired_week_absolute_range": [
+            -632.3630628661034,
+            987.3689441310764
+          ],
+          "change_fraction_of_scenario_specific_greedy": -9.804108218658403e-06,
+          "paired_week_normalized_range": [
+            -2.627937388006707e-05,
+            4.3468382825498355e-06
+          ]
+        },
+        "fifo": {
+          "old_local_value": 379280.44716842216,
+          "new_value": 379274.2376928846,
+          "difference": -6.209475537611979,
+          "paired_week_absolute_range": [
+            -103.13994310765914,
+            67.1915684462106
+          ],
+          "change_fraction_of_scenario_specific_greedy": -9.500333645016956e-07,
+          "paired_week_normalized_range": [
+            -4.850527191259391e-06,
+            1.7378296869849632e-06
+          ]
+        },
+        "fifo_stale": {
+          "old_local_value": 9004432.851989016,
+          "new_value": 9004503.763052475,
+          "difference": 70.91106346138986,
+          "paired_week_absolute_range": [
+            -656.8193822122136,
+            780.5664199895965
+          ],
+          "change_fraction_of_scenario_specific_greedy": -1.3026421183393033e-05,
+          "paired_week_normalized_range": [
+            -2.7659197125926016e-05,
+            2.6224112223027778e-06
+          ]
+        },
+        "newest_flag": {
+          "old_local_value": 11980258.672927769,
+          "new_value": 11981161.61904443,
+          "difference": 902.9461166638212,
+          "paired_week_absolute_range": [
+            -139.53457593180974,
+            1955.9594971956424
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.7956872437996374e-05,
+          "paired_week_normalized_range": [
+            1.0737603669624956e-06,
+            3.761735162385871e-05
+          ]
+        },
+        "followers": {
+          "old_local_value": 13380875.081989735,
+          "new_value": 13381773.2449066,
+          "difference": 898.1629168650106,
+          "paired_week_absolute_range": [
+            -1043.0835573154231,
+            2794.7308507703406
+          ],
+          "change_fraction_of_scenario_specific_greedy": 1.5240536637373125e-05,
+          "paired_week_normalized_range": [
+            -1.9706290198628905e-05,
+            4.918036941563841e-05
+          ]
+        },
+        "size_so_far": {
+          "old_local_value": 21736630.22878769,
+          "new_value": 21737540.552944407,
+          "difference": 910.3241567162622,
+          "paired_week_absolute_range": [
+            -1086.6853436016186,
+            2805.1065944166776
+          ],
+          "change_fraction_of_scenario_specific_greedy": 8.115580524270527e-07,
+          "paired_week_normalized_range": [
+            -3.5626729454923953e-06,
+            5.013411480658813e-06
+          ]
+        },
+        "pred_virality": {
+          "old_local_value": 22369660.433691353,
+          "new_value": 22370575.662251797,
+          "difference": 915.2285604463832,
+          "paired_week_absolute_range": [
+            -1083.8904496185453,
+            2839.033787134616
+          ],
+          "change_fraction_of_scenario_specific_greedy": -1.0775202041735099e-07,
+          "paired_week_normalized_range": [
+            -2.3258466839204405e-06,
+            1.894307941233131e-06
+          ]
+        },
+        "pred_virality_pois_minus_N": {
+          "old_local_value": 22687296.684602857,
+          "new_value": 22688210.76672752,
+          "difference": 914.0821246612468,
+          "paired_week_absolute_range": [
+            -1086.4080316709296,
+            2839.9127111780585
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.264633825609934e-07,
+          "paired_week_normalized_range": [
+            -2.3396107806994414e-06,
+            5.070846072707799e-07
+          ]
+        },
+        "velocity": {
+          "old_local_value": 22662299.273887873,
+          "new_value": 22663213.834446356,
+          "difference": 914.5605584818404,
+          "paired_week_absolute_range": [
+            -1084.540317180715,
+            2843.0377485763165
+          ],
+          "change_fraction_of_scenario_specific_greedy": -6.608298610544239e-07,
+          "paired_week_normalized_range": [
+            -2.2650696947346114e-06,
+            5.669638040967094e-07
+          ]
+        },
+        "hawkes": {
+          "old_local_value": 22678811.182682715,
+          "new_value": 22679725.011684842,
+          "difference": 913.8290021303401,
+          "paired_week_absolute_range": [
+            -1086.0801060321392,
+            2839.898886549984
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.223179664395118e-07,
+          "paired_week_normalized_range": [
+            -2.3102107821165728e-06,
+            4.946073909106728e-07
+          ]
+        },
+        "hoarc": {
+          "old_local_value": 22700245.06422735,
+          "new_value": 22701159.963922948,
+          "difference": 914.8996955988405,
+          "paired_week_absolute_range": [
+            -1081.9065270992492,
+            2838.604923979144
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.139656640342551e-07,
+          "paired_week_normalized_range": [
+            -2.346101089548136e-06,
+            4.833394745135109e-07
+          ]
+        },
+        "pred_remaining": {
+          "old_local_value": 22706825.12877561,
+          "new_value": 22707739.479309514,
+          "difference": 914.3505339066614,
+          "paired_week_absolute_range": [
+            -1083.702784476988,
+            2838.949154856034
+          ],
+          "change_fraction_of_scenario_specific_greedy": -7.497123782895798e-07,
+          "paired_week_normalized_range": [
+            -2.40825473507289e-06,
+            4.5307425202423254e-07
+          ]
+        },
+        "pred_remaining_x_rho": {
+          "old_local_value": 22790883.791154437,
+          "new_value": 22791665.892992683,
+          "difference": 782.101838244067,
+          "paired_week_absolute_range": [
+            -1177.8994225976144,
+            2725.348904205196
+          ],
+          "change_fraction_of_scenario_specific_greedy": -6.671706303196245e-06,
+          "paired_week_normalized_range": [
+            -1.4187831561923714e-05,
+            -6.758355719949103e-07
+          ]
+        },
+        "greedy_oracle": {
+          "old_local_value": 22913155.73413936,
+          "new_value": 22914095.72820412,
+          "difference": 939.9940647629264,
+          "paired_week_absolute_range": [
+            -1056.4580662690598,
+            2875.1242842428524
+          ],
+          "change_fraction_of_scenario_specific_greedy": 0.0,
+          "paired_week_normalized_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "community_notes_observed": {
+          "old_local_value": 2256569.655154644,
+          "new_value": 2256739.4527878948,
+          "difference": 169.79763325040403,
+          "paired_week_absolute_range": [
+            -54.425607538058465,
+            405.8355486348893
+          ],
+          "change_fraction_of_scenario_specific_greedy": 3.370137380304117e-06,
+          "paired_week_normalized_range": [
+            -5.669034089943528e-06,
+            1.4088252374675272e-05
+          ]
+        }
+      },
+      "paired_normalized_gap_changes": {
+        "pred_remaining-velocity": {
+          "point": -8.888251701983339e-08,
+          "paired_week_range": [
+            -4.180408130166006e-07,
+            2.289880668628127e-07
+          ]
+        },
+        "pred_remaining-pred_virality_pois_minus_N": {
+          "point": -2.3248995502421835e-08,
+          "paired_week_range": [
+            -3.0525345278386556e-07,
+            2.394288204057777e-07
+          ]
+        },
+        "pred_remaining-hoarc": {
+          "point": -3.574671407491348e-08,
+          "paired_week_range": [
+            -1.6290551939870634e-07,
+            7.575797324150272e-08
+          ]
+        }
+      }
+    }
+  ]
+}

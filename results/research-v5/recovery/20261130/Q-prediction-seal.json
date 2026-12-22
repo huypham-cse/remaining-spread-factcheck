@@ -1,0 +1,48 @@
+{
+  "status": "predictions_sealed_before_target_truth",
+  "target_ids_sha256": "be3a70dc3c85ea2f6299c2b7476e92a16eb7d26b88226d3acdc69cfc35c141d8",
+  "age_sha256": "70f9c6a84a7dfa10bdf60b2cbcd1f4522d318e178ad0e32e6558492967312681",
+  "prediction_sha256": "f2dcbc48517e3e0ae63755b09b2b0a2fb54904e1665f029b6b9bbf82f08965e9",
+  "contains_target_Y0": false,
+  "support": {
+    "original_n": 16828,
+    "retained_n": 16828,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 104,
+    "retained_ids_sha256": "be3a70dc3c85ea2f6299c2b7476e92a16eb7d26b88226d3acdc69cfc35c141d8",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "retained": {
+      "n": 16828,
+      "mean_age_h": 21.428645709531732,
+      "mean_log_followers": 11.662429570448111,
+      "month_counts": {
+        "2022-10": 36,
+        "2022-11": 112,
+        "2022-12": 97,
+        "2023-01": 102,
+        "2023-02": 136,
+        "2023-03": 222,
+        "2023-04": 350,
+        "2023-05": 457,
+        "2023-06": 506,
+        "2023-07": 523,
+        "2023-08": 814,
+        "2023-09": 706,
+        "2023-10": 1309,
+        "2023-11": 1226,
+        "2023-12": 1502,
+        "2024-01": 1741,
+        "2024-02": 1324,
+        "2024-03": 1680,
+        "2024-04": 1684,
+        "2024-05": 1719,
+        "2024-06": 582
+      }
+    },
+    "excluded": {
+      "n": 0
+    },
+    "mean_matching_distance": 0.18758536365191994
+  },
+  "whole_target_n": 16828
+}

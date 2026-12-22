@@ -1,0 +1,3752 @@
+{
+  "cells": {
+    "twitter-matched-false": {
+      "n_eval": 575,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7428559267011777,
+              "conditional_mixture_range": [
+                0.46761141620166174,
+                0.9112739123091107
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7182900542031644,
+              "conditional_mixture_range": [
+                0.47025492595731705,
+                0.8900821536984156
+              ]
+            },
+            "full_terminal": {
+              "point": 0.590208241550699,
+              "conditional_mixture_range": [
+                0.34161974473570983,
+                0.792046738508469
+              ]
+            },
+            "velocity": {
+              "point": 0.7211893392759148,
+              "conditional_mixture_range": [
+                0.47482047092795493,
+                0.8904930425747278
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.6970808529426866,
+              "conditional_mixture_range": [
+                0.445168874755144,
+                0.8720595964000045
+              ]
+            },
+            "size_so_far": {
+              "point": 0.4702792343239407,
+              "conditional_mixture_range": [
+                0.25224441177649215,
+                0.6904774283803341
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7768873698276522,
+              "conditional_mixture_range": [
+                0.6068024529579839,
+                0.8877682864750263
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6547406445917143,
+              "conditional_mixture_range": [
+                0.40431484811070734,
+                0.8489810348189996
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6554536571094024,
+              "conditional_mixture_range": [
+                0.4060283713529962,
+                0.8456896712746965
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6443730114228783,
+              "conditional_mixture_range": [
+                0.4037549956919525,
+                0.8444749862392099
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.720508621458984,
+              "conditional_mixture_range": [
+                0.47237013172329695,
+                0.8986192410032887
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.15264768515047872,
+              "conditional_mixture_range": [
+                -0.0038826044502884363,
+                0.41312116716393377
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.024565872498013376,
+              "conditional_mixture_range": [
+                -0.17611694369847491,
+                0.20710962998598087
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.06453240304101542,
+              "conditional_mixture_range": [
+                -0.1567746364178191,
+                0.341423051191123
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08811528210946332,
+              "conditional_mixture_range": [
+                -0.07943203008732137,
+                0.2849692485509491
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0007130125176880567,
+              "conditional_mixture_range": [
+                -0.10786746657983642,
+                0.09102632878296892
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.08740226959177526,
+              "conditional_mixture_range": [
+                -0.06555268798747005,
+                0.2853310557545382
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.05416476987217933,
+              "conditional_mixture_range": [
+                -0.16845231957064816,
+                0.3357206837796134
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.09848291527829942,
+              "conditional_mixture_range": [
+                -0.06399817247380955,
+                0.3074680557115247
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.07613561003610567,
+              "conditional_mixture_range": [
+                -0.06100781803219003,
+                0.27170476055345927
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.022347305242193746,
+              "conditional_mixture_range": [
+                -0.16426094279926504,
+                0.1183650561281497
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7715335385590928,
+              "conditional_mixture_range": [
+                0.5736734782569888,
+                0.8920917381821696
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7536929485770979,
+              "conditional_mixture_range": [
+                0.5549865966700904,
+                0.8796093129841647
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6435810938307504,
+              "conditional_mixture_range": [
+                0.4484007719706637,
+                0.7971980426649229
+              ]
+            },
+            "velocity": {
+              "point": 0.7558400790087553,
+              "conditional_mixture_range": [
+                0.547627438812867,
+                0.8758912893501948
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7419043670951548,
+              "conditional_mixture_range": [
+                0.5308495769994721,
+                0.8681276651434222
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5179859796477232,
+              "conditional_mixture_range": [
+                0.325230898618548,
+                0.6971217335942373
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8034980403727131,
+              "conditional_mixture_range": [
+                0.69595448332467,
+                0.8864700824006831
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7052633372303101,
+              "conditional_mixture_range": [
+                0.5023041053950505,
+                0.8491363538699488
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7095932877651487,
+              "conditional_mixture_range": [
+                0.5109158319781778,
+                0.8519805253112456
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7064128767786538,
+              "conditional_mixture_range": [
+                0.4930944374545264,
+                0.8476824747544884
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7571440018470901,
+              "conditional_mixture_range": [
+                0.555899101179333,
+                0.8855977319615668
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.12795244472834238,
+              "conditional_mixture_range": [
+                0.011797602921419825,
+                0.2916615476650847
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.017840589981994903,
+              "conditional_mixture_range": [
+                -0.09319948702163464,
+                0.11199619876789885
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.06168224339955962,
+              "conditional_mixture_range": [
+                -0.09700471805572368,
+                0.2448779261605314
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.06627020132878278,
+              "conditional_mixture_range": [
+                -0.025694344898350735,
+                0.18488616125795962
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.004329950534838739,
+              "conditional_mixture_range": [
+                -0.044646710593816676,
+                0.0644707414198958
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.06194025079394403,
+              "conditional_mixture_range": [
+                -0.02426629005045702,
+                0.18088646704406167
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.06283178294790344,
+              "conditional_mixture_range": [
+                -0.10233424715615586,
+                0.24271995217946563
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.06512066178043896,
+              "conditional_mixture_range": [
+                -0.027202549029353235,
+                0.19609641258920033
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.0507311250684362,
+              "conditional_mixture_range": [
+                -0.042390625779526694,
+                0.19086021418609986
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.014389536712002748,
+              "conditional_mixture_range": [
+                -0.08632053974552145,
+                0.05958805179224923
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8132235209555688,
+              "conditional_mixture_range": [
+                0.68474424174815,
+                0.8951576998452301
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7853380216333651,
+              "conditional_mixture_range": [
+                0.6386536309368425,
+                0.8770883517044866
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6649595442733677,
+              "conditional_mixture_range": [
+                0.5069730043950935,
+                0.7863669786086442
+              ]
+            },
+            "velocity": {
+              "point": 0.785377287859968,
+              "conditional_mixture_range": [
+                0.6311549843860973,
+                0.8753879685095933
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7949201806208157,
+              "conditional_mixture_range": [
+                0.6630303903453708,
+                0.8787029127999813
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5613482483633174,
+              "conditional_mixture_range": [
+                0.40833468081396873,
+                0.6964740430756934
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8145817512774606,
+              "conditional_mixture_range": [
+                0.7314718350036067,
+                0.8750052892906338
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7658537042027503,
+              "conditional_mixture_range": [
+                0.6222163482259611,
+                0.8652948982675261
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7685282283423128,
+              "conditional_mixture_range": [
+                0.621746030190125,
+                0.8675639282785502
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.756663515874657,
+              "conditional_mixture_range": [
+                0.5894306088901347,
+                0.868016214818123
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.799677212793071,
+              "conditional_mixture_range": [
+                0.6536281034984436,
+                0.8864877475085099
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.14826397668220123,
+              "conditional_mixture_range": [
+                0.05463156459100334,
+                0.29280760635035347
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.02788549932220369,
+              "conditional_mixture_range": [
+                -0.036632234893286264,
+                0.1310593615568277
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.10089415992938278,
+              "conditional_mixture_range": [
+                -0.03605329502590053,
+                0.25670045593447466
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.04736981675281845,
+              "conditional_mixture_range": [
+                -0.027530380591645462,
+                0.1650669934381883
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0026745241395625535,
+              "conditional_mixture_range": [
+                -0.05215546486444545,
+                0.07136725014330864
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.0446952926132559,
+              "conditional_mixture_range": [
+                -0.02445749064667496,
+                0.15434342932841302
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.09170397160128939,
+              "conditional_mixture_range": [
+                -0.04211278079528949,
+                0.2533978476469935
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.056560005080911836,
+              "conditional_mixture_range": [
+                -0.030732971296507983,
+                0.18809175523610877
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.04301369691841404,
+              "conditional_mixture_range": [
+                -0.059424961945403615,
+                0.1707746654840613
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.01354630816249779,
+              "conditional_mixture_range": [
+                -0.10179575665106613,
+                0.056417837055878245
+              ]
+            }
+          }
+        }
+      }
+    },
+    "twitter-matched-all": {
+      "n_eval": 2139,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7717863130424444,
+              "conditional_mixture_range": [
+                0.6612426833763425,
+                0.8588585641872809
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7377802087318567,
+              "conditional_mixture_range": [
+                0.630724036192708,
+                0.8248604888460037
+              ]
+            },
+            "full_terminal": {
+              "point": 0.5083483040701896,
+              "conditional_mixture_range": [
+                0.40248586259649016,
+                0.6169405312314133
+              ]
+            },
+            "velocity": {
+              "point": 0.7422031451839267,
+              "conditional_mixture_range": [
+                0.6453821765508554,
+                0.8286572074131066
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.722403247377631,
+              "conditional_mixture_range": [
+                0.6216322354773851,
+                0.810641604261939
+              ]
+            },
+            "size_so_far": {
+              "point": 0.40222521357332786,
+              "conditional_mixture_range": [
+                0.2973487319446724,
+                0.514289609976762
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.6715987825977072,
+              "conditional_mixture_range": [
+                0.5782332918514974,
+                0.7543823074427352
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6749079637480653,
+              "conditional_mixture_range": [
+                0.5637916888438138,
+                0.7708038342711809
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6672748793793443,
+              "conditional_mixture_range": [
+                0.5547092162340351,
+                0.7629278539006404
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.667158651940075,
+              "conditional_mixture_range": [
+                0.5561707018394236,
+                0.770693427855778
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7582814123037735,
+              "conditional_mixture_range": [
+                0.6483944870091253,
+                0.8473341278862384
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.2634380089722549,
+              "conditional_mixture_range": [
+                0.16104263354851533,
+                0.37736572669087415
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.03400610431058776,
+              "conditional_mixture_range": [
+                -0.05121019403176925,
+                0.1203832334571858
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.16655965967787564,
+              "conditional_mixture_range": [
+                0.06493910480725738,
+                0.2798718612991202
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.09687834929437918,
+              "conditional_mixture_range": [
+                0.026204861854965386,
+                0.17845978243755678
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.007633084368720971,
+              "conditional_mixture_range": [
+                -0.05254282276595373,
+                0.0282528082914587
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.10451143366310016,
+              "conditional_mixture_range": [
+                0.03683608858078481,
+                0.1922479238200165
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.15881034786988532,
+              "conditional_mixture_range": [
+                0.05228829537961016,
+                0.27580900747548587
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1046276611023695,
+              "conditional_mixture_range": [
+                0.027464489633327347,
+                0.1936972293538091
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.09112276036369857,
+              "conditional_mixture_range": [
+                0.019390026349168057,
+                0.175682294032968
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.01350490073867094,
+              "conditional_mixture_range": [
+                -0.07305913065192013,
+                0.04548307857770681
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8092282089739486,
+              "conditional_mixture_range": [
+                0.7268352185548147,
+                0.8681593264483957
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7862715457346497,
+              "conditional_mixture_range": [
+                0.7096362430042576,
+                0.8469869743780671
+              ]
+            },
+            "full_terminal": {
+              "point": 0.5941979690913394,
+              "conditional_mixture_range": [
+                0.5041848727232846,
+                0.6736097309501455
+              ]
+            },
+            "velocity": {
+              "point": 0.7896982454747956,
+              "conditional_mixture_range": [
+                0.7131165188039423,
+                0.8523969667372512
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7806817000472723,
+              "conditional_mixture_range": [
+                0.7044827018620903,
+                0.8405366834498629
+              ]
+            },
+            "size_so_far": {
+              "point": 0.44827413741413763,
+              "conditional_mixture_range": [
+                0.3699642661408546,
+                0.5325080329851178
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7255776990494583,
+              "conditional_mixture_range": [
+                0.6710165613589992,
+                0.7801043758043887
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7478560748171815,
+              "conditional_mixture_range": [
+                0.6669472861359641,
+                0.8123508777531152
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7466411094481789,
+              "conditional_mixture_range": [
+                0.6660505055386262,
+                0.8156182307647558
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7385933562390818,
+              "conditional_mixture_range": [
+                0.6555412202770594,
+                0.808544998171034
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7975750577921715,
+              "conditional_mixture_range": [
+                0.7108546184647683,
+                0.8602976277548744
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.21503023988260922,
+              "conditional_mixture_range": [
+                0.15263326723284598,
+                0.2922468730892527
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.022956663239298812,
+              "conditional_mixture_range": [
+                -0.025883348815954922,
+                0.07005704325003456
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.1536581057258421,
+              "conditional_mixture_range": [
+                0.07865691441563745,
+                0.23503886502850063
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.06137213415676712,
+              "conditional_mixture_range": [
+                0.0189733475095926,
+                0.10877190644468294
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0012149653690026407,
+              "conditional_mixture_range": [
+                -0.030511598081498243,
+                0.02664490706603945
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.06258709952576975,
+              "conditional_mixture_range": [
+                0.017185476689851674,
+                0.11238485566521488
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.14439538714774253,
+              "conditional_mixture_range": [
+                0.07126530716330783,
+                0.22300984149719366
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.0706348527348667,
+              "conditional_mixture_range": [
+                0.023825195587956528,
+                0.12011466230279036
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.05898170155308976,
+              "conditional_mixture_range": [
+                0.007760642539990328,
+                0.1130294945645992
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.011653151181776933,
+              "conditional_mixture_range": [
+                -0.05089659015242346,
+                0.023088172638123898
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8529776006505209,
+              "conditional_mixture_range": [
+                0.7997835600826224,
+                0.8906284692269325
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8300985280146085,
+              "conditional_mixture_range": [
+                0.7716221810636563,
+                0.8729752668671206
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6779919403679247,
+              "conditional_mixture_range": [
+                0.6139697321400784,
+                0.7347410020376848
+              ]
+            },
+            "velocity": {
+              "point": 0.8320032018907817,
+              "conditional_mixture_range": [
+                0.7747917887979845,
+                0.8767446712964673
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8300906264331175,
+              "conditional_mixture_range": [
+                0.7737915144135205,
+                0.8729745623052676
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5465387992898897,
+              "conditional_mixture_range": [
+                0.4797421902309069,
+                0.6086606876517004
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7925926104791806,
+              "conditional_mixture_range": [
+                0.7567066063200125,
+                0.8269581223252835
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.8074515063340229,
+              "conditional_mixture_range": [
+                0.742019310270219,
+                0.8542329178542133
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.8046658809373121,
+              "conditional_mixture_range": [
+                0.7419374038673677,
+                0.850994010834809
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.8017007888745356,
+              "conditional_mixture_range": [
+                0.7302673158876936,
+                0.8510553104087853
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.844958129251026,
+              "conditional_mixture_range": [
+                0.7860646480326902,
+                0.8877520694764262
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.17498566028259627,
+              "conditional_mixture_range": [
+                0.129125921698354,
+                0.23059851013500898
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.022879072635912392,
+              "conditional_mixture_range": [
+                -0.00937145987403822,
+                0.05942935297090345
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.12945956596609817,
+              "conditional_mixture_range": [
+                0.07280944788966226,
+                0.193502299088287
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.0455260943164981,
+              "conditional_mixture_range": [
+                0.01510158005853803,
+                0.08150260525312862
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.002785625396710678,
+              "conditional_mixture_range": [
+                -0.025716036697070198,
+                0.01610266509152659
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.04831171971320878,
+              "conditional_mixture_range": [
+                0.01861966523412171,
+                0.08396053080397137
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.12370884850661094,
+              "conditional_mixture_range": [
+                0.06742340661525267,
+                0.18771197070635012
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.05127681177598532,
+              "conditional_mixture_range": [
+                0.01709687888282947,
+                0.09230072747170805
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.043257340376490414,
+              "conditional_mixture_range": [
+                0.0051469370341211415,
+                0.089715457356278
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.008019471399494906,
+              "conditional_mixture_range": [
+                -0.038192001196463495,
+                0.02319650796139808
+              ]
+            }
+          }
+        }
+      }
+    },
+    "twitter-raw-false": {
+      "n_eval": 575,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.694343199696853,
+              "conditional_mixture_range": [
+                0.43731411542562565,
+                0.8937403250163071
+              ]
+            },
+            "age_velocity": {
+              "point": 0.6609869036188789,
+              "conditional_mixture_range": [
+                0.39249099962991824,
+                0.8782075705990019
+              ]
+            },
+            "full_terminal": {
+              "point": 0.48874589122269774,
+              "conditional_mixture_range": [
+                0.2739568108493405,
+                0.7048388187081521
+              ]
+            },
+            "velocity": {
+              "point": 0.6781195355041156,
+              "conditional_mixture_range": [
+                0.39862223464091073,
+                0.8738744761468076
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.6609399556884233,
+              "conditional_mixture_range": [
+                0.3937248927996881,
+                0.8650561318439304
+              ]
+            },
+            "size_so_far": {
+              "point": 0.4185964124900604,
+              "conditional_mixture_range": [
+                0.22190699473740433,
+                0.6448108655467248
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.646724012148438,
+              "conditional_mixture_range": [
+                0.4548312807273522,
+                0.8257370270256562
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6060436615711333,
+              "conditional_mixture_range": [
+                0.3564223752142591,
+                0.8234480631347697
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6102478284932643,
+              "conditional_mixture_range": [
+                0.36465719935335417,
+                0.8220166989070581
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.5956889315310729,
+              "conditional_mixture_range": [
+                0.34767765939768835,
+                0.8173167734605631
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.6799754946673519,
+              "conditional_mixture_range": [
+                0.41524267756070926,
+                0.8860974173772818
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.2055973084741553,
+              "conditional_mixture_range": [
+                0.011834417645189905,
+                0.44010691321613743
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.03335629607797409,
+              "conditional_mixture_range": [
+                -0.16637662885915896,
+                0.2191615528322299
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.11729777034843573,
+              "conditional_mixture_range": [
+                -0.0801204834887842,
+                0.3528898507087441
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.0882995381257196,
+              "conditional_mixture_range": [
+                -0.08583487623356878,
+                0.28320317718350874
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0042041669221309546,
+              "conditional_mixture_range": [
+                -0.05678666618248393,
+                0.07267152456823311
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.08409537120358865,
+              "conditional_mixture_range": [
+                -0.08849468129884416,
+                0.27594178536355046
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.10694304030837509,
+              "conditional_mixture_range": [
+                -0.08429590097752453,
+                0.3400723083483231
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.09865426816578023,
+              "conditional_mixture_range": [
+                -0.07287639588644224,
+                0.2866265481004506
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.084286563136279,
+              "conditional_mixture_range": [
+                -0.08289903064708155,
+                0.2784862050613856
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.014367705029501219,
+              "conditional_mixture_range": [
+                -0.1715981950201515,
+                0.15825936549278405
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7478673826928202,
+              "conditional_mixture_range": [
+                0.5493118985926979,
+                0.8814334619868588
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7224116548514082,
+              "conditional_mixture_range": [
+                0.5092265519701159,
+                0.8706129925049997
+              ]
+            },
+            "full_terminal": {
+              "point": 0.552050495780467,
+              "conditional_mixture_range": [
+                0.36735512113679714,
+                0.7295835378643806
+              ]
+            },
+            "velocity": {
+              "point": 0.7264907521431262,
+              "conditional_mixture_range": [
+                0.511935214103233,
+                0.8760022691992028
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7232765177344052,
+              "conditional_mixture_range": [
+                0.5055297660874768,
+                0.8762507841117544
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5060619899146067,
+              "conditional_mixture_range": [
+                0.3180568101386591,
+                0.6860763926784486
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7194648429069298,
+              "conditional_mixture_range": [
+                0.5767467078947034,
+                0.836992837959538
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6638687117501462,
+              "conditional_mixture_range": [
+                0.4673194288097212,
+                0.8199326296082611
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6703406798134723,
+              "conditional_mixture_range": [
+                0.47272044913794403,
+                0.8230984431456758
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6722884286742721,
+              "conditional_mixture_range": [
+                0.46597410275739815,
+                0.8302025906748276
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.741047734370656,
+              "conditional_mixture_range": [
+                0.5327569295113711,
+                0.8830874123590094
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.19581688691235313,
+              "conditional_mixture_range": [
+                0.04909294771756617,
+                0.3844794270612393
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.02545572784141198,
+              "conditional_mixture_range": [
+                -0.07206614856084739,
+                0.13541387372221853
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.11181821596967915,
+              "conditional_mixture_range": [
+                -0.047858260731256146,
+                0.30467153012310444
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08399867094267396,
+              "conditional_mixture_range": [
+                -0.02543084679580762,
+                0.22561275175198178
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.006471968063326131,
+              "conditional_mixture_range": [
+                -0.044148116393145954,
+                0.0762282343561453
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.07752670287934785,
+              "conditional_mixture_range": [
+                -0.03042915798234771,
+                0.21579185398766124
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.12023793289380498,
+              "conditional_mixture_range": [
+                -0.04255002299293099,
+                0.33058493628772656
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.07557895401854817,
+              "conditional_mixture_range": [
+                -0.06788566537230419,
+                0.21358259940397414
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.06875930569638385,
+              "conditional_mixture_range": [
+                -0.0404023555370417,
+                0.21107495345930594
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.006819648322164329,
+              "conditional_mixture_range": [
+                -0.10891581137372398,
+                0.11642640724029264
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8108421907096648,
+              "conditional_mixture_range": [
+                0.6327216269804631,
+                0.9097338071920994
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7666294686851658,
+              "conditional_mixture_range": [
+                0.5877910994191535,
+                0.8767539500076731
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6242870702547176,
+              "conditional_mixture_range": [
+                0.4547168474113291,
+                0.7548153803215132
+              ]
+            },
+            "velocity": {
+              "point": 0.7661535755696015,
+              "conditional_mixture_range": [
+                0.5912250573484588,
+                0.8835824450678168
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7697472869804007,
+              "conditional_mixture_range": [
+                0.5914179639542558,
+                0.8840978127075666
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5478020217708045,
+              "conditional_mixture_range": [
+                0.3800442422077828,
+                0.6959121580087162
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7791288419571101,
+              "conditional_mixture_range": [
+                0.6781895774623087,
+                0.8553457513127533
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7291769099319543,
+              "conditional_mixture_range": [
+                0.5577241229554151,
+                0.8518665205372333
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7314169448187384,
+              "conditional_mixture_range": [
+                0.5592493797716324,
+                0.8535983809704828
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7542342805913355,
+              "conditional_mixture_range": [
+                0.5667896746671496,
+                0.8626083775034459
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8187378949132057,
+              "conditional_mixture_range": [
+                0.6288481413846236,
+                0.9123046892819948
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.1865551204549472,
+              "conditional_mixture_range": [
+                0.07687560573199895,
+                0.35693255972195864
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.04421272202449904,
+              "conditional_mixture_range": [
+                -0.06453053749952077,
+                0.19324804535998916
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.10488983967723678,
+              "conditional_mixture_range": [
+                -0.018649497238852203,
+                0.26752479987198674
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08166528077771043,
+              "conditional_mixture_range": [
+                -0.01749462780764477,
+                0.23928570557016335
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0022400348867840396,
+              "conditional_mixture_range": [
+                -0.04747591471307778,
+                0.062020448409253325
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.0794252458909264,
+              "conditional_mixture_range": [
+                -0.014857481371736347,
+                0.22964937445998376
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.12994721033661777,
+              "conditional_mixture_range": [
+                -0.019698399468291987,
+                0.33614554125056284
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.05660791011832942,
+              "conditional_mixture_range": [
+                -0.1258658068849668,
+                0.20059412479691205
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.06450361432187021,
+              "conditional_mixture_range": [
+                -0.045540126042037166,
+                0.1963514247887854
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": 0.007895704203540794,
+              "conditional_mixture_range": [
+                -0.06483991982923781,
+                0.15459166389181614
+              ]
+            }
+          }
+        }
+      }
+    },
+    "twitter-raw-all": {
+      "n_eval": 2139,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.6830872168951014,
+              "conditional_mixture_range": [
+                0.555303720798112,
+                0.8087894001658716
+              ]
+            },
+            "age_velocity": {
+              "point": 0.6628463366421208,
+              "conditional_mixture_range": [
+                0.521576548174677,
+                0.7892677217736717
+              ]
+            },
+            "full_terminal": {
+              "point": 0.4121953603329015,
+              "conditional_mixture_range": [
+                0.2912217705550683,
+                0.5470014240174377
+              ]
+            },
+            "velocity": {
+              "point": 0.6697906908954055,
+              "conditional_mixture_range": [
+                0.5510056034671558,
+                0.7848388267289776
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.6558451570791846,
+              "conditional_mixture_range": [
+                0.5397802541241719,
+                0.7715859246699892
+              ]
+            },
+            "size_so_far": {
+              "point": 0.34410156162353667,
+              "conditional_mixture_range": [
+                0.2395742511648627,
+                0.46086187646203
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.624792336554763,
+              "conditional_mixture_range": [
+                0.513656284341613,
+                0.7272977784042169
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.5925598482402776,
+              "conditional_mixture_range": [
+                0.4716843933698641,
+                0.7107258128214696
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.5885740834634685,
+              "conditional_mixture_range": [
+                0.46955443110033934,
+                0.7112053375689931
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.5800670481379242,
+              "conditional_mixture_range": [
+                0.44209260612010864,
+                0.7117701444241112
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.6713750552144392,
+              "conditional_mixture_range": [
+                0.5399585219099113,
+                0.7974376555105488
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.27089185656219994,
+              "conditional_mixture_range": [
+                0.15278287384049538,
+                0.4099747936103671
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.020240880252980525,
+              "conditional_mixture_range": [
+                -0.08362857680033854,
+                0.12326138648112966
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.1803644879073762,
+              "conditional_mixture_range": [
+                0.06293702504827671,
+                0.30817939708642667
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.09052736865482379,
+              "conditional_mixture_range": [
+                0.006758954600281605,
+                0.1792144154079333
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.003985764776809131,
+              "conditional_mixture_range": [
+                -0.046952768781254324,
+                0.028694410406652767
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.09451313343163292,
+              "conditional_mixture_range": [
+                0.012139210883863034,
+                0.18514109279435192
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.16787168780502287,
+              "conditional_mixture_range": [
+                0.04796937399404657,
+                0.3004336593071933
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.10302016875717715,
+              "conditional_mixture_range": [
+                0.020056222846095692,
+                0.20701443119765622
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.09130800707651485,
+              "conditional_mixture_range": [
+                0.01487252436029443,
+                0.19868166215121463
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.011712161680662286,
+              "conditional_mixture_range": [
+                -0.08487518793890875,
+                0.0775716042550375
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.755900927902677,
+              "conditional_mixture_range": [
+                0.6532365466264244,
+                0.8446611643963721
+              ]
+            },
+            "age_velocity": {
+              "point": 0.736621040982598,
+              "conditional_mixture_range": [
+                0.6328092224734634,
+                0.8254631421651818
+              ]
+            },
+            "full_terminal": {
+              "point": 0.5178265875510382,
+              "conditional_mixture_range": [
+                0.4089428820025126,
+                0.6235687799918974
+              ]
+            },
+            "velocity": {
+              "point": 0.7376809306028894,
+              "conditional_mixture_range": [
+                0.6360225371584493,
+                0.8251253566291712
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7326602629166163,
+              "conditional_mixture_range": [
+                0.627403007182081,
+                0.8233340589510082
+              ]
+            },
+            "size_so_far": {
+              "point": 0.42381188810099424,
+              "conditional_mixture_range": [
+                0.32298139700851025,
+                0.5240392215176771
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.6911972028970144,
+              "conditional_mixture_range": [
+                0.6137231762514023,
+                0.7579292417444459
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6841362439973867,
+              "conditional_mixture_range": [
+                0.5802718436098359,
+                0.7741321111902536
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6811343052349053,
+              "conditional_mixture_range": [
+                0.5807290051502599,
+                0.7737008661743877
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6776128288626623,
+              "conditional_mixture_range": [
+                0.5684929601245661,
+                0.7723411573701612
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7511514853209988,
+              "conditional_mixture_range": [
+                0.6454906217925082,
+                0.834044414014124
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.23807434035163894,
+              "conditional_mixture_range": [
+                0.1425076766780382,
+                0.34861481752461343
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.01927988692007916,
+              "conditional_mixture_range": [
+                -0.0520922567426085,
+                0.09964492817842666
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.1663096564463486,
+              "conditional_mixture_range": [
+                0.0708962089300061,
+                0.27237272879872965
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.07176468390529031,
+              "conditional_mixture_range": [
+                0.005507429949044118,
+                0.14452709333359187
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.003001938762481568,
+              "conditional_mixture_range": [
+                -0.04296380173168545,
+                0.02286075255156562
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.0747666226677719,
+              "conditional_mixture_range": [
+                0.012766168429811178,
+                0.15027578715721487
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.15978624131162417,
+              "conditional_mixture_range": [
+                0.06117587503901307,
+                0.273728768002069
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.07828809904001474,
+              "conditional_mixture_range": [
+                0.0014886280666542003,
+                0.1638452276710974
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.07353865645833661,
+              "conditional_mixture_range": [
+                0.008296815931434534,
+                0.15293887819815266
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.004749442581678129,
+              "conditional_mixture_range": [
+                -0.06971496108786605,
+                0.053899225194598784
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8346272730095101,
+              "conditional_mixture_range": [
+                0.7618780630623362,
+                0.8894307399978106
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7965263086662645,
+              "conditional_mixture_range": [
+                0.7186355932003241,
+                0.8595881247464574
+              ]
+            },
+            "full_terminal": {
+              "point": 0.616131934896176,
+              "conditional_mixture_range": [
+                0.5278288721623022,
+                0.6970427401951489
+              ]
+            },
+            "velocity": {
+              "point": 0.7982059230633699,
+              "conditional_mixture_range": [
+                0.7227838507786328,
+                0.860388001526223
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8015737059452217,
+              "conditional_mixture_range": [
+                0.7268821149957193,
+                0.862001995632175
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5474970021612824,
+              "conditional_mixture_range": [
+                0.4558792005447088,
+                0.6372136149228875
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.7491950499724387,
+              "conditional_mixture_range": [
+                0.696867861165761,
+                0.7983200562712576
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7643838064782585,
+              "conditional_mixture_range": [
+                0.6878879215392332,
+                0.8311771100106772
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7620855439809219,
+              "conditional_mixture_range": [
+                0.6870099439237488,
+                0.8279277305696413
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7714190612092097,
+              "conditional_mixture_range": [
+                0.6919365682115322,
+                0.8396141865108578
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8355389638635895,
+              "conditional_mixture_range": [
+                0.7587897465987371,
+                0.895418682138813
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.21849533811333438,
+              "conditional_mixture_range": [
+                0.14371153892320868,
+                0.3076242554670951
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.0381009643432458,
+              "conditional_mixture_range": [
+                -0.010836688506076574,
+                0.10063098982008666
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.1482518715820826,
+              "conditional_mixture_range": [
+                0.059368279941858455,
+                0.23753777311205135
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.07024346653125173,
+              "conditional_mixture_range": [
+                0.012653967159894159,
+                0.13385309149545963
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0022982624973367114,
+              "conditional_mixture_range": [
+                -0.037655550330794006,
+                0.024686975847695445
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.07254172902858844,
+              "conditional_mixture_range": [
+                0.020562865096695464,
+                0.1341090005223629
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": 0.15528712631303376,
+              "conditional_mixture_range": [
+                0.07068530021729265,
+                0.25417906550400576
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.06320821180030059,
+              "conditional_mixture_range": [
+                -0.010228017776562813,
+                0.13051923683807
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.06411990265437988,
+              "conditional_mixture_range": [
+                0.008140131399853204,
+                0.1242940433202062
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": 0.0009116908540792972,
+              "conditional_mixture_range": [
+                -0.04443970621097965,
+                0.0643955756519239
+              ]
+            }
+          }
+        }
+      }
+    },
+    "weibo-matched-false": {
+      "n_eval": 2313,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7732967387084139,
+              "conditional_mixture_range": [
+                0.5970575996002285,
+                0.882479950425759
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7565253445755877,
+              "conditional_mixture_range": [
+                0.5787160187275675,
+                0.8726754177982171
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6358432219808792,
+              "conditional_mixture_range": [
+                0.451301475983498,
+                0.7880010495337577
+              ]
+            },
+            "velocity": {
+              "point": 0.7714637284180462,
+              "conditional_mixture_range": [
+                0.594320842583008,
+                0.8812204358971456
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7751590698516664,
+              "conditional_mixture_range": [
+                0.5990946980441426,
+                0.8807356499060531
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5479022282514739,
+              "conditional_mixture_range": [
+                0.3271145787443053,
+                0.727263029299352
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8847947258916665,
+              "conditional_mixture_range": [
+                0.8194458074711355,
+                0.9303519431495381
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6639445494540492,
+              "conditional_mixture_range": [
+                0.4687580615522801,
+                0.8283820474451917
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6657958143008249,
+              "conditional_mixture_range": [
+                0.47955507133339653,
+                0.821249657304395
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6196305046727547,
+              "conditional_mixture_range": [
+                0.4173779462678882,
+                0.8035150454397575
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7401378860232729,
+              "conditional_mixture_range": [
+                0.5478144285176408,
+                0.8649421633488634
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.1374535167275347,
+              "conditional_mixture_range": [
+                0.024951423773752732,
+                0.3214325997316628
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.016771394132826044,
+              "conditional_mixture_range": [
+                -0.06353481698902842,
+                0.12149804756993728
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.02810132747317015,
+              "conditional_mixture_range": [
+                -0.16003710152788214,
+                0.23538103869504365
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.10935218925436456,
+              "conditional_mixture_range": [
+                -0.023887473510904752,
+                0.2816534466443662
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0018512648467756021,
+              "conditional_mixture_range": [
+                -0.05074594630754937,
+                0.06694553281738458
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.10750092440758893,
+              "conditional_mixture_range": [
+                -0.01623630731273412,
+                0.27443001270632233
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.01621271730812442,
+              "conditional_mixture_range": [
+                -0.20096581643370307,
+                0.19298181668826164
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1536662340356591,
+              "conditional_mixture_range": [
+                0.0037733252281477434,
+                0.34511384204448414
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.1205073813505182,
+              "conditional_mixture_range": [
+                -0.023571940563897782,
+                0.2979327621118218
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.03315885268514092,
+              "conditional_mixture_range": [
+                -0.1557647616003894,
+                0.05734165117727635
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8284404226792377,
+              "conditional_mixture_range": [
+                0.7099968311794363,
+                0.9008178082151397
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8186186750385357,
+              "conditional_mixture_range": [
+                0.6818831317778842,
+                0.9016382576214858
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7128999217947893,
+              "conditional_mixture_range": [
+                0.5569206187947622,
+                0.8266619554678701
+              ]
+            },
+            "velocity": {
+              "point": 0.8285641929638871,
+              "conditional_mixture_range": [
+                0.698757706687242,
+                0.9037687805595099
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8291409759782777,
+              "conditional_mixture_range": [
+                0.6995844686407962,
+                0.9038310914605336
+              ]
+            },
+            "size_so_far": {
+              "point": 0.6456051200552044,
+              "conditional_mixture_range": [
+                0.46025790218655543,
+                0.7834304215444996
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.9140304897598261,
+              "conditional_mixture_range": [
+                0.8733412014851782,
+                0.9420376097096885
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7415918406670198,
+              "conditional_mixture_range": [
+                0.5765536747081681,
+                0.8609404435723939
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.737317988127782,
+              "conditional_mixture_range": [
+                0.5768737991972553,
+                0.858142761087277
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6996977468152321,
+              "conditional_mixture_range": [
+                0.5403663143136794,
+                0.8300625605945282
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8102936881785648,
+              "conditional_mixture_range": [
+                0.6842417261702457,
+                0.891773569328502
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.11554050088444848,
+              "conditional_mixture_range": [
+                0.030463753929761167,
+                0.24966172071724077
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.009821747640702075,
+              "conditional_mixture_range": [
+                -0.06280161555702807,
+                0.09540398898244278
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.028691918872230448,
+              "conditional_mixture_range": [
+                -0.143621946390293,
+                0.19058464119626128
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08684858201221801,
+              "conditional_mixture_range": [
+                -0.013544215436695943,
+                0.23552105110945834
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0042738525392376605,
+              "conditional_mixture_range": [
+                -0.06229537597470028,
+                0.04710328909143682
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.09112243455145566,
+              "conditional_mixture_range": [
+                -0.0007584755899759093,
+                0.2349409834043023
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.013202174979557127,
+              "conditional_mixture_range": [
+                -0.18588484199994043,
+                0.152523165726238
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1287426758640056,
+              "conditional_mixture_range": [
+                0.019524601688798524,
+                0.28194517770194166
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.11059594136333276,
+              "conditional_mixture_range": [
+                0.001740613459233303,
+                0.25307229366730905
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.01814673450067283,
+              "conditional_mixture_range": [
+                -0.09593585207835693,
+                0.045206570127294
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8727980774870258,
+              "conditional_mixture_range": [
+                0.7804053218301494,
+                0.9254243412669462
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8610680500965762,
+              "conditional_mixture_range": [
+                0.77046810539701,
+                0.917646616973725
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7915507609585306,
+              "conditional_mixture_range": [
+                0.6674337246098677,
+                0.8702241102820446
+              ]
+            },
+            "velocity": {
+              "point": 0.8657426090950405,
+              "conditional_mixture_range": [
+                0.7730253932170283,
+                0.9192988570362869
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.868462142254123,
+              "conditional_mixture_range": [
+                0.7773723483171607,
+                0.9206310922735254
+              ]
+            },
+            "size_so_far": {
+              "point": 0.7285849664788596,
+              "conditional_mixture_range": [
+                0.5918612722175893,
+                0.8262602973352535
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.941364278498979,
+              "conditional_mixture_range": [
+                0.9157810272646928,
+                0.9592799459536425
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7869400032790693,
+              "conditional_mixture_range": [
+                0.6369922026729851,
+                0.8885380576031447
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7916990928058745,
+              "conditional_mixture_range": [
+                0.6447001135390643,
+                0.8884269483787514
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.759931336667045,
+              "conditional_mixture_range": [
+                0.6113049829242932,
+                0.8709383826990261
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8650708330519368,
+              "conditional_mixture_range": [
+                0.7728878357378602,
+                0.9206867924003425
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.08124731652849515,
+              "conditional_mixture_range": [
+                0.02010340723808604,
+                0.18546017694916145
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.011730027390449505,
+              "conditional_mixture_range": [
+                -0.032058024166642676,
+                0.06830780391788556
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.004610757679461197,
+              "conditional_mixture_range": [
+                -0.1531736438540017,
+                0.12641433719384718
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08585807420795635,
+              "conditional_mixture_range": [
+                0.0019826862640339895,
+                0.2208484933288046
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.004759089526805091,
+              "conditional_mixture_range": [
+                -0.031005109778285158,
+                0.062476416950520815
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.08109898468115126,
+              "conditional_mixture_range": [
+                -0.0027347725634063506,
+                0.2111064171301013
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.03161942429148561,
+              "conditional_mixture_range": [
+                -0.18040197557209434,
+                0.10412046791342133
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.11286674081998076,
+              "conditional_mixture_range": [
+                0.023430889495796102,
+                0.24811477123949002
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.10513949638489177,
+              "conditional_mixture_range": [
+                0.017956229688292687,
+                0.2444851560791013
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.007727244435088984,
+              "conditional_mixture_range": [
+                -0.05316696185445118,
+                0.037761074698256646
+              ]
+            }
+          }
+        }
+      }
+    },
+    "weibo-matched-all": {
+      "n_eval": 4664,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7816118096100613,
+              "conditional_mixture_range": [
+                0.649519713166282,
+                0.8726107727155674
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7622517479498236,
+              "conditional_mixture_range": [
+                0.6256859059289681,
+                0.8590508548265882
+              ]
+            },
+            "full_terminal": {
+              "point": 0.65965906269675,
+              "conditional_mixture_range": [
+                0.5228784164192225,
+                0.7766906436913388
+              ]
+            },
+            "velocity": {
+              "point": 0.7655512658542778,
+              "conditional_mixture_range": [
+                0.6272083501572319,
+                0.860193210967196
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7635562624427247,
+              "conditional_mixture_range": [
+                0.6255057153288934,
+                0.8558219782741282
+              ]
+            },
+            "size_so_far": {
+              "point": 0.5573372738871162,
+              "conditional_mixture_range": [
+                0.40284141272211255,
+                0.7012470401872849
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8791661045232079,
+              "conditional_mixture_range": [
+                0.8276708858877635,
+                0.9150378036278003
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6681828826064398,
+              "conditional_mixture_range": [
+                0.5021669144831216,
+                0.8095475217267669
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6683754189777894,
+              "conditional_mixture_range": [
+                0.5210196897411199,
+                0.8066785873849515
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6312969835717291,
+              "conditional_mixture_range": [
+                0.4697011437529531,
+                0.7854844541565084
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7536783686036095,
+              "conditional_mixture_range": [
+                0.6138529966412144,
+                0.8535377779527622
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.12195274691331129,
+              "conditional_mixture_range": [
+                0.03507389411006016,
+                0.2637217808619783
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.019360061660237616,
+              "conditional_mixture_range": [
+                -0.04601347849032981,
+                0.10341445069019654
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.008523819909689784,
+              "conditional_mixture_range": [
+                -0.15930876519551898,
+                0.18495286970770078
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.1134289270036215,
+              "conditional_mixture_range": [
+                0.0057783477326446234,
+                0.2746441865113561
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.00019253637134964975,
+              "conditional_mixture_range": [
+                -0.04906428745420526,
+                0.08147866625332507
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.11323639063227184,
+              "conditional_mixture_range": [
+                0.013412388445169017,
+                0.250971962471148
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.02836207912502081,
+              "conditional_mixture_range": [
+                -0.18791811515064097,
+                0.1510499808267241
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1503148260383321,
+              "conditional_mixture_range": [
+                0.031655088839248696,
+                0.31467966789948215
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.12238138503188037,
+              "conditional_mixture_range": [
+                0.005774142804215116,
+                0.27946044994378744
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.02793344100645172,
+              "conditional_mixture_range": [
+                -0.11497236579437924,
+                0.04878332182123908
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8321211029677628,
+              "conditional_mixture_range": [
+                0.7385724548797183,
+                0.8952438973833555
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8125759844388256,
+              "conditional_mixture_range": [
+                0.7098830326678459,
+                0.8834906727442523
+              ]
+            },
+            "full_terminal": {
+              "point": 0.712676933042237,
+              "conditional_mixture_range": [
+                0.592062977300181,
+                0.8097848048834747
+              ]
+            },
+            "velocity": {
+              "point": 0.8185838762878586,
+              "conditional_mixture_range": [
+                0.7112698757787126,
+                0.886203583593862
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8171689025112221,
+              "conditional_mixture_range": [
+                0.7088058979515834,
+                0.8839795002997357
+              ]
+            },
+            "size_so_far": {
+              "point": 0.6357474656747583,
+              "conditional_mixture_range": [
+                0.49884755698211547,
+                0.750002412469176
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8936820113308459,
+              "conditional_mixture_range": [
+                0.8576783576459919,
+                0.9219132037627539
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7299475952929934,
+              "conditional_mixture_range": [
+                0.593213238826454,
+                0.841120717034694
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7318397965807433,
+              "conditional_mixture_range": [
+                0.6019786002949622,
+                0.8435242812704081
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6939973963149134,
+              "conditional_mixture_range": [
+                0.5561401468216971,
+                0.8100760453824424
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8189031359885031,
+              "conditional_mixture_range": [
+                0.7232508433329129,
+                0.8851424908613907
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.11944416992552583,
+              "conditional_mixture_range": [
+                0.05305563782094989,
+                0.23364529908416004
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.019545118528937325,
+              "conditional_mixture_range": [
+                -0.03973336417905198,
+                0.083349455836674
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.017270662250756335,
+              "conditional_mixture_range": [
+                -0.13377634916089312,
+                0.14690001614569972
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.10217350767476949,
+              "conditional_mixture_range": [
+                0.012257369365279462,
+                0.23747134083863547
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0018922012877500005,
+              "conditional_mixture_range": [
+                -0.04384293669651437,
+                0.07262283693454889
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.10028130638701949,
+              "conditional_mixture_range": [
+                0.014103801731098934,
+                0.22573011599827464
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.018679536727323587,
+              "conditional_mixture_range": [
+                -0.1736967580382061,
+                0.12547728647985998
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1381237066528494,
+              "conditional_mixture_range": [
+                0.04148266943932938,
+                0.27527190416042674
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.12490573967358967,
+              "conditional_mixture_range": [
+                0.02547028679022071,
+                0.26169617303548126
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.013217966979259721,
+              "conditional_mixture_range": [
+                -0.07792924255826712,
+                0.04027012764217493
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.878910474622631,
+              "conditional_mixture_range": [
+                0.809523330009611,
+                0.9236693440313047
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8582445565262109,
+              "conditional_mixture_range": [
+                0.7843626112422775,
+                0.9062454102894115
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7827561570029478,
+              "conditional_mixture_range": [
+                0.6905295739374803,
+                0.8509376842203011
+              ]
+            },
+            "velocity": {
+              "point": 0.8628389245432182,
+              "conditional_mixture_range": [
+                0.7900437863711978,
+                0.9092593503574858
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8644882692180189,
+              "conditional_mixture_range": [
+                0.7883447758604087,
+                0.9106447659650253
+              ]
+            },
+            "size_so_far": {
+              "point": 0.7208279313247046,
+              "conditional_mixture_range": [
+                0.6130642471157476,
+                0.8045480758785049
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.9173389949581555,
+              "conditional_mixture_range": [
+                0.8915471792699768,
+                0.9381360435812567
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7808596394575026,
+              "conditional_mixture_range": [
+                0.6597193624231049,
+                0.8729883665745144
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.788111895387838,
+              "conditional_mixture_range": [
+                0.674608339086848,
+                0.8754196760624773
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7470221809654556,
+              "conditional_mixture_range": [
+                0.6209303727039207,
+                0.8439186788689309
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8714499642374669,
+              "conditional_mixture_range": [
+                0.7995539631975311,
+                0.9175363652182136
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.09615431761968338,
+              "conditional_mixture_range": [
+                0.03440065734763895,
+                0.1792681776709097
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.020665918096420134,
+              "conditional_mixture_range": [
+                -0.019629001074389873,
+                0.07386646851910893
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.0018965175454451865,
+              "conditional_mixture_range": [
+                -0.12909820796166863,
+                0.11773091445373388
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.09805083516512857,
+              "conditional_mixture_range": [
+                0.018394806184822858,
+                0.2107648264634106
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.007252255930335477,
+              "conditional_mixture_range": [
+                -0.028913372423794718,
+                0.08011304135310064
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.09079857923479309,
+              "conditional_mixture_range": [
+                0.015624525962431579,
+                0.1958963538819705
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.0357339760374922,
+              "conditional_mixture_range": [
+                -0.17063007818671425,
+                0.08591064481454999
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.13188829365717555,
+              "conditional_mixture_range": [
+                0.047278126724862,
+                0.25347106140434417
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.1244277832720115,
+              "conditional_mixture_range": [
+                0.04399122931036124,
+                0.24649668537014788
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.007460510385164096,
+              "conditional_mixture_range": [
+                -0.05043222747389355,
+                0.024177147415427824
+              ]
+            }
+          }
+        }
+      }
+    },
+    "weibo-raw-false": {
+      "n_eval": 2313,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7651235812260315,
+              "conditional_mixture_range": [
+                0.6019489328327178,
+                0.8769910391935372
+              ]
+            },
+            "age_velocity": {
+              "point": 0.7513721979455437,
+              "conditional_mixture_range": [
+                0.5867511014270221,
+                0.8696666169033936
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6463139364648252,
+              "conditional_mixture_range": [
+                0.4511377369679248,
+                0.8018106850797916
+              ]
+            },
+            "velocity": {
+              "point": 0.7557834990011677,
+              "conditional_mixture_range": [
+                0.5984362903858761,
+                0.8727067645046513
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7570877166083039,
+              "conditional_mixture_range": [
+                0.5957474014234461,
+                0.8680312725823197
+              ]
+            },
+            "size_so_far": {
+              "point": 0.563180701352658,
+              "conditional_mixture_range": [
+                0.3667801932976368,
+                0.731732745357321
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8906686058863373,
+              "conditional_mixture_range": [
+                0.8247778460646247,
+                0.9322997532639085
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6559093236874379,
+              "conditional_mixture_range": [
+                0.4731964473387883,
+                0.8091106850717605
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6583098004187538,
+              "conditional_mixture_range": [
+                0.4677007706976098,
+                0.8093804531570286
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6223395854621467,
+              "conditional_mixture_range": [
+                0.4233455403978157,
+                0.7902076219205036
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7440658971471849,
+              "conditional_mixture_range": [
+                0.57679116317622,
+                0.8581395861508905
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.11880964476120655,
+              "conditional_mixture_range": [
+                0.0027243445255122818,
+                0.27260629520640023
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.013751383280488106,
+              "conditional_mixture_range": [
+                -0.08736594939641634,
+                0.13174074358391322
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.009595387222612833,
+              "conditional_mixture_range": [
+                -0.16121181004586707,
+                0.1858456855117743
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.1092142575385937,
+              "conditional_mixture_range": [
+                0.0006580428180986091,
+                0.2669191970032794
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.002400476731315801,
+              "conditional_mixture_range": [
+                -0.08003207775676908,
+                0.08676930810188241
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.10681378080727791,
+              "conditional_mixture_range": [
+                -0.00022570085214480818,
+                0.26687166222617653
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.023974351002678456,
+              "conditional_mixture_range": [
+                -0.2333729358399127,
+                0.16806576863348294
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.142783995763885,
+              "conditional_mixture_range": [
+                0.01542863059997091,
+                0.3240632582974957
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.12172631168503825,
+              "conditional_mixture_range": [
+                -0.006432373344047275,
+                0.30323464318531484
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.02105768407884676,
+              "conditional_mixture_range": [
+                -0.1186186019929696,
+                0.054063544574460824
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8206498251597569,
+              "conditional_mixture_range": [
+                0.7012176512941651,
+                0.900170634220545
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8115860189654903,
+              "conditional_mixture_range": [
+                0.6862694730239715,
+                0.8917779961490379
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7211311246510647,
+              "conditional_mixture_range": [
+                0.5741022659268826,
+                0.8291497103692773
+              ]
+            },
+            "velocity": {
+              "point": 0.8151114210358859,
+              "conditional_mixture_range": [
+                0.6952634159233341,
+                0.8921752141728201
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8197541622592798,
+              "conditional_mixture_range": [
+                0.6998311092471529,
+                0.8925346801888537
+              ]
+            },
+            "size_so_far": {
+              "point": 0.6590240418453129,
+              "conditional_mixture_range": [
+                0.4826776983668077,
+                0.7869122435823364
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.922210553551119,
+              "conditional_mixture_range": [
+                0.8791347002813455,
+                0.9473588718061885
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7272440545586916,
+              "conditional_mixture_range": [
+                0.5695086903107325,
+                0.8457814693972948
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7265120177282162,
+              "conditional_mixture_range": [
+                0.5709902163063636,
+                0.8458221971101804
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6971533071451004,
+              "conditional_mixture_range": [
+                0.5256383014485054,
+                0.820299541782028
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.800087903584245,
+              "conditional_mixture_range": [
+                0.668609135906405,
+                0.886546179180175
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.09951870050869216,
+              "conditional_mixture_range": [
+                0.021016120518748672,
+                0.2284269090396575
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.009063806194266513,
+              "conditional_mixture_range": [
+                -0.06042237854853445,
+                0.09027846468343624
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": 0.0061129299076268795,
+              "conditional_mixture_range": [
+                -0.14751063152291166,
+                0.14915332444709778
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.09340577060106528,
+              "conditional_mixture_range": [
+                -0.00031187047541575636,
+                0.24130211636088694
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0007320368304753854,
+              "conditional_mixture_range": [
+                -0.06266808833567261,
+                0.07906220750720284
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.09413780743154065,
+              "conditional_mixture_range": [
+                3.6626308181607076e-05,
+                0.24445372749816574
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.02397781750596441,
+              "conditional_mixture_range": [
+                -0.2102523331490263,
+                0.13322521469293633
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.12349651801465658,
+              "conditional_mixture_range": [
+                0.0119043531593463,
+                0.298952485080661
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.10293459643914471,
+              "conditional_mixture_range": [
+                -0.012745084548614106,
+                0.2857364808246269
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.020561921575511854,
+              "conditional_mixture_range": [
+                -0.10826524468865936,
+                0.031751673323941944
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8703809606922126,
+              "conditional_mixture_range": [
+                0.778889702852311,
+                0.9247529552628159
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8527126251727266,
+              "conditional_mixture_range": [
+                0.7479335611598104,
+                0.9122442487384036
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7898998953649228,
+              "conditional_mixture_range": [
+                0.6748721494135872,
+                0.8694706285009521
+              ]
+            },
+            "velocity": {
+              "point": 0.8559568238160147,
+              "conditional_mixture_range": [
+                0.7520454669483182,
+                0.914518377876804
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8632537762519895,
+              "conditional_mixture_range": [
+                0.7657419649225786,
+                0.9192823693113288
+              ]
+            },
+            "size_so_far": {
+              "point": 0.731182326673166,
+              "conditional_mixture_range": [
+                0.5914720548752552,
+                0.8302707173250186
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.9465610473409136,
+              "conditional_mixture_range": [
+                0.9233998015128918,
+                0.963346693102001
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7888361653259192,
+              "conditional_mixture_range": [
+                0.6514384971399535,
+                0.8880922207777419
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7881829881463144,
+              "conditional_mixture_range": [
+                0.6574522199774592,
+                0.8812288363854611
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.757327111783056,
+              "conditional_mixture_range": [
+                0.6123107455411825,
+                0.8542020416166087
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8571404784691173,
+              "conditional_mixture_range": [
+                0.7608506587788041,
+                0.9157303773608767
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.08048106532728982,
+              "conditional_mixture_range": [
+                0.01845673476416432,
+                0.17719517303197665
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.017668335519486093,
+              "conditional_mixture_range": [
+                -0.02467959212628084,
+                0.0890738583270079
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.0010637300390037325,
+              "conditional_mixture_range": [
+                -0.1478443479241141,
+                0.12620497674383052
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.08154479536629357,
+              "conditional_mixture_range": [
+                -0.008779394350597946,
+                0.2156200445222123
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0006531771796046831,
+              "conditional_mixture_range": [
+                -0.04879740322809975,
+                0.059207096083547475
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.08219797254589825,
+              "conditional_mixture_range": [
+                0.003596939364761151,
+                0.21331937829968237
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.03257278358186677,
+              "conditional_mixture_range": [
+                -0.19963722993090752,
+                0.0943070634178999
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.1130538489091566,
+              "conditional_mixture_range": [
+                0.011791487836744037,
+                0.26249979857675626
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.09981336668606136,
+              "conditional_mixture_range": [
+                -0.0002346595641457658,
+                0.25213949599043795
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.013240482223095259,
+              "conditional_mixture_range": [
+                -0.06415940805086963,
+                0.0192433707693346
+              ]
+            }
+          }
+        }
+      }
+    },
+    "weibo-raw-all": {
+      "n_eval": 4664,
+      "budgets": {
+        "0.05": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.7787195195352913,
+              "conditional_mixture_range": [
+                0.6388400619114997,
+                0.8684997298506332
+              ]
+            },
+            "age_velocity": {
+              "point": 0.754199994817535,
+              "conditional_mixture_range": [
+                0.6275238879969448,
+                0.8500835278629013
+              ]
+            },
+            "full_terminal": {
+              "point": 0.6646986657814637,
+              "conditional_mixture_range": [
+                0.5122688955296572,
+                0.7857679587006685
+              ]
+            },
+            "velocity": {
+              "point": 0.7559153081127624,
+              "conditional_mixture_range": [
+                0.6374167458472948,
+                0.8491297946283438
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.7495746188627942,
+              "conditional_mixture_range": [
+                0.6311293336252585,
+                0.8423647830796303
+              ]
+            },
+            "size_so_far": {
+              "point": 0.566862697736686,
+              "conditional_mixture_range": [
+                0.41663075798003735,
+                0.7023667748433053
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.8853091533840795,
+              "conditional_mixture_range": [
+                0.8357787446143656,
+                0.920442371865569
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.6600798479495508,
+              "conditional_mixture_range": [
+                0.510287558053466,
+                0.7839364129452943
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.6595118745775093,
+              "conditional_mixture_range": [
+                0.5060157002127573,
+                0.7829264999034953
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.627371640364303,
+              "conditional_mixture_range": [
+                0.4582071786105058,
+                0.7689489494125036
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.7612328326270383,
+              "conditional_mixture_range": [
+                0.6249083395466111,
+                0.8523863132553472
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.11402085375382746,
+              "conditional_mixture_range": [
+                0.024125417724783618,
+                0.23867065770700324
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.024519524717756296,
+              "conditional_mixture_range": [
+                -0.06176928948506512,
+                0.11947307721681857
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.004618817831912933,
+              "conditional_mixture_range": [
+                -0.1462231638686126,
+                0.1419875260316551
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.11863967158574037,
+              "conditional_mixture_range": [
+                0.023422590308560844,
+                0.24741339576762583
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": -0.0005679733720416024,
+              "conditional_mixture_range": [
+                -0.06730659086813914,
+                0.08463558359037278
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.119207644957782,
+              "conditional_mixture_range": [
+                0.026508835874306007,
+                0.24327294662468033
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.037327025417160764,
+              "conditional_mixture_range": [
+                -0.20217837869615296,
+                0.12918600368046695
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.15134787917098821,
+              "conditional_mixture_range": [
+                0.03409793312470796,
+                0.29768896508453596
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.13386119226273538,
+              "conditional_mixture_range": [
+                0.020647930065244614,
+                0.2780005598399009
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.01748668690825283,
+              "conditional_mixture_range": [
+                -0.08543983334192608,
+                0.03871972198798624
+              ]
+            }
+          }
+        },
+        "0.1": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8280904629938612,
+              "conditional_mixture_range": [
+                0.7294656505393227,
+                0.8915496870167795
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8092065724442197,
+              "conditional_mixture_range": [
+                0.708096960076478,
+                0.8793734393222913
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7241263164294576,
+              "conditional_mixture_range": [
+                0.5988893295793895,
+                0.8119549213750451
+              ]
+            },
+            "velocity": {
+              "point": 0.8125495775379491,
+              "conditional_mixture_range": [
+                0.7185883417188745,
+                0.8775936880781159
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8109191629435017,
+              "conditional_mixture_range": [
+                0.7178955728174595,
+                0.8756303895777687
+              ]
+            },
+            "size_so_far": {
+              "point": 0.6416144180443372,
+              "conditional_mixture_range": [
+                0.505358767822979,
+                0.7518202452934937
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.9018583056321969,
+              "conditional_mixture_range": [
+                0.862967099654334,
+                0.9283117417176362
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7204670203410025,
+              "conditional_mixture_range": [
+                0.5962945322257679,
+                0.818570749906397
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7243310895499803,
+              "conditional_mixture_range": [
+                0.6020050817497081,
+                0.8238116595278243
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.6941140523586856,
+              "conditional_mixture_range": [
+                0.5635545682772284,
+                0.7955379087801815
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8136567883277038,
+              "conditional_mixture_range": [
+                0.7075513907178578,
+                0.8846029747251705
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.10396414656440367,
+              "conditional_mixture_range": [
+                0.04349215206323279,
+                0.2062467916206257
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.018883890549641683,
+              "conditional_mixture_range": [
+                -0.041862411569833974,
+                0.08557171866934113
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.003659296088455205,
+              "conditional_mixture_range": [
+                -0.13266651704302576,
+                0.11860516410691954
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.10762344265285888,
+              "conditional_mixture_range": [
+                0.023469207484917345,
+                0.22345620004366304
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0038640692089777747,
+              "conditional_mixture_range": [
+                -0.0448183561022564,
+                0.0785127477858429
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.10375937344388109,
+              "conditional_mixture_range": [
+                0.02501843552127217,
+                0.21537015608545973
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.030012264070772017,
+              "conditional_mixture_range": [
+                -0.17319554608390736,
+                0.10677252633406323
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.13397641063517568,
+              "conditional_mixture_range": [
+                0.04280078804086793,
+                0.26611661904252265
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.11954273596901821,
+              "conditional_mixture_range": [
+                0.02171788447555988,
+                0.2534445565477667
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.014433674666157451,
+              "conditional_mixture_range": [
+                -0.07437135583615669,
+                0.033685684852994315
+              ]
+            }
+          }
+        },
+        "0.2": {
+          "rules": {
+            "full_remaining": {
+              "point": 0.8768526088552239,
+              "conditional_mixture_range": [
+                0.8080470180606157,
+                0.9196306037860194
+              ]
+            },
+            "age_velocity": {
+              "point": 0.8511218083764411,
+              "conditional_mixture_range": [
+                0.7658037482797466,
+                0.9003183355242557
+              ]
+            },
+            "full_terminal": {
+              "point": 0.7848666313536576,
+              "conditional_mixture_range": [
+                0.6791983597016039,
+                0.8520869175938764
+              ]
+            },
+            "velocity": {
+              "point": 0.8548900874346194,
+              "conditional_mixture_range": [
+                0.7754827248167084,
+                0.9028581811327772
+              ]
+            },
+            "velocity_horizon": {
+              "point": 0.8582622554360789,
+              "conditional_mixture_range": [
+                0.7821847254393095,
+                0.9057503215055668
+              ]
+            },
+            "size_so_far": {
+              "point": 0.7266996099805121,
+              "conditional_mixture_range": [
+                0.612168945376165,
+                0.8099977008622944
+              ]
+            },
+            "oracle_terminal": {
+              "point": 0.9218446789222245,
+              "conditional_mixture_range": [
+                0.8979428764625454,
+                0.9416810086913361
+              ]
+            },
+            "converted_terminal": {
+              "point": 0.7777902915347917,
+              "conditional_mixture_range": [
+                0.671492566310466,
+                0.8589954677913992
+              ]
+            },
+            "smeared_converted": {
+              "point": 0.7807616234312922,
+              "conditional_mixture_range": [
+                0.6762451677227979,
+                0.8660488251317123
+              ]
+            },
+            "poisson_converted": {
+              "point": 0.7463245639020241,
+              "conditional_mixture_range": [
+                0.6366725282851202,
+                0.8274807946300704
+              ]
+            },
+            "poisson_remaining": {
+              "point": 0.8654930111042518,
+              "conditional_mixture_range": [
+                0.7924063795574863,
+                0.9131418060693045
+              ]
+            }
+          },
+          "paired": {
+            "full_remaining-full_terminal": {
+              "point": 0.09198597750156619,
+              "conditional_mixture_range": [
+                0.024028472173207593,
+                0.1805398437535803
+              ]
+            },
+            "full_remaining-age_velocity": {
+              "point": 0.02573080047878268,
+              "conditional_mixture_range": [
+                -0.009623442003596947,
+                0.08289693539487081
+              ]
+            },
+            "converted_terminal-full_terminal": {
+              "point": -0.007076339818865862,
+              "conditional_mixture_range": [
+                -0.12720626050428738,
+                0.1043332041149189
+              ]
+            },
+            "full_remaining-converted_terminal": {
+              "point": 0.09906231732043205,
+              "conditional_mixture_range": [
+                0.01410567973278741,
+                0.20634483526546996
+              ]
+            },
+            "smeared_converted-converted_terminal": {
+              "point": 0.0029713318965004093,
+              "conditional_mixture_range": [
+                -0.03859610909131748,
+                0.07797071510262667
+              ]
+            },
+            "full_remaining-smeared_converted": {
+              "point": 0.09609098542393164,
+              "conditional_mixture_range": [
+                0.013524906106037423,
+                0.19624543858692667
+              ]
+            },
+            "poisson_converted-full_terminal": {
+              "point": -0.03854206745163355,
+              "conditional_mixture_range": [
+                -0.16596882858381176,
+                0.0805656672463411
+              ]
+            },
+            "full_remaining-poisson_converted": {
+              "point": 0.13052804495319975,
+              "conditional_mixture_range": [
+                0.04720246027502116,
+                0.23908710709068298
+              ]
+            },
+            "poisson_remaining-poisson_converted": {
+              "point": 0.11916844720222768,
+              "conditional_mixture_range": [
+                0.038704853142309564,
+                0.23249918680851656
+              ]
+            },
+            "poisson_remaining-full_remaining": {
+              "point": -0.011359597750972075,
+              "conditional_mixture_range": [
+                -0.04735820467414617,
+                0.015959200528464206
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "max_abs_refit_vs_saved_terminal_score": 0.0,
+    "max_abs_old_rule_value_diff": 0.0,
+    "fold_ids_match": true,
+    "remaining_match": true
+  },
+  "fits": 2400,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1"
+  },
+  "smearing_factor_range": {
+    "twitter-matched": [
+      1.023810924181041,
+      1.0934737214134795
+    ],
+    "twitter-raw": [
+      1.0119845905184093,
+      1.1215724510043898
+    ],
+    "weibo-matched": [
+      1.0680406274569842,
+      1.1188112455098058
+    ],
+    "weibo-raw": [
+      1.06999305512815,
+      1.1476662343954975
+    ]
+  },
+  "wall_seconds": 893.75,
+  "input_sha256": {
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/code/research_terminal_loss_control_v10.py": "f30ba90c849fbc02fa78505d6783c7ebe38d9278469cbc005db465e001e71639",
+    "revision-work/EXECUTION-v10/TERMINAL-LOSS-CONTROL-PROTOCOL.md": "34cbb9ca6483fb9ea8f2658681d53360497bfe3d84fd8c2d5aa82314bcef2d7e",
+    "WSDM-10-CounterAct/WSDM-10-CounterAct/artifact/results/research-v6/cross-source/summary.json": "10fc3c98ea29d6f250064774148551cbdb05595f2753a91ad12be97bf1fc86e9"
+  }
+}

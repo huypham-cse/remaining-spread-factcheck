@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "policy": "pred_remaining",
+      "max_abs_week_difference": 0.0
+    },
+    {
+      "policy": "velocity",
+      "max_abs_week_difference": 0.0
+    }
+  ]
+}

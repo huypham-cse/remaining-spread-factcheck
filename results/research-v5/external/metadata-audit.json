@@ -1,0 +1,612 @@
+{
+  "source_sha256": "4e53178d3b7a36e0f1747e5c59655033028f2dcd2bdc8028f7e7d9ecff546569",
+  "member_sha256": "ef241ca55edee6b59accc392146c29504b7e18d8b2d02c60c9923cee87bfcc44",
+  "rows": 39586,
+  "all_columns_read": 99,
+  "columns": [
+    {
+      "name": "author_id",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "tweet_id",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 0
+    },
+    {
+      "name": "author_n_followers",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_0",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_1",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_2",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_3",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_4",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_5",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_6",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_7",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_8",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_9",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_10",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_11",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_12",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_13",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_14",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_15",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_16",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_17",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_18",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_20_embd_19",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_0",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_1",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_2",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_3",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_4",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_5",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_6",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_7",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_8",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_9",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_10",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_11",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_12",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_13",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_14",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_15",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_16",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_17",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_18",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_19",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_20",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_21",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_22",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_23",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_24",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_25",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_26",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_27",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_28",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_29",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_30",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_31",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_32",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_33",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_34",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_35",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_36",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_37",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_38",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_39",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_40",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_41",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_42",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_43",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_44",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_45",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_46",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_47",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_48",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_49",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_50",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_51",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_52",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_53",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_54",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_55",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_56",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "PCA_58_embd_57",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 45
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp[us, tz=UTC]",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "tweet_media",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 33089
+    },
+    {
+      "name": "tweet_language",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 33089
+    },
+    {
+      "name": "tweet_rated_misleading_other",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_factual_error",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_manipulated_media",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_outdated_information",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_missing_important_context",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_unverified_claim_as_fact",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "tweet_rated_misleading_satire",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "note_text_sentence_count",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32621
+    },
+    {
+      "name": "partisan_lean",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 34669
+    },
+    {
+      "name": "hours_to_slap_bin",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "pre_break_calculated_retweets_bin",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "tweet_text_flesch_kincaid_grade_bin",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "note_text_sentence_count_bin",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "note_text_flesch_kincaid_grade_bin",
+      "type": "large_string",
+      "rows": 39586,
+      "nulls": 32836
+    },
+    {
+      "name": "total_number_of_ratings",
+      "type": "double",
+      "rows": 39586,
+      "nulls": 32711
+    }
+  ],
+  "unique_source_tweet_ids": 39586,
+  "duplicate_tweet_ids": 0,
+  "exact_normalized_string_ID_matches_to_current_panel": 0,
+  "join_scope": "Exact string check only. Anonymous source IDs do not provide cross-source alignment; zero matches cannot establish independent underlying posts.",
+  "prefix_trajectory_available_in_acquired_members": false,
+  "complete_cached_treatment_effects_available": false,
+  "external_numerical_replication_completed": false,
+  "partial_files_not_read_as_valid_parquet": [
+    "selected-main-effects.parquet.incomplete"
+  ]
+}
