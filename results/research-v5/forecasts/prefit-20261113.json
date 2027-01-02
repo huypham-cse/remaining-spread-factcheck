@@ -1,0 +1,14 @@
+{
+  "stage": "before_fit",
+  "role_counts": [
+    32074,
+    32074,
+    16038
+  ],
+  "role_id_hashes": [
+    "cd50897ca6ad1fdd76e95b348411eedec8b019a0d1d600032736ff47a30eec47",
+    "426e25cb34308de71a1c0c340c83ae7e426239f9cb62fe595a301001051f75e7",
+    "795acc264efb172a23550bd82b8c682dec173d4e3627ddbb97066e298edc12e9"
+  ],
+  "signature": "4855befa566b4a2688e624204d22fd721f85617a6a02276559d99f084cde4ef4"
+}

@@ -1,0 +1,39 @@
+{
+  "draw": 38,
+  "tau_sha256": "897aa4883dae2272617e1865dd976d324f383542d2c5201200b3e6b87d925ec2",
+  "model_seed": 20299005,
+  "R_target_sha256": "e3e0828662748e83da7383358a8b491aa5a31a0a86597455bb2329ec486c34e5",
+  "terminal_target_sha256": "ccfa4103631889f04263fba857b3bec7f80e2c25e5d163a3209c9487fbb32673",
+  "folds": [
+    {
+      "train_rows_sha256": "894bc3a43ee722f7320b64d6188395dcc781d65a7151ea456d2f705d267c2e3b",
+      "test_rows_sha256": "6c3580aa2c607b9396568a6d00257b44ae4e33cf0027c8933b51c61a3c892778",
+      "train_n": 3731,
+      "test_n": 933
+    },
+    {
+      "train_rows_sha256": "b48ddd2d886c0fe00d5ac101eb0545d27a8d00288843db630dce4bacb2be797e",
+      "test_rows_sha256": "e0da8519d03acf9af9b1f8e7f4e57a151b18f019cf4b07e9597a0c5b6a00f9bc",
+      "train_n": 3731,
+      "test_n": 933
+    },
+    {
+      "train_rows_sha256": "9ac432f46a7aeace4413661a613653d246a558bda28568a577caeb0f7cfba246",
+      "test_rows_sha256": "f3216c80ecb3bb84f0156369ea5f3f56bf36df574589e1dfd3e732a0c320b83b",
+      "train_n": 3731,
+      "test_n": 933
+    },
+    {
+      "train_rows_sha256": "9bc511e3f0ff005750844e202a3887bf9833de09d4873f2836d2c93b70b8a578",
+      "test_rows_sha256": "32e63e0b3433f9e1bff2a87546bf21b47be3305413552f3ac435461f8f0670d5",
+      "train_n": 3731,
+      "test_n": 933
+    },
+    {
+      "train_rows_sha256": "2bdefe09a60a72783fc2966164f486eee10c76de7b2688623e4fd6f9d74eec0e",
+      "test_rows_sha256": "a676c59c308295e393f83162885de077a0c1e36daa7e2a6e0961e6c998c29a99",
+      "train_n": 3732,
+      "test_n": 932
+    }
+  ]
+}

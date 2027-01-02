@@ -1,0 +1,13 @@
+{
+  "fold": 0,
+  "train_rows": 133308,
+  "test_rows": 33429,
+  "train_actions": [
+    123715,
+    9593,
+    0,
+    0
+  ],
+  "status": "fitted",
+  "elapsed_seconds": 12.05947490001563
+}

@@ -1,0 +1,2637 @@
+{
+ "seed": 20261119,
+ "structure": "shrink",
+ "sigmas": [
+  0.05,
+  0.1,
+  0.2,
+  0.35,
+  0.5,
+  0.75,
+  1.0,
+  1.5,
+  2.0
+ ],
+ "cells": [
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 1.1470321590830763,
+   "recovery": 0.6709185441941075
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 1.1470321590830763,
+   "recovery": 0.2867226249523082
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 1.1470321590830763,
+   "recovery": 0.2333463949843262
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 1.1470321590830763,
+   "recovery": -0.1448826518267605
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 1.1195439876089608,
+   "recovery": 0.5766114314913497
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 1.1195439876089608,
+   "recovery": 0.2926969891095453
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 1.1195439876089608,
+   "recovery": 0.11669824363766697
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 1.1195439876089608,
+   "recovery": -0.20024015369836662
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 1.154192787624535,
+   "recovery": 0.5716113440898429
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 1.154192787624535,
+   "recovery": 0.2834757834757832
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 1.154192787624535,
+   "recovery": 0.1785211438559013
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 1.154192787624535,
+   "recovery": -0.20944412932501444
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 1.2286314596595795,
+   "recovery": 0.5652856022249164
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 1.2286314596595795,
+   "recovery": 0.3905105176081302
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 1.2286314596595795,
+   "recovery": 0.18914894607044805
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 1.2286314596595795,
+   "recovery": -0.169324441867208
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 1.2541148522207592,
+   "recovery": 0.6089178216435671
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 1.2541148522207592,
+   "recovery": 0.33707412523020264
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 1.2541148522207592,
+   "recovery": 0.14361220894243126
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 1.2541148522207592,
+   "recovery": -0.2835580790158505
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 1.2388225174806362,
+   "recovery": 0.5873027416187915
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 1.2388225174806362,
+   "recovery": 0.2847606549894449
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 1.2388225174806362,
+   "recovery": 0.169533055940823
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 1.2388225174806362,
+   "recovery": -0.3371110257395307
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 1.4534732381922073,
+   "recovery": 0.36106352871080666
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 1.4534732381922073,
+   "recovery": 0.17213971972390715
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 1.4534732381922073,
+   "recovery": 0.06952965235173816
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 1.4534732381922073,
+   "recovery": -0.28285389525225135
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 1.4056252422087885,
+   "recovery": 0.3722647702407003
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 1.4056252422087885,
+   "recovery": 0.3419582630691402
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 1.4056252422087885,
+   "recovery": 0.14456257320479335
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 1.4056252422087885,
+   "recovery": -0.23239807102148144
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 1.4435744853655246,
+   "recovery": 0.5428913618444035
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 1.4435744853655246,
+   "recovery": 0.1442371581906464
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 1.4435744853655246,
+   "recovery": 0.08118787172981716
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 1.4435744853655246,
+   "recovery": -0.3254908598510495
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 1.8470725446611076,
+   "recovery": 0.10951185153426858
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 1.8470725446611076,
+   "recovery": 0.06799245401666394
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 1.8470725446611076,
+   "recovery": -0.03091144021469017
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 1.8470725446611076,
+   "recovery": -0.44544101228135474
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 1.9996167240222835,
+   "recovery": 0.2536832982543023
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 1.9996167240222835,
+   "recovery": 0.26224292694012047
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 1.9996167240222835,
+   "recovery": 0.07058785383093931
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 1.9996167240222835,
+   "recovery": -0.31939271398673363
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 1.854062475760486,
+   "recovery": 0.05802888134690884
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 1.854062475760486,
+   "recovery": 0.18619896981822842
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 1.854062475760486,
+   "recovery": -0.04862508383635153
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 1.854062475760486,
+   "recovery": -0.3028693277468107
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.5187465668743227,
+   "recovery": 0.02325338349793589
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.5187465668743227,
+   "recovery": -0.06645385954730122
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.5187465668743227,
+   "recovery": -0.1995269471194457
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.5187465668743227,
+   "recovery": -0.4028832825062377
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.5190534311308,
+   "recovery": 0.12634730538922156
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.5190534311308,
+   "recovery": 0.028721992035077956
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.5190534311308,
+   "recovery": -0.10833333333333335
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.5190534311308,
+   "recovery": -0.19607318161535015
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.5978178849187694,
+   "recovery": 0.27755296358009995
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.5978178849187694,
+   "recovery": 0.07158454035956044
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.5978178849187694,
+   "recovery": -0.13020408163265318
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.5978178849187694,
+   "recovery": -0.21936507936507924
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 3.721986895495745,
+   "recovery": 0.0007948072592396719
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 3.721986895495745,
+   "recovery": -0.026845440675977057
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 3.721986895495745,
+   "recovery": -0.09649431351858362
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 3.721986895495745,
+   "recovery": -0.1921981307531134
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 3.658028460032082,
+   "recovery": -0.022155823655429032
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 3.658028460032082,
+   "recovery": -0.11794213250933014
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 3.658028460032082,
+   "recovery": -0.12165657515725115
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 3.658028460032082,
+   "recovery": -0.08742670383543204
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 3.4643835786498585,
+   "recovery": -0.02053441017269521
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 3.4643835786498585,
+   "recovery": -0.07662441841809726
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 3.4643835786498585,
+   "recovery": -0.13352787009267525
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 3.4643835786498585,
+   "recovery": -0.2983353337160154
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 4.7069633068380154,
+   "recovery": 0.0610141313383209
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 4.7069633068380154,
+   "recovery": 0.02218963208569789
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 4.7069633068380154,
+   "recovery": -0.08590485779008307
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 4.7069633068380154,
+   "recovery": -0.05529953917050688
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 4.943466416540271,
+   "recovery": -0.032210895721925106
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 4.943466416540271,
+   "recovery": 0.016281188467981343
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 4.943466416540271,
+   "recovery": -0.10726119230472861
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 4.943466416540271,
+   "recovery": -0.134990055390406
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 4.728290428825688,
+   "recovery": -0.004039424785910483
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 4.728290428825688,
+   "recovery": -0.013988956087299472
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 4.728290428825688,
+   "recovery": -0.11592807351740596
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 4.728290428825688,
+   "recovery": -0.060345311360107706
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 6.934369375357528,
+   "recovery": 0.0
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 6.934369375357528,
+   "recovery": -0.003668610301263408
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 6.934369375357528,
+   "recovery": -0.030715525076427334
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 6.934369375357528,
+   "recovery": -0.034117985027966896
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 6.9274232607545,
+   "recovery": 0.0
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 6.9274232607545,
+   "recovery": 0.016077318755334115
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 6.9274232607545,
+   "recovery": -0.0297153411560191
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 6.9274232607545,
+   "recovery": -0.06036076550242343
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 6.602142021182531,
+   "recovery": 0.010146821431316781
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 6.602142021182531,
+   "recovery": 0.030804821624254228
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 6.602142021182531,
+   "recovery": -0.006775742840630607
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 6.602142021182531,
+   "recovery": -0.0276402145415289
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 8.964342202236665,
+   "recovery": 0.021631166537909734
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 8.964342202236665,
+   "recovery": -0.02124041957676111
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 8.964342202236665,
+   "recovery": -0.013350185638676036
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 8.964342202236665,
+   "recovery": -0.05153719461981879
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 8.874896687173347,
+   "recovery": 0.00046483355383130823
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 8.874896687173347,
+   "recovery": -0.0037214122523965567
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 8.874896687173347,
+   "recovery": -0.005260273972602719
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 8.874896687173347,
+   "recovery": -0.009648117971636469
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 8.50196942171314,
+   "recovery": -0.0006355707778680101
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 8.50196942171314,
+   "recovery": 0.001434012995742755
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 8.50196942171314,
+   "recovery": -0.0025653816005130276
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 8.50196942171314,
+   "recovery": -0.020384307445956713
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 3.7968323795482988,
+   "recovery": -0.923740949956242
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 3.7968323795482988,
+   "recovery": -1.769341741890276
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 3.7968323795482988,
+   "recovery": -2.3076485398500726
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 3.7968323795482988,
+   "recovery": -3.2850680918193222
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 3.8306929779900623,
+   "recovery": -0.9606491634814214
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 3.8306929779900623,
+   "recovery": -1.857410855337396
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 3.8306929779900623,
+   "recovery": -2.3357634268565453
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 3.8306929779900623,
+   "recovery": -3.3687845530455895
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 3.904358718107829,
+   "recovery": -0.8845331169789056
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 3.904358718107829,
+   "recovery": -1.7584579394503186
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 3.904358718107829,
+   "recovery": -2.327979304070957
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 3.904358718107829,
+   "recovery": -3.3659616330546007
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 3.8894061474406385,
+   "recovery": -0.9682139379260405
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 3.8894061474406385,
+   "recovery": -1.759689187908652
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 3.8894061474406385,
+   "recovery": -2.2401041174963257
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 3.8894061474406385,
+   "recovery": -3.4273490396012263
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 3.845974456138916,
+   "recovery": -0.8762295499719686
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 3.845974456138916,
+   "recovery": -1.6258750391808585
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 3.845974456138916,
+   "recovery": -2.211653813196229
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 3.845974456138916,
+   "recovery": -3.364409443608028
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 3.9200871047413437,
+   "recovery": -0.8552593310712561
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 3.9200871047413437,
+   "recovery": -1.589136818108607
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 3.9200871047413437,
+   "recovery": -2.39158008928944
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 3.9200871047413437,
+   "recovery": -3.435875188265339
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 4.269090143722542,
+   "recovery": -0.803376771380438
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 4.269090143722542,
+   "recovery": -1.4086854064972232
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 4.269090143722542,
+   "recovery": -2.002512212142359
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 4.269090143722542,
+   "recovery": -3.0988656499416942
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 4.252024453788938,
+   "recovery": -0.7938416891085947
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 4.252024453788938,
+   "recovery": -1.7021914983610027
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 4.252024453788938,
+   "recovery": -2.3063702237071877
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 4.252024453788938,
+   "recovery": -3.4502779792119904
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 4.181599061198773,
+   "recovery": -1.0053405872150334
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 4.181599061198773,
+   "recovery": -1.7845156270263254
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 4.181599061198773,
+   "recovery": -2.7026323778134365
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 4.181599061198773,
+   "recovery": -3.3710560426991996
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 5.235226958619409,
+   "recovery": -0.6651856617277495
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 5.235226958619409,
+   "recovery": -1.505352863445989
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 5.235226958619409,
+   "recovery": -1.9951721044430815
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 5.235226958619409,
+   "recovery": -2.9927162152605886
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 4.950998506359008,
+   "recovery": -0.42699547672190713
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 4.950998506359008,
+   "recovery": -1.1282915707694465
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 4.950998506359008,
+   "recovery": -1.8848996576626702
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 4.950998506359008,
+   "recovery": -2.596253256130975
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 5.076126702189217,
+   "recovery": -0.9091336426250284
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 5.076126702189217,
+   "recovery": -1.156691683148645
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 5.076126702189217,
+   "recovery": -2.0208655505502136
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 5.076126702189217,
+   "recovery": -2.978684758801219
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 6.146435329482113,
+   "recovery": -0.5700894658155149
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 6.146435329482113,
+   "recovery": -0.6775340479914547
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 6.146435329482113,
+   "recovery": -1.2716340910599637
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 6.146435329482113,
+   "recovery": -1.808988158731185
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 6.255187514186811,
+   "recovery": -0.6587834024093274
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 6.255187514186811,
+   "recovery": -1.2238820744211372
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 6.255187514186811,
+   "recovery": -1.8863322053847293
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 6.255187514186811,
+   "recovery": -2.3082589748910562
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 6.143032095810845,
+   "recovery": -0.5458069981103797
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 6.143032095810845,
+   "recovery": -1.3863632003989947
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 6.143032095810845,
+   "recovery": -1.7911064839378132
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 6.143032095810845,
+   "recovery": -2.320472668310344
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 8.070813519538284,
+   "recovery": -0.4855947062496999
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 8.070813519538284,
+   "recovery": -0.8266185801623886
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 8.070813519538284,
+   "recovery": -1.243093758363317
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 8.070813519538284,
+   "recovery": -1.852913085004775
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 7.906014544502858,
+   "recovery": -0.8039422988228447
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 7.906014544502858,
+   "recovery": -0.8537839955499998
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 7.906014544502858,
+   "recovery": -1.2255462990072128
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 7.906014544502858,
+   "recovery": -1.959938678954371
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 8.218376272519938,
+   "recovery": -0.29678119615141696
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 8.218376272519938,
+   "recovery": -0.7319739390737804
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 8.218376272519938,
+   "recovery": -0.9480166170361388
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 8.218376272519938,
+   "recovery": -1.5433742402887136
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 10.112085221218125,
+   "recovery": -0.19453943440264887
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 10.112085221218125,
+   "recovery": -0.37897881865906125
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 10.112085221218125,
+   "recovery": -0.8501871154375977
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 10.112085221218125,
+   "recovery": -1.2585944441765795
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 10.156259236371682,
+   "recovery": -0.39491410111423
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 10.156259236371682,
+   "recovery": -0.43728596996415803
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 10.156259236371682,
+   "recovery": -0.7460942649967038
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 10.156259236371682,
+   "recovery": -0.9597421740648311
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 10.370205308651602,
+   "recovery": -0.4372494569849604
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 10.370205308651602,
+   "recovery": -0.5055576647262298
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 10.370205308651602,
+   "recovery": -0.8137309479581133
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 10.370205308651602,
+   "recovery": -1.1628887936161085
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 15.324280177787793,
+   "recovery": -0.05966176287909715
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 15.324280177787793,
+   "recovery": -0.11207149667292379
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 15.324280177787793,
+   "recovery": -0.28759791029670656
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 15.324280177787793,
+   "recovery": -0.8540043093900401
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 15.215419993250546,
+   "recovery": -0.038581436350303464
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 15.215419993250546,
+   "recovery": -0.32102655220740406
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 15.215419993250546,
+   "recovery": -0.3539697968432164
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 15.215419993250546,
+   "recovery": -0.718136833222733
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 16.003525906564775,
+   "recovery": -0.10708969867101299
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 16.003525906564775,
+   "recovery": -0.19165289734407445
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 16.003525906564775,
+   "recovery": -0.3934332766644342
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 16.003525906564775,
+   "recovery": -0.7115937735032021
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 21.159849767105197,
+   "recovery": -0.04447944042102167
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 21.159849767105197,
+   "recovery": -0.05477173956155411
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 21.159849767105197,
+   "recovery": -0.09005973949662126
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 21.159849767105197,
+   "recovery": -0.20557650272381692
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 20.61122139981311,
+   "recovery": -0.037867819753038774
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 20.61122139981311,
+   "recovery": -0.0665973465925158
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 20.61122139981311,
+   "recovery": -0.09694126873118106
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 20.61122139981311,
+   "recovery": -0.2607061214122428
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 19.61714194790748,
+   "recovery": 0.004578248487758622
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 19.61714194790748,
+   "recovery": -0.11172655881616707
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 19.61714194790748,
+   "recovery": -0.19122358088838534
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 19.61714194790748,
+   "recovery": -0.314994661107439
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.3044222601980175,
+   "recovery": -1.7656385807738586
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.3044222601980175,
+   "recovery": -2.696520379302554
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.3044222601980175,
+   "recovery": -4.5098329555543435
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.3044222601980175,
+   "recovery": -10.180430016632567
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.308098806782459,
+   "recovery": -1.75327943659082
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.308098806782459,
+   "recovery": -2.7048713036943615
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.308098806782459,
+   "recovery": -4.587945784099348
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.308098806782459,
+   "recovery": -10.189732336107959
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.3088296374499087,
+   "recovery": -1.7290882391578677
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.3088296374499087,
+   "recovery": -2.6989342316928115
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.3088296374499087,
+   "recovery": -4.509182360300331
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.3088296374499087,
+   "recovery": -10.089128998643707
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.318378484311424,
+   "recovery": -1.560004430331834
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.318378484311424,
+   "recovery": -2.5671745724120645
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.318378484311424,
+   "recovery": -4.336238716827255
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.318378484311424,
+   "recovery": -9.890675020703002
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.313428681908647,
+   "recovery": -1.680553594921966
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.313428681908647,
+   "recovery": -2.584200401086594
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.313428681908647,
+   "recovery": -4.347747311859606
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.313428681908647,
+   "recovery": -9.880724130667993
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.3262356504862183,
+   "recovery": -1.6800194506018553
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.3262356504862183,
+   "recovery": -2.539964684638131
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.3262356504862183,
+   "recovery": -4.359108319350094
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.3262356504862183,
+   "recovery": -9.88532198078718
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.3868440607338726,
+   "recovery": -1.3851189108712263
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.3868440607338726,
+   "recovery": -2.0895069245018805
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.3868440607338726,
+   "recovery": -3.7399589928019066
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.3868440607338726,
+   "recovery": -8.882632077723182
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.3606826180727056,
+   "recovery": -1.3948397468929954
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.3606826180727056,
+   "recovery": -2.1929933572540836
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.3606826180727056,
+   "recovery": -3.8146241947989035
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.3606826180727056,
+   "recovery": -8.924583044506843
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.3776870595515813,
+   "recovery": -1.3669549151871234
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.3776870595515813,
+   "recovery": -2.1338659705228933
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.3776870595515813,
+   "recovery": -3.6967073427552326
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.3776870595515813,
+   "recovery": -8.844910453199265
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.490607136905143,
+   "recovery": -0.9334736481500382
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.490607136905143,
+   "recovery": -1.5155181384882488
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.490607136905143,
+   "recovery": -2.758456694426749
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.490607136905143,
+   "recovery": -6.805449394867773
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.481191725391329,
+   "recovery": -0.9288704995786766
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.481191725391329,
+   "recovery": -1.5722587095628562
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.481191725391329,
+   "recovery": -2.7249951218930724
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.481191725391329,
+   "recovery": -6.688617033082643
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.497413738603537,
+   "recovery": -0.9555801430314307
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.497413738603537,
+   "recovery": -1.524950128047902
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.497413738603537,
+   "recovery": -2.7334441700592644
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.497413738603537,
+   "recovery": -6.700444672948093
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 2.6359587150352524,
+   "recovery": -0.6428015850011451
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 2.6359587150352524,
+   "recovery": -1.0247372821328067
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 2.6359587150352524,
+   "recovery": -1.9278118944557454
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 2.6359587150352524,
+   "recovery": -4.937740144395814
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 2.6608512260450023,
+   "recovery": -0.6557269413981707
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 2.6608512260450023,
+   "recovery": -1.0638767272646137
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 2.6608512260450023,
+   "recovery": -1.9261089005098522
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 2.6608512260450023,
+   "recovery": -4.870812048623486
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 2.6374917987786723,
+   "recovery": -0.6235750601451044
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 2.6374917987786723,
+   "recovery": -1.0570030260134717
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 2.6374917987786723,
+   "recovery": -1.923883243376286
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 2.6374917987786723,
+   "recovery": -4.889832255466017
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 3.002830294420015,
+   "recovery": -0.3642228451236072
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 3.002830294420015,
+   "recovery": -0.6507820680876987
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 3.002830294420015,
+   "recovery": -1.1315462120697453
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 3.002830294420015,
+   "recovery": -2.792521077401223
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 3.001109026716483,
+   "recovery": -0.3828416480044207
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 3.001109026716483,
+   "recovery": -0.6488524545010835
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 3.001109026716483,
+   "recovery": -1.1590560890052053
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 3.001109026716483,
+   "recovery": -2.7477423499978473
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 3.004407855602051,
+   "recovery": -0.39028920659065575
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 3.004407855602051,
+   "recovery": -0.6318428645459049
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 3.004407855602051,
+   "recovery": -1.1501657994222587
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 3.004407855602051,
+   "recovery": -2.751375464548262
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 3.530947139743633,
+   "recovery": -0.24687766237631034
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 3.530947139743633,
+   "recovery": -0.42642952735194506
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 3.530947139743633,
+   "recovery": -0.7553119273399947
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 3.530947139743633,
+   "recovery": -1.7063354987053054
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 3.48336883107206,
+   "recovery": -0.2576853778717762
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 3.48336883107206,
+   "recovery": -0.40291396954689424
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 3.48336883107206,
+   "recovery": -0.7216765002993034
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 3.48336883107206,
+   "recovery": -1.7342911366884464
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 3.512049807463443,
+   "recovery": -0.253425348752403
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 3.512049807463443,
+   "recovery": -0.41295391091077127
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 3.512049807463443,
+   "recovery": -0.7334420857627787
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 3.512049807463443,
+   "recovery": -1.6765066482338236
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 4.698052344721432,
+   "recovery": -0.09255571087300608
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 4.698052344721432,
+   "recovery": -0.16395630351024315
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 4.698052344721432,
+   "recovery": -0.34026881283158594
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 4.698052344721432,
+   "recovery": -0.7876556083226617
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 4.7041961775778285,
+   "recovery": -0.09416625586526585
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 4.7041961775778285,
+   "recovery": -0.18017238923848555
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 4.7041961775778285,
+   "recovery": -0.3188747248039132
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 4.7041961775778285,
+   "recovery": -0.7851364421809979
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 4.651563188482498,
+   "recovery": -0.09769138140812561
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 4.651563188482498,
+   "recovery": -0.17906918929325685
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 4.651563188482498,
+   "recovery": -0.33662173053497213
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 4.651563188482498,
+   "recovery": -0.8115625151975662
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 5.9522714213390735,
+   "recovery": -0.0582095821706185
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 5.9522714213390735,
+   "recovery": -0.08416959314993709
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 5.9522714213390735,
+   "recovery": -0.1762506268908609
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 5.9522714213390735,
+   "recovery": -0.4222910703772987
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 5.984363458565869,
+   "recovery": -0.04993768160046832
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 5.984363458565869,
+   "recovery": -0.08291628815368805
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 5.984363458565869,
+   "recovery": -0.1695021201338261
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 5.984363458565869,
+   "recovery": -0.4504017536039922
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 5.946973627916609,
+   "recovery": -0.02502812674890595
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 5.946973627916609,
+   "recovery": -0.07316950584563423
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 5.946973627916609,
+   "recovery": -0.15445462821417064
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 5.946973627916609,
+   "recovery": -0.42046243682536855
+  }
+ ],
+ "spearman_all": 0.02046871830153564,
+ "by_ratio_bin": {
+  "0-0.25": {
+   "n": 0,
+   "median_recovery": null
+  },
+  "0.25-0.5": {
+   "n": 0,
+   "median_recovery": null
+  },
+  "0.5-0.75": {
+   "n": 0,
+   "median_recovery": null
+  },
+  "0.75-1": {
+   "n": 0,
+   "median_recovery": null
+  },
+  "1-1.5": {
+   "n": 36,
+   "median_recovery": 0.18383504496317465
+  },
+  "1.5-inf": {
+   "n": 288,
+   "median_recovery": -0.7148653033629675
+  }
+ },
+ "seconds": 39.2
+}

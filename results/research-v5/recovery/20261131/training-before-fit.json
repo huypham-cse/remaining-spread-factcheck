@@ -1,0 +1,9 @@
+{
+  "R_age_rows": 135884,
+  "N_age_rows": 135884,
+  "R_ages_sha256": "5b8d6ea7c72c54d9406d305fc6145e76ff4048bcafc6ba5ffbe880faf58d3900",
+  "N_ages_sha256": "3aa4c37021c4bc56298f94758c025bba33ec1098572607d81a83f88f66b99ba9",
+  "R_training_seed": 20261134,
+  "N_training_seed": 20261135,
+  "status": "before_fit"
+}

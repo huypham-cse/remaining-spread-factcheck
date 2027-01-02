@@ -1,0 +1,42 @@
+{
+  "corrected_shape_vs_fullgrid_aligned_greedy": [
+    {
+      "seed": 0,
+      "capacity": 0.1,
+      "lag_h": 0.0,
+      "weekly_exact_match": true
+    },
+    {
+      "seed": 1,
+      "capacity": 0.1,
+      "lag_h": 0.0,
+      "weekly_exact_match": true
+    },
+    {
+      "seed": 2,
+      "capacity": 0.1,
+      "lag_h": 0.0,
+      "weekly_exact_match": true
+    },
+    {
+      "seed": 0,
+      "capacity": 0.15,
+      "lag_h": 7.0,
+      "weekly_exact_match": true
+    },
+    {
+      "seed": 1,
+      "capacity": 0.15,
+      "lag_h": 7.0,
+      "weekly_exact_match": true
+    },
+    {
+      "seed": 2,
+      "capacity": 0.15,
+      "lag_h": 7.0,
+      "weekly_exact_match": true
+    }
+  ],
+  "all_six_exact": true,
+  "unchanged_prior_output_hashes": true
+}

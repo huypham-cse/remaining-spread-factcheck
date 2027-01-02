@@ -1,0 +1,13 @@
+{
+  "n_queue_posts": 104545,
+  "n_train_posts": 81011,
+  "n_noted_in_queue": 15540,
+  "n_replaced": 12697,
+  "n_drop": 0,
+  "row_ids_sha256": "930051bc904b98b5bfd9d23f089879d2918d81526cff609abc6db143924bb460",
+  "n_full_grid_cells": 20,
+  "exact_epoch_boundary_posts": 999,
+  "training_design": "original pre-Jan2024 creation cutoff; intentional inherited benchmark fit, not outcome-embargo temporal evaluation",
+  "static_seed_convention": "full legacy grid static policies seed0 only; aligned greedy copied across 3 seeds because it has no model; shape policies all3seeds",
+  "observed_note_credit": "inherited k_display+1; distinct from dispatch ceil(age)+lag"
+}

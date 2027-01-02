@@ -1,0 +1,11 @@
+{
+  "all_sampled_post_folds_verified": true,
+  "unique_sampled_posts": 80729,
+  "all_A1_events_distinct_posts": true,
+  "prior_verification_sha256": "3786a21f7e10f2ea324a2bbdfa4815e1e1400e48e4f1ef522c3d3e7a06fc4b5a",
+  "test_source_sha256": "358d3642fc5be7189371a5fa3944ce5b510e2088412e613c5e396b0856989aab",
+  "execution_memo_sha256": "408399235b1b3607769b37fc9beee147845582d1abc59490ef18964c239c339e",
+  "support_gate_pass": false,
+  "effect_stage": "not_run_failed_prefit_and_postfit_support_gates",
+  "no_manuscript_or_figure_edits": true
+}

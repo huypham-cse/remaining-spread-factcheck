@@ -1,0 +1,520 @@
+{
+  "n": 26523,
+  "legacy_rho": 0.510948703755536,
+  "reconstructed_rho": 0.5073889170098411,
+  "reconstruction_difference": -0.003559786745694904,
+  "bootstrap_scope": "Creation-week blocks jointly weight treated posts and reused donor residual contributions. Forecasts, matches, score thresholds held fixed. Additional refits below are split-sample sensitivity, not confidence intervals.",
+  "matching_variants": [
+    {
+      "metric": "euclidean",
+      "donors": 5,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.507149587187125,
+      "mean_delta": 394.02903525578324
+    },
+    {
+      "metric": "euclidean",
+      "donors": 10,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5060986684766469,
+      "mean_delta": 392.37585170155444
+    },
+    {
+      "metric": "euclidean",
+      "donors": 20,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5073889170098411,
+      "mean_delta": 394.4065072969561
+    },
+    {
+      "metric": "euclidean",
+      "donors": 20,
+      "max_neighbor_distance_caliper": 0.5,
+      "n": 25741,
+      "retained_fraction": 0.9705161557893149,
+      "rho": 0.5063847327993067,
+      "mean_delta": 378.48143629463067
+    },
+    {
+      "metric": "euclidean",
+      "donors": 20,
+      "max_neighbor_distance_caliper": 1.0,
+      "n": 26427,
+      "retained_fraction": 0.9963804999434454,
+      "rho": 0.5065277741987446,
+      "mean_delta": 390.6883298319407
+    },
+    {
+      "metric": "euclidean",
+      "donors": 40,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5072534314639072,
+      "mean_delta": 394.1927738685177
+    },
+    {
+      "metric": "manhattan",
+      "donors": 5,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5075222549542915,
+      "mean_delta": 394.61696762414346
+    },
+    {
+      "metric": "manhattan",
+      "donors": 10,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5072975685134442,
+      "mean_delta": 394.2623887772007
+    },
+    {
+      "metric": "manhattan",
+      "donors": 20,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5072482128658018,
+      "mean_delta": 394.18454368897847
+    },
+    {
+      "metric": "manhattan",
+      "donors": 20,
+      "max_neighbor_distance_caliper": 0.5,
+      "n": 23373,
+      "retained_fraction": 0.8812351543942993,
+      "rho": 0.4944593249823047,
+      "mean_delta": 328.1909134013131
+    },
+    {
+      "metric": "manhattan",
+      "donors": 20,
+      "max_neighbor_distance_caliper": 1.0,
+      "n": 25796,
+      "retained_fraction": 0.9725898276967161,
+      "rho": 0.5065821749055901,
+      "mean_delta": 377.78637186334356
+    },
+    {
+      "metric": "manhattan",
+      "donors": 40,
+      "max_neighbor_distance_caliper": null,
+      "n": 26523,
+      "retained_fraction": 1.0,
+      "rho": 0.5068054431883605,
+      "mean_delta": 393.4868919808731
+    }
+  ],
+  "week_block": {
+    "n_blocks": 89,
+    "replicates": 2000,
+    "rho": 0.5073889170098411,
+    "percentile_sensitivity_interval": [
+      0.4837040180214642,
+      0.5286885949451982
+    ],
+    "nonpositive_denominator_replicates": 0,
+    "donor_reuse_max": 51
+  },
+  "hidden_bias": {
+    "definition": "Mean R0_true=(1-b)*mean R0; rho(b)=1-(1-rho_hat)/(1-b). b is the fractional downward correction to the estimated counterfactual mean, not a treatment-odds Gamma.",
+    "negative_counterfactual_estimates": 181,
+    "tipping_point_b": 0.5073889170098411,
+    "block_lower_limit_tipping_b": 0.4837040180214642,
+    "grid": [
+      {
+        "b": -0.25,
+        "rho": 0.6059111336078729,
+        "block_interval": [
+          0.5869632144171714,
+          0.6229508759561585
+        ]
+      },
+      {
+        "b": 0,
+        "rho": 0.5073889170098411,
+        "block_interval": [
+          0.4837040180214642,
+          0.5286885949451982
+        ]
+      },
+      {
+        "b": 0.1,
+        "rho": 0.45265435223315686,
+        "block_interval": [
+          0.4263377978016269,
+          0.47632066105022025
+        ]
+      },
+      {
+        "b": 0.2,
+        "rho": 0.3842361462623014,
+        "block_interval": [
+          0.3546300225268303,
+          0.4108607436814978
+        ]
+      },
+      {
+        "b": 0.3,
+        "rho": 0.2962698814426301,
+        "block_interval": [
+          0.26243431145923446,
+          0.32669799277885453
+        ]
+      },
+      {
+        "b": 0.4,
+        "rho": 0.17898152834973513,
+        "block_interval": [
+          0.13950669670244029,
+          0.21448099157533035
+        ]
+      },
+      {
+        "b": 0.5,
+        "rho": 0.014777834019682246,
+        "block_interval": [
+          -0.032591963957071673,
+          0.057377189890396404
+        ]
+      },
+      {
+        "b": 0.6,
+        "rho": -0.2315277074753972,
+        "block_interval": [
+          -0.2907399549463394,
+          -0.17827851263700448
+        ]
+      }
+    ],
+    "remaining_vs_velocity": {
+      "gap_reposts": 46.85055774690631,
+      "adversarial_relative_bias_tipping": 0.11453438275173453,
+      "definition": "For additive bias corrections |c_i|<=epsilon*|R0_i|, absolute error in the fixed top-10% rule contrast is bounded by epsilon*sum_i |w_i R0_i|; this is a worst-case algebraic bound, not a calibrated confounder strength."
+    }
+  },
+  "availability": {
+    "language": "Not present in any acquired panel table; public note tables cannot be linked to anonymised post IDs.",
+    "rating_trajectory": "Unavailable. Snapshot rating count, helpfulness and core-score fields lack pre-display histories; excluded to avoid post-treatment conditioning.",
+    "topics": "Four nonexclusive indicators in the post-feature release.",
+    "author": "Followers, verification, following count, account age; no author identity released."
+  },
+  "balance": [
+    {
+      "feature": "log_followers",
+      "smd_before": -0.0064754296047202,
+      "smd_after": -0.0045214523718354,
+      "treated_mean": 11.830893129515589,
+      "matched_mean": 11.842589004966216,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "verified",
+      "smd_before": 0.00781435587112498,
+      "smd_after": 0.00015169043749814124,
+      "treated_mean": 0.7876182935565358,
+      "matched_mean": 0.7875560833993138,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "first_note_hours",
+      "smd_before": 0.1936107187910809,
+      "smd_after": 0.05815124728902258,
+      "treated_mean": 5.90197107209885,
+      "matched_mean": 5.572247595649164,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log1p_user_following_count",
+      "smd_before": 0.02272276623329183,
+      "smd_after": -0.024528741108304004,
+      "treated_mean": 6.9053297822484785,
+      "matched_mean": 6.957356912323974,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log1p_user_account_age_days",
+      "smd_before": -0.1616153417993718,
+      "smd_after": -0.12833455494204632,
+      "treated_mean": 7.558764406399504,
+      "matched_mean": 7.685489655012594,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "tweet_topic_is_economy",
+      "smd_before": -0.05720411602552001,
+      "smd_after": -0.016885890830715834,
+      "treated_mean": 0.11978282999660672,
+      "matched_mean": 0.1254477246163707,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "tweet_topic_is_health",
+      "smd_before": -0.04018642967334815,
+      "smd_after": -0.07480327135915571,
+      "treated_mean": 0.09418240772160012,
+      "matched_mean": 0.11664027447875429,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "tweet_topic_is_politics",
+      "smd_before": -0.2267408291017991,
+      "smd_after": -0.21161242410998518,
+      "treated_mean": 0.25419447272178863,
+      "matched_mean": 0.35110093126720204,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "tweet_topic_is_science",
+      "smd_before": 0.12342697812733866,
+      "smd_after": 0.13740063262103883,
+      "treated_mean": 0.13211175206424614,
+      "matched_mean": 0.08875504279304755,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log_reposts_k_minus_0",
+      "smd_before": 0.33256925395410564,
+      "smd_after": 0.011493758958131331,
+      "treated_mean": 5.850760612984257,
+      "matched_mean": 5.826646540620568,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log_reposts_k_minus_2",
+      "smd_before": 0.3287366929907585,
+      "smd_after": 0.009723136897072807,
+      "treated_mean": 5.816740444225561,
+      "matched_mean": 5.796354265101137,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log_reposts_k_minus_4",
+      "smd_before": 0.3239380288370757,
+      "smd_after": 0.007700339754318126,
+      "treated_mean": 5.776942599955021,
+      "matched_mean": 5.760802645240941,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log_reposts_k_minus_8",
+      "smd_before": 0.3052924632196636,
+      "smd_after": 0.003054430485993139,
+      "treated_mean": 5.655836199223281,
+      "matched_mean": 5.6493706728913615,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    },
+    {
+      "feature": "log_reposts_k_minus_16",
+      "smd_before": 0.1949661480894593,
+      "smd_after": -0.006702083465054384,
+      "treated_mean": 5.002340136536954,
+      "matched_mean": 5.019037805976807,
+      "missing_treated": 0,
+      "missing_matched_slots": 0
+    }
+  ],
+  "heterogeneity": [
+    {
+      "group": "tweet_topic_is_economy",
+      "n": 3177,
+      "rho": 0.4776399082564792,
+      "target_week_fixed_match_interval": [
+        0.4303430913551224,
+        0.5243777215450279
+      ]
+    },
+    {
+      "group": "tweet_topic_is_health",
+      "n": 2498,
+      "rho": 0.4377781698800326,
+      "target_week_fixed_match_interval": [
+        0.4000735328355293,
+        0.47416808717333175
+      ]
+    },
+    {
+      "group": "tweet_topic_is_politics",
+      "n": 6742,
+      "rho": 0.5312875747802586,
+      "target_week_fixed_match_interval": [
+        0.5032275449178674,
+        0.5562765071667238
+      ]
+    },
+    {
+      "group": "tweet_topic_is_science",
+      "n": 3504,
+      "rho": 0.475742072449299,
+      "target_week_fixed_match_interval": [
+        0.4343130437792746,
+        0.5140126514324617
+      ]
+    },
+    {
+      "group": "display_age_2_6h",
+      "n": 5251,
+      "rho": 0.5370949524471389,
+      "target_week_fixed_match_interval": [
+        0.5095559466891301,
+        0.5630836675862457
+      ]
+    },
+    {
+      "group": "display_age_6_12h",
+      "n": 7652,
+      "rho": 0.513162118071379,
+      "target_week_fixed_match_interval": [
+        0.484838997715546,
+        0.5389652632894834
+      ]
+    },
+    {
+      "group": "display_age_12_24h",
+      "n": 9329,
+      "rho": 0.46720983863890697,
+      "target_week_fixed_match_interval": [
+        0.43248738536943365,
+        0.4970013900204588
+      ]
+    },
+    {
+      "group": "display_age_24_33.25h",
+      "n": 4291,
+      "rho": 0.3682162500159628,
+      "target_week_fixed_match_interval": [
+        0.3165175243933542,
+        0.41761457787047074
+      ]
+    },
+    {
+      "group": "flag_to_display_0_3h",
+      "n": 3225,
+      "rho": 0.5176217819330411,
+      "target_week_fixed_match_interval": [
+        0.4820639534035789,
+        0.552200968036662
+      ]
+    },
+    {
+      "group": "flag_to_display_3_6h",
+      "n": 9780,
+      "rho": 0.5387458083870669,
+      "target_week_fixed_match_interval": [
+        0.5140378835446345,
+        0.5610423315685711
+      ]
+    },
+    {
+      "group": "flag_to_display_6_12h",
+      "n": 8019,
+      "rho": 0.4522512623847369,
+      "target_week_fixed_match_interval": [
+        0.4160074633157133,
+        0.47975310669247956
+      ]
+    },
+    {
+      "group": "flag_to_display_12_36h",
+      "n": 5499,
+      "rho": 0.39405317819163366,
+      "target_week_fixed_match_interval": [
+        0.34869051941716417,
+        0.4382471764074023
+      ]
+    }
+  ],
+  "provenance": {
+    "seed": 20261815,
+    "script_sha256": "62258e4fd5215113f96d0f05b76fe2de556e3c4831b5d28b91dffb425083eb34",
+    "versions": {
+      "python": "3.14.6",
+      "numpy": "2.5.3",
+      "sklearn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "panel_sha256": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74"
+  },
+  "refit_split_sensitivity": [
+    {
+      "seed": 20261915,
+      "rho": 0.50703440624935
+    },
+    {
+      "seed": 20261916,
+      "rho": 0.5054352748532305
+    },
+    {
+      "seed": 20261917,
+      "rho": 0.5057555117997111
+    },
+    {
+      "seed": 20261918,
+      "rho": 0.5067033722978995
+    },
+    {
+      "seed": 20261919,
+      "rho": 0.5064353953596266
+    }
+  ],
+  "doubly_robust": {
+    "design": "Three-fold post-level cross-fit ATT; one untreated pseudo-age per post sampled from observed treated ages conditional on first-note eligibility. Different control sampling and richer adjustment than matching; requires exchangeability and positivity for this constructed age distribution.",
+    "n_treated": 26523,
+    "n_controls": 167983,
+    "propensity_quantiles": [
+      0.000305695835931349,
+      0.0032803959454529765,
+      0.09228781573702827,
+      0.610426158745298,
+      0.9117291614167136
+    ],
+    "variants": [
+      {
+        "clip": 0.01,
+        "counterfactual_mean": 796.2536122177113,
+        "mean_effect": 413.334296906472,
+        "rho": 0.5190988028993184,
+        "fraction_clipped": 0.019875993542615652,
+        "control_weight_ess": 57854.37048185642
+      },
+      {
+        "clip": 0.025,
+        "counterfactual_mean": 796.2709292027921,
+        "mean_effect": 413.3516138915528,
+        "rho": 0.5191092613482584,
+        "fraction_clipped": 0.07152992709736461,
+        "control_weight_ess": 58392.128525457265
+      },
+      {
+        "clip": 0.05,
+        "counterfactual_mean": 796.2415310622807,
+        "mean_effect": 413.3222157510414,
+        "rho": 0.5190915063167083,
+        "fraction_clipped": 0.2185279631476664,
+        "control_weight_ess": 61388.447387658925
+      }
+    ]
+  }
+}

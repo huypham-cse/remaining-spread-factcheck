@@ -1,0 +1,349 @@
+{
+ "path": "cf_cum_plain",
+ "seed": 20261123,
+ "draws": 3,
+ "n_posts": 27307,
+ "median_display_h": 12.75,
+ "averted_share": 0.46080768317643434,
+ "budgets": {
+  "0.02": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.6491267850912743,
+     "averted_per_post": 3725.1074974423364
+    },
+    "Predicted final size": {
+     "oracle_share": 0.4974861477947453,
+     "averted_per_post": 2854.8958717877176
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.6730323189885364,
+     "averted_per_post": 3862.2928448911116
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.6337493080270485,
+     "averted_per_post": 3636.8616317357773
+    },
+    "Poisson final size minus observed": {
+     "oracle_share": 0.6226330087471267,
+     "averted_per_post": 3573.069148137019
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.6172745019674639,
+     "averted_per_post": 3542.318585629865
+    },
+    "Reposts so far": {
+     "oracle_share": 0.2951762095048559,
+     "averted_per_post": 1693.91116858402
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.7826677019689127,
+     "averted_per_post": 4491.451272035257
+    }
+   },
+   "intervals": {}
+  },
+  "0.05": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.7096281245992204,
+     "averted_per_post": 2703.725419242216
+    },
+    "Predicted final size": {
+     "oracle_share": 0.591740800338293,
+     "averted_per_post": 2254.5676925938646
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.7182464703892084,
+     "averted_per_post": 2736.5618299994276
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.70116371064298,
+     "averted_per_post": 2671.4754979395602
+    },
+    "Poisson final size minus observed": {
+     "oracle_share": 0.6950295646745944,
+     "averted_per_post": 2648.104036458333
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.6904905861229896,
+     "averted_per_post": 2630.810257841117
+    },
+    "Reposts so far": {
+     "oracle_share": 0.42279420393045364,
+     "averted_per_post": 1610.8710980425824
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8130931126500448,
+     "averted_per_post": 3097.9331859546705
+    }
+   },
+   "intervals": {}
+  },
+  "0.1": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.7557039702853597,
+     "averted_per_post": 1950.582368876549
+    },
+    "Predicted final size": {
+     "oracle_share": 0.6675380325270803,
+     "averted_per_post": 1723.0132009365846
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.7590861210786752,
+     "averted_per_post": 1959.3121942654934
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.7493768393372825,
+     "averted_per_post": 1934.251119395046
+    },
+    "Poisson final size minus observed": {
+     "oracle_share": 0.7451286144791553,
+     "averted_per_post": 1923.2858302962513
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.7336863106388687,
+     "averted_per_post": 1893.7515721637135
+    },
+    "Reposts so far": {
+     "oracle_share": 0.5416852433805014,
+     "averted_per_post": 1398.1687628551526
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8370714180211242,
+     "averted_per_post": 2160.6036406900803
+    }
+   },
+   "intervals": {
+    "remaining_minus_final": [
+     0.07507577504543281,
+     0.10342982081402777
+    ],
+    "remaining_minus_last_hour": [
+     0.013221885945639483,
+     0.029808682630457734
+    ],
+    "converted_minus_final": [
+     0.06724823315637381,
+     0.09939510205521872
+    ]
+   }
+  },
+  "0.2": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.8121801519609383,
+     "averted_per_post": 1305.8697396379494
+    },
+    "Predicted final size": {
+     "oracle_share": 0.7506228223473306,
+     "averted_per_post": 1206.8943413827167
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.8160341775199941,
+     "averted_per_post": 1312.0664625462978
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.8120365624149375,
+     "averted_per_post": 1305.6388681464482
+    },
+    "Poisson final size minus observed": {
+     "oracle_share": 0.8074161230587876,
+     "averted_per_post": 1298.2098612636028
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.7943976281254178,
+     "averted_per_post": 1277.2779798970469
+    },
+    "Reposts so far": {
+     "oracle_share": 0.6763620884214199,
+     "averted_per_post": 1087.49368249809
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8581991902282834,
+     "averted_per_post": 1379.8617836142432
+    }
+   },
+   "intervals": {}
+  }
+ },
+ "display_age_strata_10pct": {
+  "display < 6 h": {
+   "n": 5313,
+   "Predicted remaining": 0.8055246142268896,
+   "Predicted final size": 0.8260279131721682,
+   "Age + last hour (remaining)": 0.8258150065830638,
+   "Final size minus observed": 0.8085567535325644,
+   "Poisson final size minus observed": 0.7895405905947317,
+   "Last-hour reposts": 0.8207043248482614,
+   "Reposts so far": 0.8113909860114702,
+   "Counterfactual remaining (oracle-free)": 0.8724181421344419,
+   "gap_ci": [
+    -0.03921044570570678,
+    -0.004343507107347225
+   ],
+   "observed_share_median": 0.4488647373439616
+  },
+  "display 6-12 h": {
+   "n": 7652,
+   "Predicted remaining": 0.7159170566400592,
+   "Predicted final size": 0.754191335599325,
+   "Age + last hour (remaining)": 0.7311421707494652,
+   "Final size minus observed": 0.7148508486449063,
+   "Poisson final size minus observed": 0.7142345685558787,
+   "Last-hour reposts": 0.7335218802365375,
+   "Reposts so far": 0.7443198984997608,
+   "Counterfactual remaining (oracle-free)": 0.799923897611869,
+   "gap_ci": [
+    -0.06551443592040111,
+    -0.016643172070750435
+   ],
+   "observed_share_median": 0.6100149871001094
+  },
+  "display >= 12 h": {
+   "n": 14342,
+   "Predicted remaining": 0.643803332482809,
+   "Predicted final size": 0.5388520345185721,
+   "Age + last hour (remaining)": 0.6372252382732491,
+   "Final size minus observed": 0.6422262421756214,
+   "Poisson final size minus observed": 0.6293617952077266,
+   "Last-hour reposts": 0.5901136546766589,
+   "Reposts so far": 0.4819308994571557,
+   "Counterfactual remaining (oracle-free)": 0.7438780366525742,
+   "gap_ci": [
+    0.08217240141862575,
+    0.12612207809348808
+   ],
+   "observed_share_median": 0.8917191740670859
+  }
+ },
+ "display_fine_bins_10pct": [
+  {
+   "lo": 0,
+   "hi": 3,
+   "n": 625,
+   "Predicted remaining": 0.5719467425763742,
+   "Predicted final size": 0.659897852744842,
+   "Age + last hour (remaining)": 0.6474155899379178,
+   "Final size minus observed": 0.5800929766779618,
+   "Poisson final size minus observed": 0.5088228911594276,
+   "Last-hour reposts": 0.6473420147123994,
+   "Reposts so far": 0.7255937076420762,
+   "Counterfactual remaining (oracle-free)": 0.7613160359233709,
+   "observed_share_median": 0.33262243304131317,
+   "error_to_remaining": 0.5174133429561896,
+   "error_to_remaining_poisson": 0.6868617150203538,
+   "n_heldout": 1206
+  },
+  {
+   "lo": 3,
+   "hi": 6,
+   "n": 4688,
+   "Predicted remaining": 0.840688070456108,
+   "Predicted final size": 0.8560163921245822,
+   "Age + last hour (remaining)": 0.8586181036557846,
+   "Final size minus observed": 0.8387572847686424,
+   "Poisson final size minus observed": 0.8321234273552979,
+   "Last-hour reposts": 0.8531691804973489,
+   "Reposts so far": 0.828268606895616,
+   "Counterfactual remaining (oracle-free)": 0.8893318993318218,
+   "observed_share_median": 0.46275825683876004,
+   "error_to_remaining": 0.5096431249511197,
+   "error_to_remaining_poisson": 0.727261728330068,
+   "n_heldout": 14506
+  },
+  {
+   "lo": 6,
+   "hi": 9,
+   "n": 4536,
+   "Predicted remaining": 0.7372808999383895,
+   "Predicted final size": 0.7681114837176345,
+   "Age + last hour (remaining)": 0.7598114845811376,
+   "Final size minus observed": 0.7377018679838275,
+   "Poisson final size minus observed": 0.7365712645769565,
+   "Last-hour reposts": 0.760459144236908,
+   "Reposts so far": 0.7714687796668857,
+   "Counterfactual remaining (oracle-free)": 0.8078923760127021,
+   "observed_share_median": 0.5794025645243708,
+   "error_to_remaining": 0.5138171648442973,
+   "error_to_remaining_poisson": 0.7298195619968826,
+   "n_heldout": 15493
+  },
+  {
+   "lo": 9,
+   "hi": 12,
+   "n": 3116,
+   "Predicted remaining": 0.6866296481514375,
+   "Predicted final size": 0.7320089374604041,
+   "Age + last hour (remaining)": 0.6916223853573885,
+   "Final size minus observed": 0.6833907703449187,
+   "Poisson final size minus observed": 0.6837995978194843,
+   "Last-hour reposts": 0.6866931944125163,
+   "Reposts so far": 0.7287373852273521,
+   "Counterfactual remaining (oracle-free)": 0.7914542893110373,
+   "observed_share_median": 0.6632396777513291,
+   "error_to_remaining": 0.48652664351237784,
+   "error_to_remaining_poisson": 0.6695080305934186,
+   "n_heldout": 11268
+  },
+  {
+   "lo": 12,
+   "hi": 18,
+   "n": 4945,
+   "Predicted remaining": 0.6283760524025794,
+   "Predicted final size": 0.6574768801578812,
+   "Age + last hour (remaining)": 0.6215877335650346,
+   "Final size minus observed": 0.6522384996090717,
+   "Poisson final size minus observed": 0.6549691932470332,
+   "Last-hour reposts": 0.6021424366915731,
+   "Reposts so far": 0.6278283576727672,
+   "Counterfactual remaining (oracle-free)": 0.7087485207000189,
+   "observed_share_median": 0.7593560220015034,
+   "error_to_remaining": 0.46958532068573894,
+   "error_to_remaining_poisson": 0.6491056521042297,
+   "n_heldout": 18360
+  },
+  {
+   "lo": 18,
+   "hi": 24,
+   "n": 4384,
+   "Predicted remaining": 0.5364106469728609,
+   "Predicted final size": 0.5624630128768252,
+   "Age + last hour (remaining)": 0.5239067464626732,
+   "Final size minus observed": 0.5147846714545501,
+   "Poisson final size minus observed": 0.5060478576150981,
+   "Last-hour reposts": 0.4966291546114537,
+   "Reposts so far": 0.5955304749125458,
+   "Counterfactual remaining (oracle-free)": 0.6814193079202414,
+   "observed_share_median": 0.884947631149295,
+   "error_to_remaining": 0.4882072877351498,
+   "error_to_remaining_poisson": 0.8218195397524707,
+   "n_heldout": 16399
+  },
+  {
+   "lo": 24,
+   "hi": 37,
+   "n": 5013,
+   "Predicted remaining": 0.29546504707147914,
+   "Predicted final size": 0.38290384422135365,
+   "Age + last hour (remaining)": 0.2664259061029119,
+   "Final size minus observed": 0.07238578248081595,
+   "Poisson final size minus observed": 0.06143901410732817,
+   "Last-hour reposts": 0.22207551040308884,
+   "Reposts so far": 0.4008952264230089,
+   "Counterfactual remaining (oracle-free)": 0.534357332209276,
+   "observed_share_median": 0.9756097787905851,
+   "error_to_remaining": 0.7105596844838328,
+   "error_to_remaining_poisson": 2.08094072118,
+   "n_heldout": 19823
+  }
+ ],
+ "error_to_remaining_all": {
+  "same_forecast": 0.5229660599051023,
+  "poisson": 0.8926085372599672
+ },
+ "n_boot": 300,
+ "seconds": 16.1,
+ "note": "benefit = estimated reposts averted by the displayed note (cross-fitted bias-corrected counterfactual); oracle_share uses the same benefit as gain"
+}

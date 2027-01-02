@@ -1,0 +1,32 @@
+{
+  "rows": 324044,
+  "rows_sha256": "47e257089a9698b60dd98703e0ee582c204fbed12c8ecb04abe5c347e6f321c4",
+  "age_sha256": "5b43bd85a1fd467b7bb3099be33ce3aaa23d1707b33e78a9a11e0e2d4077b2f7",
+  "target_sha256": "b2157cc03f1fa4d2a71a350424f03b7f6d1c488075308f8fee24d0248ddebf45",
+  "feature_sha256": "96c80c05af389dcf425a0d81fcccf08562b1f9bbdbc82c00e50fdf31df05a56f",
+  "target": "log1p(R_to_36h)",
+  "rng_seed": 20261006,
+  "learner_params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.08,
+    "loss": "squared_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 1,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

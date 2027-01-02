@@ -1,0 +1,359 @@
+{
+  "scope": "Untreated-only monthly arrival cohorts, separate queues emptied at each month boundary with 36h follow-up. Avoids estimated post-display paths; does not rerun the main all-flagged population. Never-displayed status is retrospective.",
+  "capacity": 0.1,
+  "lag_h": 0,
+  "rho": 0.461,
+  "months": [
+    {
+      "month": "2024-01",
+      "n_train": 80255,
+      "n_eval": 17744,
+      "last_eval_creation_date": "2024-01-31T23:50:52",
+      "max_training_observation_s": 1704067020,
+      "origin_s": 1704067200,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.5823166950310766,
+          "mae_count_naive_backtransform": 104.50485620426724,
+          "spearman_remaining": 0.9527598681470346
+        },
+        "rolling": {
+          "rmse_log1p": 0.5823166950310766,
+          "mae_count_naive_backtransform": 104.50485620426724,
+          "spearman_remaining": 0.9527598681470346
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.10323667848466174,
+          "fifo": 0.0033699757123786317,
+          "fifo_stale": 0.09697633897983482,
+          "newest_flag": 0.12306966660944507,
+          "followers": 0.431312503682709,
+          "size_so_far": 0.7384277847608914,
+          "pred_virality": 0.8925745878432559,
+          "pred_virality_pois_minus_N": 0.9733819638831803,
+          "velocity": 0.9648726812582424,
+          "hawkes": 0.9684904044644467,
+          "hoarc": 0.97065404700211,
+          "pred_remaining": 0.9770622975750881,
+          "pred_remaining_x_rho": 0.9770622975750881,
+          "greedy_oracle": 1.0,
+          "oracle_value": 6501514.809
+        },
+        "rolling": {
+          "random": 0.10323667848466174,
+          "fifo": 0.0033699757123786317,
+          "fifo_stale": 0.09697633897983482,
+          "newest_flag": 0.12306966660944507,
+          "followers": 0.431312503682709,
+          "size_so_far": 0.7384277847608914,
+          "pred_virality": 0.8925745878432559,
+          "pred_virality_pois_minus_N": 0.9733819638831803,
+          "velocity": 0.9648726812582424,
+          "hawkes": 0.9684904044644467,
+          "hoarc": 0.97065404700211,
+          "pred_remaining": 0.9770622975750881,
+          "pred_remaining_x_rho": 0.9770622975750881,
+          "greedy_oracle": 1.0,
+          "oracle_value": 6501514.809
+        }
+      }
+    },
+    {
+      "month": "2024-02",
+      "n_train": 97927,
+      "n_eval": 13627,
+      "last_eval_creation_date": "2024-02-29T23:59:43",
+      "max_training_observation_s": 1706745344,
+      "origin_s": 1706745600,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.5488450609092388,
+          "mae_count_naive_backtransform": 93.57325123193496,
+          "spearman_remaining": 0.9566544102656119
+        },
+        "rolling": {
+          "rmse_log1p": 0.5467168041884296,
+          "mae_count_naive_backtransform": 93.22059883972598,
+          "spearman_remaining": 0.9567417959231553
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.10812382831286871,
+          "fifo": 0.0046750684608815995,
+          "fifo_stale": 0.10447621291088799,
+          "newest_flag": 0.12571547755759058,
+          "followers": 0.3633252848856041,
+          "size_so_far": 0.7118909926091694,
+          "pred_virality": 0.8769944936839317,
+          "pred_virality_pois_minus_N": 0.9679525534191181,
+          "velocity": 0.9596909199768364,
+          "hawkes": 0.9630060952268781,
+          "hoarc": 0.9656512862793597,
+          "pred_remaining": 0.970954035511322,
+          "pred_remaining_x_rho": 0.970954035511322,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4696806.3
+        },
+        "rolling": {
+          "random": 0.10812382831286871,
+          "fifo": 0.0046750684608815995,
+          "fifo_stale": 0.10447621291088799,
+          "newest_flag": 0.12571547755759058,
+          "followers": 0.3633252848856041,
+          "size_so_far": 0.7118909926091694,
+          "pred_virality": 0.8779606018668474,
+          "pred_virality_pois_minus_N": 0.8812560486047722,
+          "velocity": 0.9596909199768364,
+          "hawkes": 0.9630060952268781,
+          "hoarc": 0.9656875042941416,
+          "pred_remaining": 0.9713844311612342,
+          "pred_remaining_x_rho": 0.9713844311612342,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4696806.3
+        }
+      }
+    },
+    {
+      "month": "2024-03",
+      "n_train": 111585,
+      "n_eval": 16882,
+      "last_eval_creation_date": "2024-03-31T23:59:59",
+      "max_training_observation_s": 1709251072,
+      "origin_s": 1709251200,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.5551988973082274,
+          "mae_count_naive_backtransform": 67.19521751316992,
+          "spearman_remaining": 0.9511102330520003
+        },
+        "rolling": {
+          "rmse_log1p": 0.5513737633630613,
+          "mae_count_naive_backtransform": 65.99081956946017,
+          "spearman_remaining": 0.951320492628094
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.12365813047709592,
+          "fifo": 0.005150997643118319,
+          "fifo_stale": 0.13456289729785167,
+          "newest_flag": 0.14324786797684008,
+          "followers": 0.40918515859526344,
+          "size_so_far": 0.693017566516851,
+          "pred_virality": 0.8637626123758442,
+          "pred_virality_pois_minus_N": 0.9636398314128987,
+          "velocity": 0.9565454578578355,
+          "hawkes": 0.9611830875802299,
+          "hoarc": 0.9621781104416899,
+          "pred_remaining": 0.9695698212984825,
+          "pred_remaining_x_rho": 0.9695698212984825,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4099330.938
+        },
+        "rolling": {
+          "random": 0.12365813047709592,
+          "fifo": 0.005150997643118319,
+          "fifo_stale": 0.13456289729785167,
+          "newest_flag": 0.14324786797684008,
+          "followers": 0.40918515859526344,
+          "size_so_far": 0.693017566516851,
+          "pred_virality": 0.866920527946895,
+          "pred_virality_pois_minus_N": 0.9627416343520397,
+          "velocity": 0.9565454578578355,
+          "hawkes": 0.9611830875802299,
+          "hoarc": 0.9634257125692934,
+          "pred_remaining": 0.9710104002830329,
+          "pred_remaining_x_rho": 0.9710104002830329,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4099330.938
+        }
+      }
+    },
+    {
+      "month": "2024-04",
+      "n_train": 128230,
+      "n_eval": 16851,
+      "last_eval_creation_date": "2024-04-30T23:59:00",
+      "max_training_observation_s": 1711929558,
+      "origin_s": 1711929600,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.5507371294165442,
+          "mae_count_naive_backtransform": 64.61979917160161,
+          "spearman_remaining": 0.9519254647733524
+        },
+        "rolling": {
+          "rmse_log1p": 0.5486241343122406,
+          "mae_count_naive_backtransform": 64.38268908902458,
+          "spearman_remaining": 0.9518206022068616
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.13557420490130553,
+          "fifo": 0.00568897634401434,
+          "fifo_stale": 0.12487358245400897,
+          "newest_flag": 0.15319237707513558,
+          "followers": 0.4022556602705528,
+          "size_so_far": 0.7080151511407319,
+          "pred_virality": 0.881881214918736,
+          "pred_virality_pois_minus_N": 0.9634663492842517,
+          "velocity": 0.9522959748101653,
+          "hawkes": 0.9582365506615549,
+          "hoarc": 0.9606580666146763,
+          "pred_remaining": 0.9693201468679079,
+          "pred_remaining_x_rho": 0.9693201468679079,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4010854.4350000005
+        },
+        "rolling": {
+          "random": 0.13557420490130553,
+          "fifo": 0.00568897634401434,
+          "fifo_stale": 0.12487358245400897,
+          "newest_flag": 0.15319237707513558,
+          "followers": 0.4022556602705528,
+          "size_so_far": 0.7080151511407319,
+          "pred_virality": 0.8815947891661642,
+          "pred_virality_pois_minus_N": 0.9627353429494381,
+          "velocity": 0.9522959748101653,
+          "hawkes": 0.9582365506615549,
+          "hoarc": 0.9620120374675228,
+          "pred_remaining": 0.9694786465118871,
+          "pred_remaining_x_rho": 0.9694786465118871,
+          "greedy_oracle": 1.0,
+          "oracle_value": 4010854.4350000005
+        }
+      }
+    },
+    {
+      "month": "2024-05",
+      "n_train": 145185,
+      "n_eval": 17867,
+      "last_eval_creation_date": "2024-05-31T23:55:17",
+      "max_training_observation_s": 1714521174,
+      "origin_s": 1714521600,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.6406097468860831,
+          "mae_count_naive_backtransform": 88.26442492065688,
+          "spearman_remaining": 0.9484832995444523
+        },
+        "rolling": {
+          "rmse_log1p": 0.643423232908514,
+          "mae_count_naive_backtransform": 88.43877441612261,
+          "spearman_remaining": 0.9485700334866679
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.11640532943439282,
+          "fifo": 0.004690990668001089,
+          "fifo_stale": 0.11850517516620906,
+          "newest_flag": 0.14762776173331574,
+          "followers": 0.29657316761279034,
+          "size_so_far": 0.7147456326688862,
+          "pred_virality": 0.8825184135017943,
+          "pred_virality_pois_minus_N": 0.9575183259157704,
+          "velocity": 0.9431671806993103,
+          "hawkes": 0.951639902324066,
+          "hoarc": 0.9557979028402395,
+          "pred_remaining": 0.9642157372232427,
+          "pred_remaining_x_rho": 0.9642157372232427,
+          "greedy_oracle": 1.0,
+          "oracle_value": 3947547.6100000003
+        },
+        "rolling": {
+          "random": 0.11640532943439282,
+          "fifo": 0.004690990668001089,
+          "fifo_stale": 0.11850517516620906,
+          "newest_flag": 0.14762776173331574,
+          "followers": 0.29657316761279034,
+          "size_so_far": 0.7147456326688862,
+          "pred_virality": 0.8822252922745624,
+          "pred_virality_pois_minus_N": 0.9543690828341902,
+          "velocity": 0.9431671806993103,
+          "hawkes": 0.951639902324066,
+          "hoarc": 0.9561175334374244,
+          "pred_remaining": 0.9641419314002903,
+          "pred_remaining_x_rho": 0.9641419314002903,
+          "greedy_oracle": 1.0,
+          "oracle_value": 3947547.6100000003
+        }
+      }
+    },
+    {
+      "month": "2024-06",
+      "n_train": 162974,
+      "n_eval": 6034,
+      "last_eval_creation_date": "2024-06-11T00:00:38",
+      "max_training_observation_s": 1717199940,
+      "origin_s": 1717200000,
+      "forecast": {
+        "fixed": {
+          "rmse_log1p": 0.6343167682443354,
+          "mae_count_naive_backtransform": 117.38265030887477,
+          "spearman_remaining": 0.9574134211259483
+        },
+        "rolling": {
+          "rmse_log1p": 0.6327279174895238,
+          "mae_count_naive_backtransform": 120.20489054651803,
+          "spearman_remaining": 0.9575891544884176
+        }
+      },
+      "queue": {
+        "fixed": {
+          "random": 0.1336703763355433,
+          "fifo": 0.03964702893553922,
+          "fifo_stale": 0.13077551100076273,
+          "newest_flag": 0.19350460778264963,
+          "followers": 0.2766115192583875,
+          "size_so_far": 0.6689990481590066,
+          "pred_virality": 0.8497875360371392,
+          "pred_virality_pois_minus_N": 0.9409416363796617,
+          "velocity": 0.9238231375131178,
+          "hawkes": 0.9349307955786513,
+          "hoarc": 0.9416171659536754,
+          "pred_remaining": 0.9451277848821055,
+          "pred_remaining_x_rho": 0.9451277848821055,
+          "greedy_oracle": 1.0,
+          "oracle_value": 1511577.049
+        },
+        "rolling": {
+          "random": 0.1336703763355433,
+          "fifo": 0.03964702893553922,
+          "fifo_stale": 0.13077551100076273,
+          "newest_flag": 0.19350460778264963,
+          "followers": 0.2766115192583875,
+          "size_so_far": 0.6689990481590066,
+          "pred_virality": 0.8405195142652631,
+          "pred_virality_pois_minus_N": 0.8666516820076433,
+          "velocity": 0.9238231375131178,
+          "hawkes": 0.9349307955786513,
+          "hoarc": 0.9381376549333941,
+          "pred_remaining": 0.9398989114976963,
+          "pred_remaining_x_rho": 0.9398989114976963,
+          "greedy_oracle": 1.0,
+          "oracle_value": 1511577.049
+        }
+      }
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "training": "Only posts whose 36h observation ends strictly before the month origin. Fixed comparator uses the same rule at 2024-01-01. HOaRC gamma=500 and Hawkes beta=2/h fixed from legacy pre-2024 validation.",
+  "provenance": {
+    "seed": 20261815,
+    "script_sha256": "62258e4fd5215113f96d0f05b76fe2de556e3c4831b5d28b91dffb425083eb34",
+    "versions": {
+      "python": "3.14.6",
+      "numpy": "2.5.3",
+      "sklearn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "panel_sha256": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74"
+  }
+}

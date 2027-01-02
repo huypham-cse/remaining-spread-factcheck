@@ -1,0 +1,24 @@
+{
+  "current_source_protocol_inputs_unchanged": true,
+  "timing_source_snapshot_verified": true,
+  "OOF_rows_folds_probabilities_verified": true,
+  "sampled_identity_fold_subset_verified": true,
+  "all_region_gate_failures_retained": true,
+  "effect_fit_performed": false,
+  "preparation_peak_working_set_bytes": 392167424,
+  "propensity_peak_working_set_bytes": 238608384,
+  "python": "3.12.10",
+  "files": {
+    "baseline_manifest.json": "f0d969ea19b6588f8991bb27c40e07e0901e78ce54b5412ff126df651bc51eef",
+    "fold-0.json": "d7b94521d6b8d9f8760dfe564b625f5d7539217e3c4d48ac09dcfe9d3d1b05a8",
+    "fold-1.json": "573ee983f6f6a3e70879fb0c812ab402af23319ad687fe23cc25d2470721f48d",
+    "fold-2.json": "1a9d6791f6192abfa2cdf7e9f41d342321a7436288cfbd776a8bd0a1c2d2a1f2",
+    "fold-3.json": "653ad2db7bd052ad6fba003a79d1c5d7192454b1a25ae6af24c917a177cc06f0",
+    "fold-4.json": "d91b8d61fa2e0d330963f3c7b698d46b22e4020de045ea6f77ca98d212fbc7fb",
+    "preparation-reconciliation.json": "aad554a37cd6dab04080385bff40514ec23898c2631f9e78c71587c36cca341e",
+    "propensity_prefit_manifest.json": "9f74fbb1494ade4782cce2190e697feb0c8c7940259b4b672cecb64f7da87f7b",
+    "support.json": "4992872addafb38f3ecd95524a386ad2d2cb0b9eff7d7378bf9066b9a932dbe8",
+    "timing_audit.json": "53f43d946c10198b386ea9f9dd1236994698d68eedc319d772c85556559fcc98",
+    "weighted-propensity-supplement.json": "668bb832a31501ea4bb7b84a8350b7ec4d2e5e4646f294a11792e28171f0192d"
+  }
+}

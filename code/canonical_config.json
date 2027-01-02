@@ -1,0 +1,12 @@
+{
+  "run_id": "revision-20261105",
+  "source_run": "rerun-20261011",
+  "effect_key": "noted_biascorr_xfit",
+  "placebo_key": "placebo_biascorr_xfit",
+  "primary_effect_uncertainty": "otsu_rai",
+  "queue_file": "rerun-20261011/x_queue.json",
+  "joint_file": "revision-20261105/joint_diagnostics.json",
+  "output_directory": "manuscript/generated/canonical",
+  "queue_effect": 0.461,
+  "scope": "Conditional observational effects; corrected-path queue with separately imposed effects. Legacy secondary studies retain their named provenance."
+}

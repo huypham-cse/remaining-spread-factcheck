@@ -1,0 +1,12 @@
+{
+  "n_source": 229989,
+  "n_eligible_pool": 169859,
+  "ids_sha256": "b39d958226c023b329cf11e0ecb31738cc956fad3d00b09112c2444760730695",
+  "negative_flag_untreated_excluded_n": 0,
+  "late_or_invalid_untreated_excluded_n": 24079,
+  "target_age_eligible_pool_n": 167983,
+  "compact_cumulative_dtype": "uint32",
+  "compact_count_bytes": 133393620,
+  "last_nonzero_dtype": "uint8",
+  "last_nonzero_bytes": 33348405
+}

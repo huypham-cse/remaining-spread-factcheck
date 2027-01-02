@@ -1,0 +1,4943 @@
+{
+  "seed": 20261106,
+  "signature": "4855befa566b4a2688e624204d22fd721f85617a6a02276559d99f084cde4ef4",
+  "roles": [
+    "c00548b99d341ee2690a0b075f987dba8b0789ae64f9e7811b07d157bc8f0bf1",
+    "d57f6f2f78b1e9f396b2c803f5cbd9963a744b9ad93d0afa31e42794f5f83ffc",
+    "bb956ef2c856161dfc87e1b8c086e59dd5960eb657a1631772e58defee81e3b1"
+  ],
+  "scope": "Exploratory fixed-evaluation six-seed feature ablation; conditional ranges, not equivalence or causal CIs",
+  "known_untreated": {
+    "n_decision_rows": 12366,
+    "unique_posts": 12366,
+    "known_R_sum": 5613555.0,
+    "budgets": {
+      "0.05": {
+        "rules": {
+          "velocity": {
+            "k": 618,
+            "mean_R_per_selected": 5567.135922330097,
+            "capture": 0.612889692895144,
+            "fraction_of_oracle": 0.9416513829766561,
+            "threshold_tie_n": 7,
+            "selected_threshold_tie_n": 2
+          },
+          "velocity_times_horizon": {
+            "k": 618,
+            "mean_R_per_selected": 5642.23139158576,
+            "capture": 0.6211570030043351,
+            "fraction_of_oracle": 0.9543533815386527,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "age_only": {
+            "k": 618,
+            "mean_R_per_selected": 1850.5760517799354,
+            "capture": 0.20373114719638447,
+            "fraction_of_oracle": 0.3130150804244601,
+            "threshold_tie_n": 88,
+            "selected_threshold_tie_n": 36
+          },
+          "age_velocity": {
+            "k": 618,
+            "mean_R_per_selected": 5658.88996763754,
+            "capture": 0.6229909567110324,
+            "fraction_of_oracle": 0.957171090931136,
+            "threshold_tie_n": 2,
+            "selected_threshold_tie_n": 2
+          },
+          "age_velocity_acceleration": {
+            "k": 618,
+            "mean_R_per_selected": 5674.197411003236,
+            "capture": 0.6246761633225292,
+            "fraction_of_oracle": 0.9597602634277743,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "full_history": {
+            "k": 618,
+            "mean_R_per_selected": 5661.4012944983815,
+            "capture": 0.6232674303538489,
+            "fraction_of_oracle": 0.9575958684908381,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 94.2653721682848,
+            "percentile_sensitivity_range": [
+              14.412702265372177,
+              184.04344660194172
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 82,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 23.954692556634306,
+                "within_month_k": 123,
+                "within_month_reranked_difference": 144.09756097560975
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 28.205501618122977,
+                "within_month_k": 90,
+                "within_month_reranked_difference": 252.8
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 17.37864077669903,
+                "within_month_k": 120,
+                "within_month_reranked_difference": 91.44166666666666
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 22.65533980582524,
+                "within_month_k": 118,
+                "within_month_reranked_difference": 54.33898305084746
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 11.328478964401295,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 47.36290322580645
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -9.25728155339806,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 7.790697674418604
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 10.823624595469257,
+              "top1pct_absolute_share": 0.8888475548783393,
+              "fixed_contribution_removal_range": [
+                83.44174757281554,
+                102.35760517799353
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 22.927184466019416,
+              "top1pct_absolute_share": 0.12499117854622442,
+              "fixed_contribution_removal_range": [
+                71.33818770226539,
+                106.0485436893204
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 19.16990291262135,
+            "percentile_sensitivity_range": [
+              -57.822127831715235,
+              98.19716828478961
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 62,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 7.907766990291263,
+                "within_month_k": 123,
+                "within_month_reranked_difference": -25.43089430894309
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": -12.629449838187703,
+                "within_month_k": 90,
+                "within_month_reranked_difference": 15.666666666666666
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 20.17152103559871,
+                "within_month_k": 120,
+                "within_month_reranked_difference": 33.708333333333336
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 2.11650485436893,
+                "within_month_k": 118,
+                "within_month_reranked_difference": 10.677966101694915
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 10.721682847896442,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 74.65322580645162
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -9.118122977346278,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 37.674418604651166
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 11.60032362459547,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                10.668284789644003,
+                30.77022653721682
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 21.870550161812297,
+              "top1pct_absolute_share": 0.14770777553139172,
+              "fixed_contribution_removal_range": [
+                -2.700647249190947,
+                33.511326860841415
+              ],
+              "removal_sign_changes": 1
+            }
+          },
+          "full_history-age_only": {
+            "point": 3810.825242718446,
+            "percentile_sensitivity_range": [
+              3166.982645631068,
+              4517.532969255663
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 489,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 902.7119741100324,
+                "within_month_k": 123,
+                "within_month_reranked_difference": 5055.626016260163
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 891.0517799352751,
+                "within_month_k": 90,
+                "within_month_reranked_difference": 5331.2
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 719.9223300970874,
+                "within_month_k": 120,
+                "within_month_reranked_difference": 3820.05
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 604.5485436893205,
+                "within_month_k": 118,
+                "within_month_reranked_difference": 3126.177966101695
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 491.27022653721684,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 2881.0403225806454
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 201.3203883495146,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 3076.139534883721
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 57.9126213592233,
+              "top1pct_absolute_share": 0.5099411954534047,
+              "fixed_contribution_removal_range": [
+                3752.9126213592226,
+                3822.4255663430417
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 309.9757281553398,
+              "top1pct_absolute_share": 0.08134084047743398,
+              "fixed_contribution_removal_range": [
+                3500.8495145631064,
+                3749.6699029126207
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 2.511326860841426,
+            "percentile_sensitivity_range": [
+              -61.83357605177994,
+              66.42617313915858
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 35,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 3.359223300970875,
+                "within_month_k": 123,
+                "within_month_reranked_difference": 181.8617886178862
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 5.508090614886732,
+                "within_month_k": 90,
+                "within_month_reranked_difference": -32.94444444444444
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -13.89644012944984,
+                "within_month_k": 120,
+                "within_month_reranked_difference": -9.75
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 8.022653721682849,
+                "within_month_k": 118,
+                "within_month_reranked_difference": -0.03389830508474576
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 1.401294498381878,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 28.653225806451612
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -1.883495145631069,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 123.53488372093024
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 11.60032362459547,
+              "top1pct_absolute_share": 1.0000000000000002,
+              "fixed_contribution_removal_range": [
+                -8.31229773462783,
+                14.111650485436897
+              ],
+              "removal_sign_changes": 28
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 16.690938511326863,
+              "top1pct_absolute_share": 0.14493466348180414,
+              "fixed_contribution_removal_range": [
+                -12.74919093851133,
+                19.202265372168288
+              ],
+              "removal_sign_changes": 7
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": -12.796116504854371,
+            "percentile_sensitivity_range": [
+              -67.49101941747573,
+              40.649474110032315
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 31,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": -13.135922330097086,
+                "within_month_k": 123,
+                "within_month_reranked_difference": -10.78048780487805
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 2.234627831715212,
+                "within_month_k": 90,
+                "within_month_reranked_difference": -23.11111111111111
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -0.7847896440129478,
+                "within_month_k": 120,
+                "within_month_reranked_difference": 9.183333333333334
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -2.8883495145631084,
+                "within_month_k": 118,
+                "within_month_reranked_difference": -8.169491525423728
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 5.233009708737866,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 17.524193548387096
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -3.4546925566343054,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 52.23255813953488
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 11.60032362459547,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                -19.464401294498384,
+                -1.1957928802589013
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 15.834951456310682,
+              "top1pct_absolute_share": 0.1542414021372506,
+              "fixed_contribution_removal_range": [
+                -28.63106796116505,
+                2.457928802588995
+              ],
+              "removal_sign_changes": 1
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 91.75404530744338,
+            "percentile_sensitivity_range": [
+              14.697087378640783,
+              180.0758899676375
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 65,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 20.59546925566343,
+                "within_month_k": 123,
+                "within_month_reranked_difference": -37.764227642276424
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 22.69741100323625,
+                "within_month_k": 90,
+                "within_month_reranked_difference": 285.74444444444447
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 31.275080906148865,
+                "within_month_k": 120,
+                "within_month_reranked_difference": 101.19166666666666
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 14.632686084142396,
+                "within_month_k": 118,
+                "within_month_reranked_difference": 54.3728813559322
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 9.927184466019419,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 18.70967741935484
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -7.373786407766991,
+                "within_month_k": 43,
+                "within_month_reranked_difference": -115.74418604651163
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 11.60032362459547,
+              "top1pct_absolute_share": 0.9883251145966276,
+              "fixed_contribution_removal_range": [
+                80.1537216828479,
+                99.39805825242719
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 25.88349514563107,
+              "top1pct_absolute_share": 0.1485899007914391,
+              "fixed_contribution_removal_range": [
+                65.8705501618123,
+                101.23462783171522
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": 15.307443365695796,
+            "percentile_sensitivity_range": [
+              -33.106310679611646,
+              62.553762135922334
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 25,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 16.49514563106796,
+                "within_month_k": 123,
+                "within_month_reranked_difference": 192.64227642276424
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 3.27346278317152,
+                "within_month_k": 90,
+                "within_month_reranked_difference": -9.833333333333334
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -13.111650485436893,
+                "within_month_k": 120,
+                "within_month_reranked_difference": -18.933333333333334
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 10.911003236245955,
+                "within_month_k": 118,
+                "within_month_reranked_difference": 8.135593220338983
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": -3.8317152103559886,
+                "within_month_k": 124,
+                "within_month_reranked_difference": 11.129032258064516
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 1.5711974110032365,
+                "within_month_k": 43,
+                "within_month_reranked_difference": 71.30232558139535
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 10.823624595469257,
+              "top1pct_absolute_share": 0.9999999999999999,
+              "fixed_contribution_removal_range": [
+                4.48381877022654,
+                21.982200647249194
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 11.307443365695793,
+              "top1pct_absolute_share": 0.1143287196099604,
+              "fixed_contribution_removal_range": [
+                4.0000000000000036,
+                24.016181229773466
+              ],
+              "removal_sign_changes": 0
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.9733589673166713,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      },
+      "0.1": {
+        "rules": {
+          "velocity": {
+            "k": 1237,
+            "mean_R_per_selected": 3522.5578011317702,
+            "capture": 0.7762289672052737,
+            "fraction_of_oracle": 0.9563390600082786,
+            "threshold_tie_n": 11,
+            "selected_threshold_tie_n": 8
+          },
+          "velocity_times_horizon": {
+            "k": 1237,
+            "mean_R_per_selected": 3572.492320129345,
+            "capture": 0.7872325113052245,
+            "fraction_of_oracle": 0.9698957803393866,
+            "threshold_tie_n": 2,
+            "selected_threshold_tie_n": 2
+          },
+          "age_only": {
+            "k": 1237,
+            "mean_R_per_selected": 1573.2886014551334,
+            "capture": 0.3466890410800286,
+            "fraction_of_oracle": 0.4271320520997345,
+            "threshold_tie_n": 86,
+            "selected_threshold_tie_n": 12
+          },
+          "age_velocity": {
+            "k": 1237,
+            "mean_R_per_selected": 3580.7105901374293,
+            "capture": 0.7890434849217652,
+            "fraction_of_oracle": 0.9721269580966118,
+            "threshold_tie_n": 3,
+            "selected_threshold_tie_n": 3
+          },
+          "age_velocity_acceleration": {
+            "k": 1237,
+            "mean_R_per_selected": 3588.210994341148,
+            "capture": 0.7906962700107152,
+            "fraction_of_oracle": 0.9741632424986908,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "full_history": {
+            "k": 1237,
+            "mean_R_per_selected": 3584.3354890865,
+            "capture": 0.7898422657300053,
+            "fraction_of_oracle": 0.9731110817503004,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 61.77768795472919,
+            "percentile_sensitivity_range": [
+              34.23120452708165,
+              88.49597817299917
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 145,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 9.674211802748584,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 78.34959349593495
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 13.588520614389651,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 103.59116022099448
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 19.07113985448666,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 58.266666666666666
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 8.880355699272434,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 95.65254237288136
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 12.878738884397736,
+                "within_month_k": 247,
+                "within_month_reranked_difference": 44.635627530364374
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -2.3152789005658847,
+                "within_month_k": 86,
+                "within_month_reranked_difference": -24.348837209302324
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 4.03071948261924,
+              "top1pct_absolute_share": 0.6495839463428392,
+              "fixed_contribution_removal_range": [
+                57.74696847210995,
+                63.988682295877126
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 7.703314470493129,
+              "top1pct_absolute_share": 0.10390021043908716,
+              "fixed_contribution_removal_range": [
+                54.07437348423606,
+                64.3637833468068
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 11.843168957154402,
+            "percentile_sensitivity_range": [
+              -20.97900161681486,
+              37.906628940986245
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 84,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 2.735650767987065,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 30.666666666666668
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 3.2506063055780112,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 34.45303867403315
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 9.366208569118836,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 15.054166666666667
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -4.909458367016978,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 18.194915254237287
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 4.611156022635408,
+                "within_month_k": 247,
+                "within_month_reranked_difference": -4.805668016194332
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -3.2109943411479387,
+                "within_month_k": 86,
+                "within_month_reranked_difference": 39.98837209302326
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 9.475343573160872,
+              "top1pct_absolute_share": 0.8833023713255382,
+              "fixed_contribution_removal_range": [
+                9.56184316895715,
+                21.318512530315274
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 11.055780113177038,
+              "top1pct_absolute_share": 0.21298863105435287,
+              "fixed_contribution_removal_range": [
+                6.1519805982215,
+                22.89894907033144
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_only": {
+            "point": 2011.0468876313662,
+            "percentile_sensitivity_range": [
+              1781.9305375909455,
+              2257.243168957154
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 884,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 424.5068714632174,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 2490.869918699187
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 437.99272433306385,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 2738.707182320442
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 413.0088924818109,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 1993.4041666666667
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 303.96038803556996,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 1581.1271186440679
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 303.59660468876314,
+                "within_month_k": 247,
+                "within_month_reranked_difference": 1704.761133603239
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 127.98140662894097,
+                "within_month_k": 86,
+                "within_month_reranked_difference": 1822.1511627906978
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 24.240905416329827,
+              "top1pct_absolute_share": 0.4151984478098822,
+              "fixed_contribution_removal_range": [
+                1986.8059822150365,
+                2020.522231204527
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 126.28132578819724,
+              "top1pct_absolute_share": 0.06279382473122386,
+              "fixed_contribution_removal_range": [
+                1884.765561843169,
+                1969.7582861762328
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 3.6248989490703303,
+            "percentile_sensitivity_range": [
+              -11.605517380759903,
+              17.96831042845594
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 52,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": -1.0436540016168148,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 3.2804878048780486
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 3.7388843977364594,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 56.34254143646409
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 3.8294260307194823,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 7.7375
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -1.1746160064672597,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 10.94915254237288
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 2.603071948261924,
+                "within_month_k": 247,
+                "within_month_reranked_difference": -11.558704453441296
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -4.328213419563459,
+                "within_month_k": 86,
+                "within_month_reranked_difference": -11.093023255813954
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 2.3257881972514145,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                1.343573160873079,
+                5.950687146321744
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 3.2611156022635406,
+              "top1pct_absolute_share": 0.11644151945502829,
+              "fixed_contribution_removal_range": [
+                0.3637833468067897,
+                6.473726758286174
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": -3.875505254648343,
+            "percentile_sensitivity_range": [
+              -36.34211802748585,
+              17.98397332255456
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 50,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 0.32659660468876284,
+                "within_month_k": 246,
+                "within_month_reranked_difference": -9.8130081300813
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 1.9644300727566697,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 4.6740331491712706
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 5.728375101050929,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 6.291666666666667
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -12.679870654810024,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 7.580508474576271
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 1.962813257881972,
+                "within_month_k": 247,
+                "within_month_reranked_difference": -14.696356275303645
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -1.1778496362166533,
+                "within_month_k": 86,
+                "within_month_reranked_difference": -9.825581395348838
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 9.475343573160872,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                -6.156831042845594,
+                5.599838318512529
+              ],
+              "removal_sign_changes": 1
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 13.148746968472109,
+              "top1pct_absolute_share": 0.3794736596519061,
+              "fixed_contribution_removal_range": [
+                -7.136620856911883,
+                9.273241713823765
+              ],
+              "removal_sign_changes": 1
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 58.152789005658846,
+            "percentile_sensitivity_range": [
+              36.27601050929668,
+              81.54543249797898
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 130,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 10.7178658043654,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 75.0691056910569
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 9.849636216653192,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 47.248618784530386
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 15.241713823767178,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 50.52916666666667
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 10.054971705739693,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 84.70338983050847
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 10.275666936135812,
+                "within_month_k": 247,
+                "within_month_reranked_difference": 56.19433198380567
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 2.012934518997575,
+                "within_month_k": 86,
+                "within_month_reranked_difference": -13.255813953488373
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 4.03071948261924,
+              "top1pct_absolute_share": 0.688868285333488,
+              "fixed_contribution_removal_range": [
+                54.122069523039606,
+                59.911883589329015
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 7.642683912691997,
+              "top1pct_absolute_share": 0.11329889864937742,
+              "fixed_contribution_removal_range": [
+                50.510105092966846,
+                59.7429264349232
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": 7.500404203718674,
+            "percentile_sensitivity_range": [
+              -11.539268391269198,
+              33.167400970088906
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 23,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": -1.3702506063055773,
+                "within_month_k": 246,
+                "within_month_reranked_difference": 13.09349593495935
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 1.7744543249797895,
+                "within_month_k": 181,
+                "within_month_reranked_difference": 51.668508287292816
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -1.8989490703314469,
+                "within_month_k": 240,
+                "within_month_reranked_difference": 1.4458333333333333
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 11.505254648342763,
+                "within_month_k": 236,
+                "within_month_reranked_difference": 3.3686440677966103
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 0.6402586903799516,
+                "within_month_k": 247,
+                "within_month_reranked_difference": 3.1376518218623484
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -3.1503637833468066,
+                "within_month_k": 86,
+                "within_month_reranked_difference": -1.2674418604651163
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 9.475343573160872,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                -1.9749393694421986,
+                9.826192400970088
+              ],
+              "removal_sign_changes": 1
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 10.429264349232012,
+              "top1pct_absolute_share": 0.39800703399765536,
+              "fixed_contribution_removal_range": [
+                -2.9288601455133385,
+                10.598221503637832
+              ],
+              "removal_sign_changes": 1
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.9413234928486369,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      },
+      "0.2": {
+        "rules": {
+          "velocity": {
+            "k": 2473,
+            "mean_R_per_selected": 2072.9911039223616,
+            "capture": 0.913237155421119,
+            "fraction_of_oracle": 0.9796826723008456,
+            "threshold_tie_n": 33,
+            "selected_threshold_tie_n": 30
+          },
+          "velocity_times_horizon": {
+            "k": 2473,
+            "mean_R_per_selected": 2083.1532551556816,
+            "capture": 0.9177139976360791,
+            "fraction_of_oracle": 0.984485241620968,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "age_only": {
+            "k": 2473,
+            "mean_R_per_selected": 1241.8087343307723,
+            "capture": 0.5470674109365634,
+            "fraction_of_oracle": 0.586871066177651,
+            "threshold_tie_n": 76,
+            "selected_threshold_tie_n": 20
+          },
+          "age_velocity": {
+            "k": 2473,
+            "mean_R_per_selected": 2088.2159320663163,
+            "capture": 0.9199443133629224,
+            "fraction_of_oracle": 0.9868778311672627,
+            "threshold_tie_n": 2,
+            "selected_threshold_tie_n": 2
+          },
+          "age_velocity_acceleration": {
+            "k": 2473,
+            "mean_R_per_selected": 2086.787707238172,
+            "capture": 0.9193151220572346,
+            "fraction_of_oracle": 0.9862028610173016,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "full_history": {
+            "k": 2473,
+            "mean_R_per_selected": 2092.6967246259605,
+            "capture": 0.9219182852933658,
+            "fraction_of_oracle": 0.9889954257968546,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 19.705620703598868,
+            "percentile_sensitivity_range": [
+              14.182743631217143,
+              25.50723817226041
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 245,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 4.007682976142337,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 25.516260162601625
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 1.3934492519207438,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 35.988950276243095
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 2.2838657501010915,
+                "within_month_k": 481,
+                "within_month_reranked_difference": 18.243243243243242
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 5.298018600889607,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 19.175847457627118
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 5.167812373635261,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 8.717171717171718
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 1.5547917509098261,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 12.319767441860465
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 0.6619490497371613,
+              "top1pct_absolute_share": 0.48975757887693655,
+              "fixed_contribution_removal_range": [
+                19.043671653861708,
+                20.030327537403963
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 1.9126566922765864,
+              "top1pct_absolute_share": 0.09339335781700428,
+              "fixed_contribution_removal_range": [
+                17.792964011322283,
+                20.09260008087343
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 9.543469470279014,
+            "percentile_sensitivity_range": [
+              3.5982713303679748,
+              16.273412858875854
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 172,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 1.2122927618277393,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 8.270325203252032
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 1.3712090578245046,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 13.298342541436464
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -0.10756166599272116,
+                "within_month_k": 481,
+                "within_month_reranked_difference": 5.482328482328482
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 1.7052163364334816,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 10.616525423728813
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 2.723412858875859,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 7.185858585858586
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 2.6389001213101495,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 9.988372093023257
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 1.4581479983825312,
+              "top1pct_absolute_share": 0.5932729892744044,
+              "fixed_contribution_removal_range": [
+                9.035179943388597,
+                11.001617468661545
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 2.133441164577436,
+              "top1pct_absolute_share": 0.16021378032856576,
+              "fixed_contribution_removal_range": [
+                7.410028305701578,
+                10.126566922765871
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_only": {
+            "point": 850.887990295188,
+            "percentile_sensitivity_range": [
+              742.7218863728264,
+              967.156550748079
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 1456,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 171.75333602911442,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 954.9735772357724
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 185.56207035988677,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 1141.3950276243095
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 159.52284674484432,
+                "within_month_k": 481,
+                "within_month_reranked_difference": 823.3076923076923
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 114.09745248685806,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 512.3580508474577
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 149.53578649413666,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 816.1070707070708
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 70.41649818034774,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 954.0348837209302
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 10.804286291953092,
+              "top1pct_absolute_share": 0.3913128517863701,
+              "fixed_contribution_removal_range": [
+                840.083704003235,
+                852.2737565709665
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 55.27496967246259,
+              "top1pct_absolute_share": 0.06496151115411412,
+              "fixed_contribution_removal_range": [
+                795.6130206227255,
+                833.7925596441569
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 4.480792559644157,
+            "percentile_sensitivity_range": [
+              0.17696118075212325,
+              8.532005661140314
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 98,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 1.6356651839870602,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 0.3008130081300813
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 1.3922361504245855,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 4.251381215469613
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -0.229276182773959,
+                "within_month_k": 481,
+                "within_month_reranked_difference": -0.14137214137214138
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -0.29033562474727037,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 3.2902542372881354
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 0.5786494136676105,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 2.6545454545454548
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 1.39385361908613,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 18.63372093023256
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 0.5082895268904165,
+              "top1pct_absolute_share": 0.8161768309617553,
+              "fixed_contribution_removal_range": [
+                3.9725030327537403,
+                4.805499393449252
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 1.2600080873433075,
+              "top1pct_absolute_share": 0.1369369369369369,
+              "fixed_contribution_removal_range": [
+                3.220784472300849,
+                5.065103113627173
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": 5.909017387788112,
+            "percentile_sensitivity_range": [
+              0.28498786898503814,
+              12.645572179539016
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 92,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 4.173877881116054,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 9.06910569105691
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 0.7755762232106752,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 7.588397790055248
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": -0.2964011322280631,
+                "within_month_k": 481,
+                "within_month_reranked_difference": 6.669438669438669
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": -0.6332389809947431,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 3.0508474576271185
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 0.48685806712494956,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 2.0606060606060606
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 1.4023453295592399,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 12.540697674418604
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 1.7602102709260008,
+              "top1pct_absolute_share": 0.8589664401894173,
+              "fixed_contribution_removal_range": [
+                4.148807116862112,
+                6.233724221593207
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 2.4027496967246256,
+              "top1pct_absolute_share": 0.22127881428518228,
+              "fixed_contribution_removal_range": [
+                3.5062676910634867,
+                6.516781237363527
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 15.22482814395471,
+            "percentile_sensitivity_range": [
+              8.94313586736757,
+              21.290032349373213
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 224,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": 2.372017792155277,
+                "within_month_k": 492,
+                "within_month_reranked_difference": 25.215447154471544
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 0.0012131014961582753,
+                "within_month_k": 362,
+                "within_month_reranked_difference": 31.73756906077348
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 2.51314193287505,
+                "within_month_k": 481,
+                "within_month_reranked_difference": 18.384615384615383
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 5.588354225636878,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 15.885593220338983
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 4.58916295996765,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 6.062626262626263
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": 0.16093813182369598,
+                "within_month_k": 172,
+                "within_month_reranked_difference": -6.313953488372093
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 0.6619490497371613,
+              "top1pct_absolute_share": 0.5183635518363552,
+              "fixed_contribution_removal_range": [
+                14.562879094217548,
+                15.68944601698342
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 1.7124949454104323,
+              "top1pct_absolute_share": 0.09518779078914837,
+              "fixed_contribution_removal_range": [
+                13.512333198544278,
+                15.799838253133844
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": -1.4282248281439542,
+            "percentile_sensitivity_range": [
+              -6.884745248685807,
+              2.2604124545086917
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 32,
+            "monthly": {
+              "2024-01": {
+                "n": 2459,
+                "global_selection_contribution": -2.5382126971289933,
+                "within_month_k": 492,
+                "within_month_reranked_difference": -8.768292682926829
+              },
+              "2024-02": {
+                "n": 1809,
+                "global_selection_contribution": 0.6166599272139102,
+                "within_month_k": 362,
+                "within_month_reranked_difference": -3.3370165745856353
+              },
+              "2024-03": {
+                "n": 2405,
+                "global_selection_contribution": 0.06712494945410431,
+                "within_month_k": 481,
+                "within_month_reranked_difference": -6.8108108108108105
+              },
+              "2024-04": {
+                "n": 2361,
+                "global_selection_contribution": 0.34290335624747265,
+                "within_month_k": 472,
+                "within_month_reranked_difference": 0.23940677966101695
+              },
+              "2024-05": {
+                "n": 2474,
+                "global_selection_contribution": 0.09179134654266063,
+                "within_month_k": 495,
+                "within_month_reranked_difference": 0.593939393939394
+              },
+              "2024-06": {
+                "n": 858,
+                "global_selection_contribution": -0.008491710473109579,
+                "within_month_k": 172,
+                "within_month_reranked_difference": 6.093023255813954
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 12366,
+              "max_absolute": 1.7602102709260008,
+              "top1pct_absolute_share": 1.0,
+              "fixed_contribution_removal_range": [
+                -1.7339264051758994,
+                0.33198544278204656
+              ],
+              "removal_sign_changes": 1
+            },
+            "week_leverage": {
+              "occupied_n": 24,
+              "max_absolute": 2.2308936514355033,
+              "top1pct_absolute_share": 0.43502602113231353,
+              "fixed_contribution_removal_range": [
+                -1.8835422563687825,
+                0.8026688232915491
+              ],
+              "removal_sign_changes": 1
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.7726134777969301,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      }
+    }
+  },
+  "historical_validation": {
+    "n_decision_rows": 64152,
+    "unique_posts": 16038,
+    "known_R_sum": 19287448.0,
+    "budgets": {
+      "0.05": {
+        "rules": {
+          "velocity": {
+            "k": 3208,
+            "mean_R_per_selected": 4008.9778678304237,
+            "capture": 0.6667964056208991,
+            "fraction_of_oracle": 0.9428347118683035,
+            "threshold_tie_n": 23,
+            "selected_threshold_tie_n": 3
+          },
+          "velocity_times_horizon": {
+            "k": 3208,
+            "mean_R_per_selected": 4091.7088528678305,
+            "capture": 0.6805567019545562,
+            "fraction_of_oracle": 0.9622914529658882,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "age_only": {
+            "k": 3208,
+            "mean_R_per_selected": 1400.6240648379053,
+            "capture": 0.23295990221205004,
+            "fraction_of_oracle": 0.3293999194168454,
+            "threshold_tie_n": 233,
+            "selected_threshold_tie_n": 133
+          },
+          "age_velocity": {
+            "k": 3208,
+            "mean_R_per_selected": 4113.358478802992,
+            "capture": 0.6841575930625969,
+            "fraction_of_oracle": 0.9673830297975862,
+            "threshold_tie_n": 4,
+            "selected_threshold_tie_n": 1
+          },
+          "age_velocity_acceleration": {
+            "k": 3208,
+            "mean_R_per_selected": 4118.034289276808,
+            "capture": 0.6849353009273181,
+            "fraction_of_oracle": 0.9684826907501213,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "full_history": {
+            "k": 3208,
+            "mean_R_per_selected": 4129.4392144638405,
+            "capture": 0.6868322341037549,
+            "fraction_of_oracle": 0.9711649104348148,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 120.46134663341647,
+            "percentile_sensitivity_range": [
+              77.31175966334163,
+              163.54463840399
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 515,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 1.163341645885287,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 345.88235294117646
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 6.923316708229425,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 195.06382978723406
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -1.2870947630922691,
+                "within_month_k": 37,
+                "within_month_reranked_difference": 193.35135135135135
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -1.780236907730674,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 315.6666666666667
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.3291770573566084,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 240.37037037037038
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 11.091645885286784,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 111.15686274509804
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 9.53709476309227,
+                "within_month_k": 141,
+                "within_month_reranked_difference": 66.46099290780141
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 8.356608478802993,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 79.29702970297029
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 11.816396508728179,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 103.41025641025641
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 5.924875311720697,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 153.83163265306123
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 3.636845386533666,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 140.94478527607362
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 22.99376558603491,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 158.47330960854092
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 21.799251870324184,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 101.30538922155688
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 13.757481296758105,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 84.92702169625247
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 6.857231920199501,
+                "within_month_k": 558,
+                "within_month_reranked_difference": 104.96236559139786
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 3.0919576059850375,
+              "top1pct_absolute_share": 0.3999423843510277,
+              "fixed_contribution_removal_range": [
+                117.36938902743142,
+                122.20822942643393
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 10.121882793017456,
+              "top1pct_absolute_share": 0.06856497318298914,
+              "fixed_contribution_removal_range": [
+                110.33946384039902,
+                122.0137157107232
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 37.73036159600998,
+            "percentile_sensitivity_range": [
+              7.131608478802992,
+              68.87302057356604
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 313,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.43578553615960103,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 112.11764705882354
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 8.309850374064837,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 82.68085106382979
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -1.4591645885286781,
+                "within_month_k": 37,
+                "within_month_reranked_difference": 130.3783783783784
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.39837905236907756,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 168.61904761904762
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.4089775561097257,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 14.074074074074074
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 1.290523690773067,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 53.38235294117647
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.8210723192019949,
+                "within_month_k": 141,
+                "within_month_reranked_difference": 31.354609929078013
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 3.429862842892768,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 61.306930693069305
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.9142768079800501,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 19.225641025641025
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 6.978802992518702,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 33.22959183673469
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": -2.8167082294264336,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 37.97546012269939
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": -4.280236907730673,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 11.619217081850534
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 20.243765586034915,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 69.31137724550898
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 4.506857855361595,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 17.19723865877712
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": -0.633728179551122,
+                "within_month_k": 558,
+                "within_month_reranked_difference": 30.732974910394265
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 3.583229426433915,
+              "top1pct_absolute_share": 0.5290239465586594,
+              "fixed_contribution_removal_range": [
+                35.72350374064838,
+                41.313591022443894
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 7.349750623441397,
+              "top1pct_absolute_share": 0.08413352602187374,
+              "fixed_contribution_removal_range": [
+                30.38061097256858,
+                43.3996259351621
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_only": {
+            "point": 2728.815149625935,
+            "percentile_sensitivity_range": [
+              1956.5401028678302,
+              3558.649368765586
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 2592,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 22.04083541147132,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 2725.6470588235293
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 85.54706982543641,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 3474.148936170213
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 45.403678304239406,
+                "within_month_k": 37,
+                "within_month_reranked_difference": 3501.3513513513512
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 54.53647132169576,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 3019.7619047619046
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 35.94046134663342,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 1762.9444444444443
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 45.50903990024938,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 1748.0
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 64.23877805486285,
+                "within_month_k": 141,
+                "within_month_reranked_difference": 1634.3262411347519
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 78.32263092269326,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 1695.4158415841584
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 92.88840399002494,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 1851.2666666666667
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 128.9597880299252,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 2299.8673469387754
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 219.38622194513715,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 2462.665644171779
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 204.54239401496258,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 2507.1103202846975
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 580.8145261845387,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 3877.3832335329344
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 661.0498753117206,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 3791.715976331361
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 409.63497506234415,
+                "within_month_k": 558,
+                "within_month_reranked_difference": 2283.521505376344
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 42.36720698254364,
+              "top1pct_absolute_share": 0.4204613895455955,
+              "fixed_contribution_removal_range": [
+                2686.4479426433913,
+                2731.9167705735663
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 199.73004987531172,
+              "top1pct_absolute_share": 0.07319295698819711,
+              "fixed_contribution_removal_range": [
+                2529.0850997506236,
+                2727.6106608478804
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 16.08073566084788,
+            "percentile_sensitivity_range": [
+              -4.613528678304238,
+              38.109110037406474
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 184,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.0,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 209.47058823529412
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 4.041147132169575,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 91.17021276595744
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -0.10006234413965076,
+                "within_month_k": 37,
+                "within_month_reranked_difference": -20.16216216216216
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.03366583541147128,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 102.47619047619048
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.29831670822942646,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 7.185185185185185
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 4.315773067331671,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 12.176470588235293
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 2.8229426433915212,
+                "within_month_k": 141,
+                "within_month_reranked_difference": -1.1914893617021276
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": -1.202618453865337,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 27.707920792079207
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 1.9205112219451375,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 18.50769230769231
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 4.523067331670822,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 6.321428571428571
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": -3.137468827930174,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 6.53680981595092
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 3.5645261845386536,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 29.562277580071175
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 7.898690773067331,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 24.30738522954092
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": -5.692331670822942,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 10.078895463510849
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": -2.608790523690774,
+                "within_month_k": 558,
+                "within_month_reranked_difference": -0.4390681003584229
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 2.358790523690773,
+              "top1pct_absolute_share": 0.6724723135049292,
+              "fixed_contribution_removal_range": [
+                14.296446384039898,
+                18.43952618453865
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 4.680798004987531,
+              "top1pct_absolute_share": 0.07553661886101483,
+              "fixed_contribution_removal_range": [
+                11.399937655860349,
+                19.39931421446384
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": 11.40492518703242,
+            "percentile_sensitivity_range": [
+              -8.143072007481296,
+              30.381475997506218
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 167,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.3432044887780549,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 162.58823529411765
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 3.5171446384039897,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 85.65957446808511
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.4336034912718206,
+                "within_month_k": 37,
+                "within_month_reranked_difference": -20.16216216216216
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.7936408977556111,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 159.97619047619048
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 1.0199501246882794,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 9.481481481481481
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 2.8042394014962593,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 17.46078431372549
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.4915835411471322,
+                "within_month_k": 141,
+                "within_month_reranked_difference": -5.191489361702128
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": -0.617518703241895,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 26.940594059405942
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 3.952618453865336,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 7.1692307692307695
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 3.017768079800499,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 31.556122448979593
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": -4.371571072319202,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 3.7975460122699385
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 3.308915211970075,
+                "within_month_k": 281,
+                "within_month_reranked_difference": -5.693950177935943
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 8.070760598503739,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 15.059880239520957
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": -3.8428927680798,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 1.755424063116371
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": -5.929239401496259,
+                "within_month_k": 558,
+                "within_month_reranked_difference": 0.17562724014336917
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 2.358790523690773,
+              "top1pct_absolute_share": 0.7095869216109385,
+              "fixed_contribution_removal_range": [
+                9.843516209476311,
+                13.763715710723194
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 3.956359102244389,
+              "top1pct_absolute_share": 0.06917940751642003,
+              "fixed_contribution_removal_range": [
+                8.235349127182046,
+                15.36128428927681
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 104.38061097256858,
+            "percentile_sensitivity_range": [
+              65.33756234413967,
+              142.80165991271815
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 522,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 1.163341645885287,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 136.41176470588235
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 2.8821695760598502,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 103.8936170212766
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -1.1870324189526182,
+                "within_month_k": 37,
+                "within_month_reranked_difference": 213.51351351351352
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -1.8139027431421446,
+                "within_month_k": 42,
+                "within_month_reranked_difference": 213.1904761904762
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.030860349127182052,
+                "within_month_k": 54,
+                "within_month_reranked_difference": 233.1851851851852
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 6.775872817955111,
+                "within_month_k": 102,
+                "within_month_reranked_difference": 98.98039215686275
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 6.714152119700748,
+                "within_month_k": 141,
+                "within_month_reranked_difference": 67.65248226950355
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 9.55922693266833,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 51.58910891089109
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 9.895885286783042,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 84.9025641025641
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 1.4018079800498755,
+                "within_month_k": 196,
+                "within_month_reranked_difference": 147.51020408163265
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 6.77431421446384,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 134.40797546012269
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 19.429239401496257,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 128.91103202846975
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 13.900561097256858,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 76.99800399201597
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 19.449812967581046,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 74.84812623274162
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 9.466022443890273,
+                "within_month_k": 558,
+                "within_month_reranked_difference": 105.40143369175627
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 3.0919576059850375,
+              "top1pct_absolute_share": 0.39209363283529675,
+              "fixed_contribution_removal_range": [
+                101.28865336658353,
+                106.12749376558604
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 9.33011221945137,
+              "top1pct_absolute_share": 0.06771244550721554,
+              "fixed_contribution_removal_range": [
+                95.05049875311721,
+                107.06733167082294
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": 4.675810473815462,
+            "percentile_sensitivity_range": [
+              -8.654722568578556,
+              17.87827306733166
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 94,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.3432044887780549,
+                "within_month_k": 17,
+                "within_month_reranked_difference": 46.88235294117647
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.524002493765586,
+                "within_month_k": 47,
+                "within_month_reranked_difference": 5.51063829787234
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -0.5336658354114713,
+                "within_month_k": 37,
+                "within_month_reranked_difference": 0.0
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.8273067331670823,
+                "within_month_k": 42,
+                "within_month_reranked_difference": -57.5
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -1.3182668329177059,
+                "within_month_k": 54,
+                "within_month_reranked_difference": -2.2962962962962963
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 1.5115336658354115,
+                "within_month_k": 102,
+                "within_month_reranked_difference": -5.284313725490196
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 2.3313591022443894,
+                "within_month_k": 141,
+                "within_month_reranked_difference": 4.0
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": -0.5850997506234414,
+                "within_month_k": 202,
+                "within_month_reranked_difference": 0.7673267326732673
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": -2.0321072319201994,
+                "within_month_k": 195,
+                "within_month_reranked_difference": 11.338461538461539
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 1.5052992518703245,
+                "within_month_k": 196,
+                "within_month_reranked_difference": -25.23469387755102
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 1.2341022443890277,
+                "within_month_k": 326,
+                "within_month_reranked_difference": 2.7392638036809815
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.2556109725685787,
+                "within_month_k": 281,
+                "within_month_reranked_difference": 35.256227758007114
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": -0.17206982543640903,
+                "within_month_k": 501,
+                "within_month_reranked_difference": 9.24750499001996
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": -1.8494389027431422,
+                "within_month_k": 507,
+                "within_month_reranked_difference": 8.323471400394478
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 3.320448877805486,
+                "within_month_k": 558,
+                "within_month_reranked_difference": -0.6146953405017921
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 1.4105361596009975,
+              "top1pct_absolute_share": 0.9501783351772906,
+              "fixed_contribution_removal_range": [
+                3.265274314214464,
+                6.072319201995013
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 2.735037406483791,
+              "top1pct_absolute_share": 0.07824567035867803,
+              "fixed_contribution_removal_range": [
+                2.49781795511222,
+                7.410847880299253
+              ],
+              "removal_sign_changes": 0
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.8665070903633163,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      },
+      "0.1": {
+        "rules": {
+          "velocity": {
+            "k": 6415,
+            "mean_R_per_selected": 2451.706625097428,
+            "capture": 0.8154369619039284,
+            "fraction_of_oracle": 0.9620439226014441,
+            "threshold_tie_n": 65,
+            "selected_threshold_tie_n": 53
+          },
+          "velocity_times_horizon": {
+            "k": 6415,
+            "mean_R_per_selected": 2485.8695245518315,
+            "capture": 0.8267995330434591,
+            "fraction_of_oracle": 0.9754493641261809,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "age_only": {
+            "k": 6415,
+            "mean_R_per_selected": 1127.6205767731878,
+            "capture": 0.3750462995415464,
+            "fraction_of_oracle": 0.44247566645208664,
+            "threshold_tie_n": 294,
+            "selected_threshold_tie_n": 171
+          },
+          "age_velocity": {
+            "k": 6415,
+            "mean_R_per_selected": 2498.282618862042,
+            "capture": 0.8309281248613087,
+            "fraction_of_oracle": 0.9803202331851336,
+            "threshold_tie_n": 5,
+            "selected_threshold_tie_n": 2
+          },
+          "age_velocity_acceleration": {
+            "k": 6415,
+            "mean_R_per_selected": 2499.859859703819,
+            "capture": 0.8314527147396586,
+            "fraction_of_oracle": 0.9809391387877769,
+            "threshold_tie_n": 2,
+            "selected_threshold_tie_n": 2
+          },
+          "full_history": {
+            "k": 6415,
+            "mean_R_per_selected": 2503.8299298519096,
+            "capture": 0.8327731589995732,
+            "fraction_of_oracle": 0.9824969849913863,
+            "threshold_tie_n": 2,
+            "selected_threshold_tie_n": 2
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 52.12330475448169,
+            "percentile_sensitivity_range": [
+              36.25401792673422,
+              69.42239282930632
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 963,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.42915042868277475,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 11.028571428571428
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.6324240062353859,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 139.46808510638297
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.25066250974279036,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 49.108108108108105
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.8684333593141074,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 115.19047619047619
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.09867498051441931,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 84.72222222222223
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.918004676539361,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 63.995098039215684
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 3.097272018706157,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 17.75971731448763
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 1.8673421667965706,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 19.619753086419752
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.07575993764614164,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 28.546153846153846
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 3.678098207326578,
+                "within_month_k": 392,
+                "within_month_reranked_difference": 54.829081632653065
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 5.833826968043648,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 63.63496932515337
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 6.384879189399844,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 69.86500888099467
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 9.848947778643804,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": 48.704885343968094
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 11.483865939204989,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 52.34452122408687
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 8.39282930631333,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 51.10493273542601
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.8045206547155106,
+              "top1pct_absolute_share": 0.2995257386104398,
+              "fixed_contribution_removal_range": [
+                51.31878409976618,
+                52.528760717069375
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 3.8720187061574434,
+              "top1pct_absolute_share": 0.06525091352329714,
+              "fixed_contribution_removal_range": [
+                48.251286048324246,
+                52.67560405300078
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 17.960405300077944,
+            "percentile_sensitivity_range": [
+              10.635093530787218,
+              25.95063133281371
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 541,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.11816056118472332,
+                "within_month_k": 35,
+                "within_month_reranked_difference": -33.142857142857146
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 1.6221356196414654,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 40.351063829787236
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.2785658612626656,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 3.7567567567567566
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.3346843335931412,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 48.75
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.7755261106780982,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 38.00925925925926
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 1.2932190179267342,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 31.901960784313726
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.8179267342166797,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 17.356890459363957
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.39906469212782525,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 17.992592592592594
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 1.2601714731098985,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 15.384615384615385
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 0.893374902572097,
+                "within_month_k": 392,
+                "within_month_reranked_difference": 21.107142857142858
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 1.4615744349181605,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 29.191717791411044
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": -0.15105222135619623,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 15.152753108348135
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 3.2316445830085736,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": 15.310069790628116
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 5.3257989088074815,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 16.67324777887463
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.9689789555728759,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 13.672645739910314
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.6152766952455184,
+              "top1pct_absolute_share": 0.3692817788921514,
+              "fixed_contribution_removal_range": [
+                17.345128604832425,
+                18.566173031956353
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 1.856742010911925,
+              "top1pct_absolute_share": 0.07085326099888167,
+              "fixed_contribution_removal_range": [
+                16.10366328916602,
+                18.496492595479346
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_only": {
+            "point": 1376.209353078722,
+            "percentile_sensitivity_range": [
+              1021.3269134840218,
+              1763.586223694466
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 4603,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 12.56539360872954,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 1599.2285714285715
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 41.182073265783316,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 2068.840425531915
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 21.883710054559625,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 1920.2297297297298
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 33.09368667186283,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 1897.7380952380952
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 16.430553390491035,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 974.9629629629629
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 24.917692907248636,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 856.5
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 35.20888542478566,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 866.1978798586572
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 39.96897895557288,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 784.6320987654321
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 47.314886983632114,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 921.3230769230769
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 84.37069368667187,
+                "within_month_k": 392,
+                "within_month_reranked_difference": 1333.4158163265306
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 123.8738893219018,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 1243.8711656441717
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 100.19111457521434,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 1157.3641207815276
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 268.7792673421668,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": 1757.2043868394815
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 315.16773187841,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 1906.792694965449
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 211.26079501169136,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 1154.6798206278027
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 21.18690568978956,
+              "top1pct_absolute_share": 0.3592190385740243,
+              "fixed_contribution_removal_range": [
+                1355.0224473889325,
+                1376.639906469213
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 95.53749025720975,
+              "top1pct_absolute_share": 0.0694207534947227,
+              "fixed_contribution_removal_range": [
+                1280.6718628215121,
+                1374.6782540919721
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 5.547310989867498,
+            "percentile_sensitivity_range": [
+              -0.4503780202650041,
+              11.866597817614963
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 274,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.329228371005456,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 0.0
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.19220576773187842,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 24.372340425531913
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.2795011691348402,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 32.04054054054054
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.9169134840218239,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 24.05952380952381
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.050038971161340706,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 8.981481481481481
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.5978176149649259,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 12.264705882352942
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.4255650818394388,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 1.0141342756183747
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.036788776305533955,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 3.128395061728395
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.4809041309431021,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 9.28974358974359
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": -1.242244738893219,
+                "within_month_k": 392,
+                "within_month_reranked_difference": -1.0688775510204083
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.20872954014029624,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 11.588957055214724
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.6059236165237725,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 19.161634103019537
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 1.7836321122369447,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": -0.8524426719840479
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 2.666406858924396,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 4.8450148075024675
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.14980514419329694,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 6.7174887892376685
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 1.3150428682774746,
+              "top1pct_absolute_share": 0.5248754049339647,
+              "fixed_contribution_removal_range": [
+                4.232268121590023,
+                5.893219017926734
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 1.3469992205767731,
+              "top1pct_absolute_share": 0.07208281891287663,
+              "fixed_contribution_removal_range": [
+                4.200311769290725,
+                6.2673421667965705
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": 3.9700701480904126,
+            "percentile_sensitivity_range": [
+              -2.0971979734996107,
+              10.231410756040528
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 268,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.39033515198752927,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 0.0
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.22665627435697586,
+                "within_month_k": 94,
+                "within_month_reranked_difference": -12.063829787234043
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -0.002805923616523792,
+                "within_month_k": 74,
+                "within_month_reranked_difference": -20.364864864864863
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.8339828526890102,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 29.488095238095237
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.051441932969602366,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 6.444444444444445
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.05892439594699922,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 16.28921568627451
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.17677318784099766,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 1.5265017667844523
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.21215900233826968,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 1.960493827160494
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.4324240062353859,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 9.91025641025641
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": -1.6576773187840999,
+                "within_month_k": 392,
+                "within_month_reranked_difference": -0.6862244897959183
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.024785658612626715,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 7.306748466257669
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.1597817614964926,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 18.321492007104794
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 1.3195635229929854,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": -2.770687936191426
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 3.3770849571317227,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 7.799605133267522
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.034606391270459946,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 4.9192825112107625
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 1.3150428682774746,
+              "top1pct_absolute_share": 0.5332567435711812,
+              "fixed_contribution_removal_range": [
+                2.6550272798129377,
+                4.250194855806702
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 1.1859703819173812,
+              "top1pct_absolute_share": 0.06100357618230511,
+              "fixed_contribution_removal_range": [
+                2.784099766173031,
+                4.513016367887762
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 46.57599376461418,
+            "percentile_sensitivity_range": [
+              32.30215900233827,
+              61.923063133281374
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 916,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.09992205767731878,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 11.028571428571428
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.44021823850350744,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 115.09574468085107
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -0.028838659392049992,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 17.06756756756757
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.04848012470771636,
+                "within_month_k": 84,
+                "within_month_reranked_difference": 91.13095238095238
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.14871395167575993,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 75.74074074074075
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.32018706157443494,
+                "within_month_k": 204,
+                "within_month_reranked_difference": 51.73039215686274
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 2.671706936866719,
+                "within_month_k": 283,
+                "within_month_reranked_difference": 16.74558303886926
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 1.8305533904910365,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 16.49135802469136
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": -0.4051441932969604,
+                "within_month_k": 390,
+                "within_month_reranked_difference": 19.256410256410255
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 4.920342946219797,
+                "within_month_k": 392,
+                "within_month_reranked_difference": 55.89795918367347
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 5.625097427903352,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 52.04601226993865
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 5.778955572876072,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 50.703374777975135
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 8.065315666406859,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": 49.557328015952145
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 8.817459080280592,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": 47.4995064165844
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 8.24302416212003,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 44.38744394618834
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 1.3150428682774746,
+              "top1pct_absolute_share": 0.30870745225586027,
+              "fixed_contribution_removal_range": [
+                45.77147310989867,
+                47.891036632891655
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 3.6049883086515964,
+              "top1pct_absolute_share": 0.0691751094041177,
+              "fixed_contribution_removal_range": [
+                42.97100545596258,
+                47.18519095869056
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": 1.5772408417770847,
+            "percentile_sensitivity_range": [
+              -1.10512470771629,
+              4.178526890101326
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 98,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.06110678098207327,
+                "within_month_k": 35,
+                "within_month_reranked_difference": 0.0
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": -0.034450506625097466,
+                "within_month_k": 94,
+                "within_month_reranked_difference": 36.43617021276596
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.28230709275136395,
+                "within_month_k": 74,
+                "within_month_reranked_difference": 52.4054054054054
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.08293063133281373,
+                "within_month_k": 84,
+                "within_month_reranked_difference": -5.428571428571429
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.1014809041309431,
+                "within_month_k": 108,
+                "within_month_reranked_difference": 2.537037037037037
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.5388932190179268,
+                "within_month_k": 204,
+                "within_month_reranked_difference": -4.0245098039215685
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.24879189399844115,
+                "within_month_k": 283,
+                "within_month_reranked_difference": -0.5123674911660777
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": -0.17537022603273575,
+                "within_month_k": 405,
+                "within_month_reranked_difference": 1.1679012345679012
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.04848012470771623,
+                "within_month_k": 390,
+                "within_month_reranked_difference": -0.6205128205128205
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 0.4154325798908807,
+                "within_month_k": 392,
+                "within_month_reranked_difference": -0.3826530612244898
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.18394388152766955,
+                "within_month_k": 652,
+                "within_month_reranked_difference": 4.282208588957055
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.4461418550272799,
+                "within_month_k": 563,
+                "within_month_reranked_difference": 0.8401420959147424
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 0.4640685892439595,
+                "within_month_k": 1003,
+                "within_month_reranked_difference": 1.918245264207378
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": -0.7106780982073265,
+                "within_month_k": 1013,
+                "within_month_reranked_difference": -2.954590325765054
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.11519875292283699,
+                "within_month_k": 1115,
+                "within_month_reranked_difference": 1.798206278026906
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.38519095869056896,
+              "top1pct_absolute_share": 0.9598908569406418,
+              "fixed_contribution_removal_range": [
+                1.1920498830865158,
+                1.9429462197973497
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.5730319563522992,
+              "top1pct_absolute_share": 0.07713614235353365,
+              "fixed_contribution_removal_range": [
+                1.2193296960249413,
+                2.150272798129384
+              ],
+              "removal_sign_changes": 0
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.8935733062974958,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      },
+      "0.2": {
+        "rules": {
+          "velocity": {
+            "k": 12830,
+            "mean_R_per_selected": 1396.1669524551833,
+            "capture": 0.9287295032499894,
+            "fraction_of_oracle": 0.9811309118134035,
+            "threshold_tie_n": 247,
+            "selected_threshold_tie_n": 125
+          },
+          "velocity_times_horizon": {
+            "k": 12830,
+            "mean_R_per_selected": 1405.55697583788,
+            "capture": 0.9349757417362836,
+            "fraction_of_oracle": 0.9877295798217055,
+            "threshold_tie_n": 8,
+            "selected_threshold_tie_n": 1
+          },
+          "age_only": {
+            "k": 12830,
+            "mean_R_per_selected": 920.4743569758378,
+            "capture": 0.6122990454724752,
+            "fraction_of_oracle": 0.646846599235452,
+            "threshold_tie_n": 363,
+            "selected_threshold_tie_n": 194
+          },
+          "age_velocity": {
+            "k": 12830,
+            "mean_R_per_selected": 1409.92470771629,
+            "capture": 0.9378811546244998,
+            "fraction_of_oracle": 0.990798923894694,
+            "threshold_tie_n": 7,
+            "selected_threshold_tie_n": 2
+          },
+          "age_velocity_acceleration": {
+            "k": 12830,
+            "mean_R_per_selected": 1410.002416212003,
+            "capture": 0.9379328462739083,
+            "fraction_of_oracle": 0.9908535321255512,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          },
+          "full_history": {
+            "k": 12830,
+            "mean_R_per_selected": 1412.152065471551,
+            "capture": 0.9393627918011755,
+            "fraction_of_oracle": 0.9923641590132528,
+            "threshold_tie_n": 1,
+            "selected_threshold_tie_n": 1
+          }
+        },
+        "paired": {
+          "full_history-velocity": {
+            "point": 15.985113016367889,
+            "percentile_sensitivity_range": [
+              12.056819953234607,
+              20.015278643803587
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 1467,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.1211223694466095,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 40.92857142857143
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.06695245518316446,
+                "within_month_k": 188,
+                "within_month_reranked_difference": 45.202127659574465
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.09898674980514424,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 12.020408163265307
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.34364770070148093,
+                "within_month_k": 169,
+                "within_month_reranked_difference": 45.63905325443787
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.2586905689789556,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 36.05069124423963
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.6986749805144195,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 21.953316953316953
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 1.2622759158222916,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 18.95583038869258
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.5852689010132502,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 8.803703703703704
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 1.2255650818394388,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 19.066666666666666
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 0.4800467653936088,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 19.870063694267515
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 1.4479345284489478,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 16.999233716475096
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 1.575448168355417,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 14.714920071047958
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 3.1042868277474667,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 14.321036889332005
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 2.3,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 14.373642645607108
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 2.658456742010912,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 11.44304932735426
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.24544037412314887,
+              "top1pct_absolute_share": 0.24969846540250645,
+              "fixed_contribution_removal_range": [
+                15.73967264224474,
+                16.055884645362433
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 1.03141075604053,
+              "top1pct_absolute_share": 0.062475508826264924,
+              "fixed_contribution_removal_range": [
+                14.953702260327358,
+                16.04863600935308
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-velocity_times_horizon": {
+            "point": 6.595089633671083,
+            "percentile_sensitivity_range": [
+              4.890317614964927,
+              8.353854247856585
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 1077,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 0.0363211223694466,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 17.5
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.46360093530787216,
+                "within_month_k": 188,
+                "within_month_reranked_difference": 12.590425531914894
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.4455183164458301,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 7.428571428571429
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.29454403741231494,
+                "within_month_k": 169,
+                "within_month_reranked_difference": 13.721893491124261
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.19680436477007013,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 9.806451612903226
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.1378020265003897,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 6.835380835380835
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.3925175370226033,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 7.03356890459364
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.14325798908807477,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 6.648148148148148
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 1.1014029618082617,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 9.278205128205128
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 0.14310210444271237,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 3.299363057324841
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.4855027279812938,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 7.932567049808429
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.46671862821512083,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 7.289520426287744
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 0.7080280592361653,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 4.019940179461615
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 1.2051441932969604,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 7.5414610069101675
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.3748246297739672,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 4.599551569506726
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.15378020265003897,
+              "top1pct_absolute_share": 0.25296190260450924,
+              "fixed_contribution_removal_range": [
+                6.441309431021044,
+                6.687840997661731
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.3950116913484023,
+              "top1pct_absolute_share": 0.055050455676127805,
+              "fixed_contribution_removal_range": [
+                6.200077942322681,
+                6.673265783320343
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_only": {
+            "point": 491.6777084957132,
+            "percentile_sensitivity_range": [
+              374.11334762275897,
+              620.8161613406079
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 7494,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": 4.534528448947778,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 616.4571428571429
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 16.809976617303196,
+                "within_month_k": 188,
+                "within_month_reranked_difference": 970.2606382978723
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 8.410989867498053,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 688.6462585034013
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 13.838035853468435,
+                "within_month_k": 169,
+                "within_month_reranked_difference": 840.6094674556213
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 8.03335931410756,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 421.741935483871
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 9.984801247077163,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 331.42997542997546
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 11.872174590802807,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 305.1943462897527
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 17.4116134060795,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 305.0543209876543
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 18.28846453624318,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 328.62307692307695
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 33.57599376461418,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 531.3006369426752
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 45.22190179267342,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 453.51647509578544
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 35.85830085736555,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 417.2708703374778
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 85.53413873733436,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 585.9356929212363
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 101.54575214341388,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 627.6846001974334
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 80.7576773187841,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 407.6955156950673
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 4.119017926734217,
+              "top1pct_absolute_share": 0.3255530167438516,
+              "fixed_contribution_removal_range": [
+                487.558690568979,
+                491.8971161340608
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 31.245985970381934,
+              "top1pct_absolute_share": 0.06354973070871761,
+              "fixed_contribution_removal_range": [
+                460.4317225253313,
+                491.38261886204214
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity": {
+            "point": 2.227357755261107,
+            "percentile_sensitivity_range": [
+              1.143246297739673,
+              3.2314458300857365
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 543,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.031254871395167576,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 13.071428571428571
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.1113016367887763,
+                "within_month_k": 188,
+                "within_month_reranked_difference": -0.2978723404255319
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.08199532346063913,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 2.925170068027211
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.010054559625876845,
+                "within_month_k": 169,
+                "within_month_reranked_difference": -7.6390532544378695
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.060015588464536224,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 1.2672811059907834
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.048168355416991424,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 3.4324324324324325
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.2217459080280592,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 4.9734982332155475
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.1151208106001559,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 1.3135802469135802
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.2837100545596259,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 3.8384615384615386
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": -0.29836321122369447,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 0.07006369426751592
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.43141075604053003,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 2.4804597701149427
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.39602494154325796,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 3.450266429840142
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 0.3915822291504286,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 0.9646061814556331
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 0.4164458300857366,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 1.3005923000987167
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.009508963367108315,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 2.337219730941704
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.10740452065471551,
+              "top1pct_absolute_share": 0.3700368617869698,
+              "fixed_contribution_removal_range": [
+                2.1199532346063914,
+                2.320109119251754
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.17879968823070932,
+              "top1pct_absolute_share": 0.04586257222255544,
+              "fixed_contribution_removal_range": [
+                2.0485580670303976,
+                2.3365549493374904
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "full_history-age_velocity_acceleration": {
+            "point": 2.1496492595479344,
+            "percentile_sensitivity_range": [
+              1.0592439594699923,
+              3.1933826968043646
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 551,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.015354637568199535,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 0.9142857142857143
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": 0.1402182385035074,
+                "within_month_k": 188,
+                "within_month_reranked_difference": -2.425531914893617
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.13452844894777866,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 1.0952380952380953
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": -0.06827747466874512,
+                "within_month_k": 169,
+                "within_month_reranked_difference": -4.402366863905326
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.06461418550272796,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 0.0967741935483871
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.04341387373343725,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 3.1744471744471743
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 0.2632891660171473,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 5.510600706713781
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.142244738893219,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 1.1592592592592592
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.1886983632112237,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 4.17948717948718
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": -0.2117692907248636,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 1.3656050955414012
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.3614185502727981,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 2.439080459770115
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 0.4184723304754482,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 3.210479573712256
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 0.3312548713951675,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 0.5807577268195414
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 0.4117692907248636,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 1.1352418558736426
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": -0.05487139516757601,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 2.1659192825112106
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.10740452065471551,
+              "top1pct_absolute_share": 0.3594644167278064,
+              "fixed_contribution_removal_range": [
+                2.042244738893219,
+                2.242400623538581
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.17918939984411536,
+              "top1pct_absolute_share": 0.04602049803827368,
+              "fixed_contribution_removal_range": [
+                1.970459859703819,
+                2.2712392829306314
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity-velocity": {
+            "point": 13.75775526110678,
+            "percentile_sensitivity_range": [
+              10.29005455962588,
+              17.32529812938425
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 1385,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.08986749805144194,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 27.857142857142858
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": -0.04434918160561184,
+                "within_month_k": 188,
+                "within_month_reranked_difference": 45.5
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": 0.016991426344505067,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 9.095238095238095
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.35370226032735774,
+                "within_month_k": 169,
+                "within_month_reranked_difference": 53.27810650887574
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": 0.19867498051441934,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 34.78341013824885
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.650506625097428,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 18.520884520884522
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": 1.0405300077942323,
+                "within_month_k": 566,
+                "within_month_reranked_difference": 13.982332155477032
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": 0.47014809041309424,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 7.490123456790124
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.941855027279813,
+                "within_month_k": 780,
+                "within_month_reranked_difference": 15.228205128205127
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": 0.7784099766173032,
+                "within_month_k": 785,
+                "within_month_reranked_difference": 19.8
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 1.016523772408418,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 14.518773946360152
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": 1.1794232268121592,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 11.264653641207815
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 2.712704598597038,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 13.35643070787637
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 1.8835541699142637,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 13.07305034550839
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 2.648947778643804,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 9.105829596412557
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.24544037412314887,
+              "top1pct_absolute_share": 0.2583663203563026,
+              "fixed_contribution_removal_range": [
+                13.512314886983631,
+                13.82369446609509
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.9215900233826969,
+              "top1pct_absolute_share": 0.06410548344772996,
+              "fixed_contribution_removal_range": [
+                12.836165237724083,
+                13.812470771628993
+              ],
+              "removal_sign_changes": 0
+            }
+          },
+          "age_velocity_acceleration-age_velocity": {
+            "point": 0.07770849571317233,
+            "percentile_sensitivity_range": [
+              -0.332751363990647,
+              0.5178702260327351
+            ],
+            "invalid_draws": 0,
+            "status": "supported",
+            "swaps_each_side": 138,
+            "monthly": {
+              "2022-10": {
+                "n": 348,
+                "global_selection_contribution": -0.015900233826968042,
+                "within_month_k": 70,
+                "within_month_reranked_difference": 12.157142857142857
+              },
+              "2022-11": {
+                "n": 940,
+                "global_selection_contribution": -0.0289166017147311,
+                "within_month_k": 188,
+                "within_month_reranked_difference": 2.127659574468085
+              },
+              "2022-12": {
+                "n": 736,
+                "global_selection_contribution": -0.05253312548713952,
+                "within_month_k": 147,
+                "within_month_reranked_difference": 1.8299319727891157
+              },
+              "2023-01": {
+                "n": 844,
+                "global_selection_contribution": 0.058222915042868285,
+                "within_month_k": 169,
+                "within_month_reranked_difference": -3.2366863905325443
+              },
+              "2023-02": {
+                "n": 1084,
+                "global_selection_contribution": -0.004598597038191737,
+                "within_month_k": 217,
+                "within_month_reranked_difference": 1.1705069124423964
+              },
+              "2023-03": {
+                "n": 2036,
+                "global_selection_contribution": 0.004754481683554175,
+                "within_month_k": 407,
+                "within_month_reranked_difference": 0.257985257985258
+              },
+              "2023-04": {
+                "n": 2828,
+                "global_selection_contribution": -0.041543257989088075,
+                "within_month_k": 566,
+                "within_month_reranked_difference": -0.5371024734982333
+              },
+              "2023-05": {
+                "n": 4048,
+                "global_selection_contribution": -0.027123928293063128,
+                "within_month_k": 810,
+                "within_month_reranked_difference": 0.15432098765432098
+              },
+              "2023-06": {
+                "n": 3900,
+                "global_selection_contribution": 0.09501169134840218,
+                "within_month_k": 780,
+                "within_month_reranked_difference": -0.34102564102564104
+              },
+              "2023-07": {
+                "n": 3924,
+                "global_selection_contribution": -0.08659392049883088,
+                "within_month_k": 785,
+                "within_month_reranked_difference": -1.2955414012738853
+              },
+              "2023-08": {
+                "n": 6524,
+                "global_selection_contribution": 0.06999220576773187,
+                "within_month_k": 1305,
+                "within_month_reranked_difference": 0.041379310344827586
+              },
+              "2023-09": {
+                "n": 5628,
+                "global_selection_contribution": -0.022447388932190178,
+                "within_month_k": 1126,
+                "within_month_reranked_difference": 0.23978685612788633
+              },
+              "2023-10": {
+                "n": 10028,
+                "global_selection_contribution": 0.06032735775526113,
+                "within_month_k": 2006,
+                "within_month_reranked_difference": 0.38384845463609174
+              },
+              "2023-11": {
+                "n": 10132,
+                "global_selection_contribution": 0.004676539360872978,
+                "within_month_k": 2026,
+                "within_month_reranked_difference": 0.16535044422507403
+              },
+              "2023-12": {
+                "n": 11152,
+                "global_selection_contribution": 0.06438035853468434,
+                "within_month_k": 2230,
+                "within_month_reranked_difference": 0.17130044843049327
+              }
+            },
+            "identity_leverage": {
+              "occupied_n": 16038,
+              "max_absolute": 0.07770849571317226,
+              "top1pct_absolute_share": 0.7917732551558645,
+              "fixed_contribution_removal_range": [
+                0.029929851909586982,
+                0.15541699142634458
+              ],
+              "removal_sign_changes": 0
+            },
+            "week_leverage": {
+              "occupied_n": 65,
+              "max_absolute": 0.08020265003897117,
+              "top1pct_absolute_share": 0.06310173545103331,
+              "fixed_contribution_removal_range": [
+                -0.0002338269680435684,
+                0.1579111457521435
+              ],
+              "removal_sign_changes": 1
+            }
+          }
+        },
+        "age_velocity_fraction_of_full_gain_point": 0.8606604937368654,
+        "gain_fraction_is_not_equivalence_or_confidence": true
+      }
+    }
+  },
+  "treated_secondary": {
+    "log_gbm": {
+      "0.05": {
+        "full_history-velocity": {
+          "point": 41.577901574485374,
+          "percentile_sensitivity_range": [
+            -55.53699478185392,
+            145.87986545719878
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 70.28952423136428,
+          "percentile_sensitivity_range": [
+            -6.725266620631931,
+            150.75750262180662
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 3059.4852475151765,
+          "percentile_sensitivity_range": [
+            2569.6777851271327,
+            3566.7781367620214
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 39.32700366548175,
+          "percentile_sensitivity_range": [
+            -32.39549483159962,
+            105.92327242021773
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": -1.45093961836983,
+          "percentile_sensitivity_range": [
+            -51.679263773608554,
+            49.05395807740793
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 2.250897909003612,
+          "percentile_sensitivity_range": [
+            -80.90657506276494,
+            91.76461739215031
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 40.77794328385157,
+          "percentile_sensitivity_range": [
+            -18.56912956305939,
+            100.68639309933522
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.1": {
+        "full_history-velocity": {
+          "point": 36.49023057621767,
+          "percentile_sensitivity_range": [
+            -11.762540367963403,
+            84.89741337150028
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 23.58377266883087,
+          "percentile_sensitivity_range": [
+            -15.396388906262063,
+            60.35447945265349
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 1869.4886446526612,
+          "percentile_sensitivity_range": [
+            1599.4634656886967,
+            2138.164926621137
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 14.859376893673984,
+          "percentile_sensitivity_range": [
+            -9.614880675069607,
+            39.186794961293835
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 10.541498991542706,
+          "percentile_sensitivity_range": [
+            -11.190835985941552,
+            35.48960491998133
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 21.630853682543687,
+          "percentile_sensitivity_range": [
+            -22.470518626966868,
+            67.4391244995393
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 4.317877902131274,
+          "percentile_sensitivity_range": [
+            -27.897386345781385,
+            35.0591877576541
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.2": {
+        "full_history-velocity": {
+          "point": 13.04482618384312,
+          "percentile_sensitivity_range": [
+            3.2576606402973525,
+            22.162993282967438
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 6.105285260278959,
+          "percentile_sensitivity_range": [
+            -4.817332352494045,
+            16.51687647637854
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 958.713833638521,
+          "percentile_sensitivity_range": [
+            858.2537393886055,
+            1059.684911412267
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 4.047399565381726,
+          "percentile_sensitivity_range": [
+            -3.8345650281840684,
+            11.819110904760036
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 3.0408765686986925,
+          "percentile_sensitivity_range": [
+            -3.4142988188100833,
+            9.99577100288285
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 8.997426618461393,
+          "percentile_sensitivity_range": [
+            -2.025441116326709,
+            19.597520725553796
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 1.0065229966830342,
+          "percentile_sensitivity_range": [
+            -2.460311686160241,
+            4.72413055702324
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      }
+    },
+    "linear": {
+      "0.05": {
+        "full_history-velocity": {
+          "point": -61.71430195309199,
+          "percentile_sensitivity_range": [
+            -309.2020883917475,
+            158.74237212843906
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": -11.136331098042767,
+          "percentile_sensitivity_range": [
+            -81.85869253301668,
+            60.60528550129192
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 5799.527418982969,
+          "percentile_sensitivity_range": [
+            2704.3671786739606,
+            10742.6976721878
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 8.536072784901592,
+          "percentile_sensitivity_range": [
+            -103.36253647902181,
+            109.33182287160096
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": -54.57602777631649,
+          "percentile_sensitivity_range": [
+            -301.70904374906905,
+            152.24052783677195
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": -70.25037473799355,
+          "percentile_sensitivity_range": [
+            -320.310988278439,
+            149.67835285579685
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 63.112100561218064,
+          "percentile_sensitivity_range": [
+            -108.48210241571401,
+            287.90125677513805
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.1": {
+        "full_history-velocity": {
+          "point": -33.60812611561763,
+          "percentile_sensitivity_range": [
+            -209.11955066638015,
+            100.87453752075437
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 15.51585359304968,
+          "percentile_sensitivity_range": [
+            -21.247430736534653,
+            50.911055337549385
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 3239.082545273182,
+          "percentile_sensitivity_range": [
+            1649.4174051750022,
+            5796.868208125776
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 4.815906662837485,
+          "percentile_sensitivity_range": [
+            -30.27331709774951,
+            36.20862664592846
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 15.73889703128247,
+          "percentile_sensitivity_range": [
+            -11.708320199862326,
+            41.72003098391251
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": -38.424032778455114,
+          "percentile_sensitivity_range": [
+            -214.89760060447728,
+            93.56500906573648
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": -10.922990368444982,
+          "percentile_sensitivity_range": [
+            -42.00158284680867,
+            20.92676964376594
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.2": {
+        "full_history-velocity": {
+          "point": -224.929387775004,
+          "percentile_sensitivity_range": [
+            -778.6838160317701,
+            89.15688917807097
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 7.5785118559547335,
+          "percentile_sensitivity_range": [
+            -100.85145944158067,
+            118.88262752887631
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 1748.3937350025717,
+          "percentile_sensitivity_range": [
+            925.279409125309,
+            2981.843134421375
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": -206.43728153617664,
+          "percentile_sensitivity_range": [
+            -696.6896870860212,
+            60.30357021912017
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": -195.65763275173063,
+          "percentile_sensitivity_range": [
+            -662.7469943395305,
+            60.0273998288185
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": -18.49210623882731,
+          "percentile_sensitivity_range": [
+            -104.74273219766972,
+            52.81476174956259
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": -10.779648784446051,
+          "percentile_sensitivity_range": [
+            -36.89087846745358,
+            5.915452033357849
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      }
+    },
+    "poisson": {
+      "0.05": {
+        "full_history-velocity": {
+          "point": 55.85314322087738,
+          "percentile_sensitivity_range": [
+            -45.599504667021456,
+            167.37995017912635
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 45.42844202346144,
+          "percentile_sensitivity_range": [
+            -26.25889948688959,
+            120.92585292242725
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 2963.415431496454,
+          "percentile_sensitivity_range": [
+            2482.8804171030306,
+            3439.65193907803
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 47.56723108164142,
+          "percentile_sensitivity_range": [
+            -26.744255917470817,
+            121.64415950351331
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 1.9879045422139114,
+          "percentile_sensitivity_range": [
+            -49.241006199640196,
+            52.328383619901544
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 8.28591213923596,
+          "percentile_sensitivity_range": [
+            -70.57928906781794,
+            92.20199098469381
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 45.5793265394275,
+          "percentile_sensitivity_range": [
+            -16.950320442490224,
+            107.01715734843208
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.1": {
+        "full_history-velocity": {
+          "point": 46.146042896653974,
+          "percentile_sensitivity_range": [
+            -5.969676126102443,
+            97.84252615572301
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 16.82491387356543,
+          "percentile_sensitivity_range": [
+            -30.70329924133506,
+            56.05325303549603
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 1815.0440657914164,
+          "percentile_sensitivity_range": [
+            1552.2179395934913,
+            2068.9715349910207
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 16.223932032831822,
+          "percentile_sensitivity_range": [
+            -11.45261064595129,
+            43.940288129529286
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 3.9970631485614057,
+          "percentile_sensitivity_range": [
+            -21.62175694414583,
+            29.157980207670903
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 29.92211086382215,
+          "percentile_sensitivity_range": [
+            -16.03584516528784,
+            77.49493962793044
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 12.226868884270415,
+          "percentile_sensitivity_range": [
+            -21.29468079366741,
+            44.62122858384484
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      },
+      "0.2": {
+        "full_history-velocity": {
+          "point": 14.971370101887327,
+          "percentile_sensitivity_range": [
+            4.530763848736142,
+            24.92157482103663
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-velocity_times_horizon": {
+          "point": 3.6825889783221073,
+          "percentile_sensitivity_range": [
+            -7.965004935480969,
+            14.326113285758204
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_only": {
+          "point": 935.6584948378604,
+          "percentile_sensitivity_range": [
+            837.461888151937,
+            1031.9346943437815
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity": {
+          "point": 3.749693263163361,
+          "percentile_sensitivity_range": [
+            -4.415343216472638,
+            11.642177103841872
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "full_history-age_velocity_acceleration": {
+          "point": 2.4084910396262242,
+          "percentile_sensitivity_range": [
+            -4.368266637924027,
+            9.477314785224287
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity-velocity": {
+          "point": 11.221676838723964,
+          "percentile_sensitivity_range": [
+            -0.3936705432647963,
+            22.381602001857072
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        },
+        "age_velocity_acceleration-age_velocity": {
+          "point": 1.341202223537138,
+          "percentile_sensitivity_range": [
+            -2.36387611404939,
+            5.184506103572824
+          ],
+          "invalid_draws": 0,
+          "status": "supported"
+        }
+      }
+    }
+  }
+}

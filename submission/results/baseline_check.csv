@@ -1,0 +1,37 @@
+quantity,paper,rerun,diff,ok,source
+Table1 twitter N,51.8,51.8,0.0,True,research-v6/cross-source
+Table1 twitter Vhat,64.4,64.4,0.0,True,research-v6/cross-source
+Table1 twitter recent,75.6,75.6,0.0,True,research-v6/cross-source
+Table1 twitter R2hat,75.4,75.4,0.0,True,research-v6/cross-source
+Table1 twitter Rhat,77.2,77.2,0.0,True,research-v6/cross-source
+Table1 twitter N(H),80.3,80.3,0.0,True,research-v6/cross-source
+Table1 weibo N,64.6,64.6,0.0,True,research-v6/cross-source
+Table1 weibo Vhat,71.3,71.3,0.0,True,research-v6/cross-source
+Table1 weibo recent,82.9,82.9,0.0,True,research-v6/cross-source
+Table1 weibo R2hat,81.9,81.9,0.0,True,research-v6/cross-source
+Table1 weibo Rhat,82.8,82.8,0.0,True,research-v6/cross-source
+Table1 weibo N(H),91.4,91.4,0.0,True,research-v6/cross-source
+Table1 x Vhat,82.2,82.2,0.0,True,x-r2-run (10 draws)
+Table1 x conv,90.0,90.0,0.0,True,x-r2-run (10 draws)
+Table1 x R2hat,92.3,92.3,0.0,True,x-r2-run (10 draws)
+Table1 x Rhat,92.9,92.9,0.0,True,x-r2-run (10 draws)
+Table1 x N,67.0,67.0,0.0,True,x-r2-run x_main (10 draws)
+Table1 x recent,91.1,91.1,0.0,True,x-r2-run x_main (10 draws)
+Table1 x N(H),90.1,90.1,0.0,True,x-r2-run x_main (10 draws)
+"Table1 x N (v12 independent rerun, 1 draw)",67.0,66.64,0.36,info,v12 x_refit b=0
+"Table1 x Vhat (v12 independent rerun, 1 draw)",82.2,81.92,0.28,info,v12 x_refit b=0
+"Table1 x conv (v12 independent rerun, 1 draw)",90.0,89.57,0.43,info,v12 x_refit b=0
+"Table1 x recent (v12 independent rerun, 1 draw)",91.1,90.99,0.11,info,v12 x_refit b=0
+"Table1 x R2hat (v12 independent rerun, 1 draw)",92.3,92.24,0.06,info,v12 x_refit b=0
+"Table1 x Rhat (v12 independent rerun, 1 draw)",92.9,92.91,0.01,info,v12 x_refit b=0
+"Table1 x N(H) (v12 independent rerun, 1 draw)",90.1,90.02,0.08,info,v12 x_refit b=0
+Queue10 pred_remaining,96.39,96.39,0.0,True,research-v6/queue-features (3 seeds)
+Queue10 pred_virality,87.35,87.35,0.0,True,research-v6/queue-features (3 seeds)
+Queue10 size_so_far,69.81,69.81,0.0,True,research-v6/queue-features (3 seeds)
+Queue10 age_velocity,95.48,95.48,0.0,True,research-v6/queue-features (3 seeds)
+Queue10 velocity,94.77,94.77,0.0,True,research-v6/queue-features (3 seeds)
+Queue10 pred_remaining (v12 seed-0 rerun),96.39,96.37,0.02,info,v12 queue_variants base
+Queue10 pred_virality (v12 seed-0 rerun),87.35,87.49,0.14,info,v12 queue_variants base
+Queue10 age_velocity (v12 seed-0 rerun),95.48,95.59,0.11,info,v12 queue_variants base
+Queue10 velocity (v12 seed-0 rerun),94.77,94.77,0.0,info,v12 queue_variants base
+Queue10 size_so_far (v12 seed-0 rerun),69.81,69.81,0.0,info,v12 queue_variants base

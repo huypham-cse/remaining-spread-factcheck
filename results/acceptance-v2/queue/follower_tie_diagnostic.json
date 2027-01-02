@@ -1,0 +1,16 @@
+{
+  "input_binding_sha256": "6fb4d7e5bf67cfb7c1a30e30a95d079a6525a786d6abce0e40971cb5c4b07c82",
+  "n": 104545,
+  "distinct_follower_values": 23597,
+  "n_posts_in_follower_ties": 93866,
+  "n_tied_groups": 12918,
+  "max_tied_group": 1059,
+  "n_different_rho_vs_stable_ID_tie_order": 80946,
+  "max_absolute_rho_difference": 0.005031326223157495,
+  "rank_default_sha256": "74a3936769d1b6a8baefd3e02e7bba398ff480302187c9fd1686ebd708577868",
+  "rank_stable_ID_sha256": "c79449598d5a893839910465bab3e93fc39ffc6a4771c0090b5b2f468e26efa4",
+  "interpretation": "Demonstrates nonunique ranks within equal-follower groups. Does not establish that this caused the archive discrepancy; no new outcome replay or primary change.",
+  "default_formula": "argsort(argsort(f))",
+  "diagnostic_variant": "order=lexsort((post_ID,followers)); rank[order]=arange(n)",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}

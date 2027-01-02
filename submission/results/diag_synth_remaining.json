@@ -1,0 +1,2637 @@
+{
+ "seed": 20261119,
+ "structure": "remaining",
+ "sigmas": [
+  0.05,
+  0.1,
+  0.2,
+  0.35,
+  0.5,
+  0.75,
+  1.0,
+  1.5,
+  2.0
+ ],
+ "cells": [
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.03254179223680643,
+   "recovery": 0.9942849079235166
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.03254179223680643,
+   "recovery": 0.9998132353856689
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.03254179223680643,
+   "recovery": 0.995939135965556
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.03254179223680643,
+   "recovery": 0.9982245894363074
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.03164466800067294,
+   "recovery": 0.9975786924939468
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.03164466800067294,
+   "recovery": 0.9979423868312758
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.03164466800067294,
+   "recovery": 0.9959070960106514
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.03164466800067294,
+   "recovery": 0.9984362019254266
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.032556562486332846,
+   "recovery": 0.9977008190832017
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.032556562486332846,
+   "recovery": 0.9938594906989343
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.032556562486332846,
+   "recovery": 0.9981508515815087
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.032556562486332846,
+   "recovery": 0.996957353879374
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.06311622943454798,
+   "recovery": 0.986504424778761
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.06311622943454798,
+   "recovery": 0.9839759639459187
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.06311622943454798,
+   "recovery": 0.9878079500226711
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.06311622943454798,
+   "recovery": 0.9896494482960647
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.06168838619250863,
+   "recovery": 0.9810648251280909
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.06168838619250863,
+   "recovery": 0.9831173147224992
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.06168838619250863,
+   "recovery": 0.986305633364457
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.06168838619250863,
+   "recovery": 0.9902340874515384
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.06405208626175149,
+   "recovery": 0.9863666840497652
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.06405208626175149,
+   "recovery": 0.9917242200523934
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.06405208626175149,
+   "recovery": 0.988207890522638
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.06405208626175149,
+   "recovery": 0.9900231784742518
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.12461071506928269,
+   "recovery": 0.9440564691747392
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.12461071506928269,
+   "recovery": 0.9577972207925889
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.12461071506928269,
+   "recovery": 0.949069339333197
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.12461071506928269,
+   "recovery": 0.9557250345498287
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.13183238914729822,
+   "recovery": 0.9360154394299287
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.13183238914729822,
+   "recovery": 0.9330276934514591
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.13183238914729822,
+   "recovery": 0.9549038158309683
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.13183238914729822,
+   "recovery": 0.9525510450354784
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.12739821215489944,
+   "recovery": 0.9600576019402759
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.12739821215489944,
+   "recovery": 0.935477895776735
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.12739821215489944,
+   "recovery": 0.9499511718749998
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.12739821215489944,
+   "recovery": 0.954422110552764
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.21065877073256367,
+   "recovery": 0.8367437067569556
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.21065877073256367,
+   "recovery": 0.8981702980539213
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.21065877073256367,
+   "recovery": 0.8876598189915244
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.21065877073256367,
+   "recovery": 0.9041680985811773
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.22086057884261173,
+   "recovery": 0.8565541906390919
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.22086057884261173,
+   "recovery": 0.8114513060024217
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.22086057884261173,
+   "recovery": 0.8719192319113135
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.22086057884261173,
+   "recovery": 0.8911940077859357
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.22600376233564745,
+   "recovery": 0.8808281708509945
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.22600376233564745,
+   "recovery": 0.8633455210237662
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.22600376233564745,
+   "recovery": 0.8330071082723807
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.22600376233564745,
+   "recovery": 0.8601074947745595
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.304856647332135,
+   "recovery": 0.5732283464566927
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.304856647332135,
+   "recovery": 0.6466543686064063
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.304856647332135,
+   "recovery": 0.8082732787752941
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.304856647332135,
+   "recovery": 0.7796503156872271
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.30810999712983606,
+   "recovery": 0.8060640732265446
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.30810999712983606,
+   "recovery": 0.7290179670194437
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.30810999712983606,
+   "recovery": 0.7490703694987056
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.30810999712983606,
+   "recovery": 0.8150881901840491
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.3110360960760354,
+   "recovery": 0.7362479326957646
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.3110360960760354,
+   "recovery": 0.6859706362153345
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.3110360960760354,
+   "recovery": 0.7714454451498596
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.3110360960760354,
+   "recovery": 0.8007792569228627
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.4510807617001147,
+   "recovery": 0.3771615516435583
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.4510807617001147,
+   "recovery": 0.282501338727911
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.4510807617001147,
+   "recovery": 0.552992599645129
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.4510807617001147,
+   "recovery": 0.5605387328782813
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.45664084681478184,
+   "recovery": 0.5079849455803073
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.45664084681478184,
+   "recovery": 0.322071466953251
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.45664084681478184,
+   "recovery": 0.3827136460969437
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.45664084681478184,
+   "recovery": 0.61626887031993
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.4361017865615658,
+   "recovery": 0.4338828230928424
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.4361017865615658,
+   "recovery": 0.4602317539282898
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.4361017865615658,
+   "recovery": 0.5181278490406022
+  },
+  {
+   "source": "twitter",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.4361017865615658,
+   "recovery": 0.6580428510618173
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.5800217708665194,
+   "recovery": 0.06859479103573571
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.5800217708665194,
+   "recovery": 0.12766181187233835
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.5800217708665194,
+   "recovery": 0.2957265778974186
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.5800217708665194,
+   "recovery": 0.41430147870227324
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.5823519536014834,
+   "recovery": 0.21328671328671325
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.5823519536014834,
+   "recovery": 0.1375286041189932
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.5823519536014834,
+   "recovery": 0.26313649301947306
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.5823519536014834,
+   "recovery": 0.36852158410798397
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.555375598875959,
+   "recovery": 0.2745423270672073
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.555375598875959,
+   "recovery": 0.28685443830912705
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.555375598875959,
+   "recovery": 0.2829590589673082
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.555375598875959,
+   "recovery": 0.42219920991063575
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.7674112884910755,
+   "recovery": 0.033839657498093895
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.7674112884910755,
+   "recovery": 0.017797981354495698
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.7674112884910755,
+   "recovery": -0.17009988809217888
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.7674112884910755,
+   "recovery": 0.12133601275032939
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.7759187558199228,
+   "recovery": 0.07890869905956113
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.7759187558199228,
+   "recovery": 0.0021596511959578327
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.7759187558199228,
+   "recovery": 0.06481012658227833
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.7759187558199228,
+   "recovery": 0.017077289124261395
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.7536851873561037,
+   "recovery": -0.03631725980808927
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.7536851873561037,
+   "recovery": 0.0001595277977187234
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.7536851873561037,
+   "recovery": -0.06912624143989089
+  },
+  {
+   "source": "twitter",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.7536851873561037,
+   "recovery": 0.00940884075980856
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.8862956664853839,
+   "recovery": -0.010681061215114314
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.8862956664853839,
+   "recovery": -0.05690053970701608
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.8862956664853839,
+   "recovery": -0.06476361625656622
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.8862956664853839,
+   "recovery": -0.09935032483758105
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.8740348291464062,
+   "recovery": -0.050017881775915735
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.8740348291464062,
+   "recovery": 0.004015337867168278
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.8740348291464062,
+   "recovery": -0.047386624430293706
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.8740348291464062,
+   "recovery": -0.04537993920972654
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.8725286313454989,
+   "recovery": -0.026450344149459168
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.8725286313454989,
+   "recovery": 0.031053379338339755
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.8725286313454989,
+   "recovery": -0.1088852399197229
+  },
+  {
+   "source": "twitter",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.8725286313454989,
+   "recovery": -0.07978883357278896
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.026891114441916386,
+   "recovery": 0.9986171837960277
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.026891114441916386,
+   "recovery": 0.9988358891076589
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.026891114441916386,
+   "recovery": 0.9988209920920198
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.026891114441916386,
+   "recovery": 0.9990930228723146
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.026715922893044017,
+   "recovery": 0.9971560521977676
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.026715922893044017,
+   "recovery": 0.998398674765323
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.026715922893044017,
+   "recovery": 0.9981829107766266
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.026715922893044017,
+   "recovery": 0.9989890954890464
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.026667338555650844,
+   "recovery": 0.9967659531629484
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.026667338555650844,
+   "recovery": 0.9995660147554981
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.026667338555650844,
+   "recovery": 0.9988549509060201
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.026667338555650844,
+   "recovery": 0.9992258277054855
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.054223299589250984,
+   "recovery": 0.9879351581185222
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.054223299589250984,
+   "recovery": 0.9911818351548921
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.054223299589250984,
+   "recovery": 0.9946780125477758
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.054223299589250984,
+   "recovery": 0.9948378187318137
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.05408752658350874,
+   "recovery": 0.9964396859751805
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.05408752658350874,
+   "recovery": 0.9900281989456047
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.05408752658350874,
+   "recovery": 0.9964735444447615
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.05408752658350874,
+   "recovery": 0.996479871874009
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.05391952587566766,
+   "recovery": 0.9890520593453885
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.05391952587566766,
+   "recovery": 0.9917304621934743
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.05391952587566766,
+   "recovery": 0.9944593491193278
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.05391952587566766,
+   "recovery": 0.9965533317792795
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.10626332492255001,
+   "recovery": 0.9620651823168764
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.10626332492255001,
+   "recovery": 0.9774724594628051
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.10626332492255001,
+   "recovery": 0.9835213734102721
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.10626332492255001,
+   "recovery": 0.9869838420107722
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.10644398451740145,
+   "recovery": 0.9734443339283039
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.10644398451740145,
+   "recovery": 0.9686798913685204
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.10644398451740145,
+   "recovery": 0.9723991507430995
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.10644398451740145,
+   "recovery": 0.9825071905538827
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.1037915612135149,
+   "recovery": 0.9660097192224624
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.1037915612135149,
+   "recovery": 0.9693074921124182
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.1037915612135149,
+   "recovery": 0.9854601563775015
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.1037915612135149,
+   "recovery": 0.9833796837203175
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.1815444166503467,
+   "recovery": 0.9299068439345196
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.1815444166503467,
+   "recovery": 0.924358075119308
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.1815444166503467,
+   "recovery": 0.9401568303755676
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.1815444166503467,
+   "recovery": 0.944227401320221
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.18706882139317002,
+   "recovery": 0.9311414080546347
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.18706882139317002,
+   "recovery": 0.9276372226841403
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.18706882139317002,
+   "recovery": 0.9452696741347145
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.18706882139317002,
+   "recovery": 0.9507696304474897
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.18659272875966054,
+   "recovery": 0.9127684853002843
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.18659272875966054,
+   "recovery": 0.9291209069284886
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.18659272875966054,
+   "recovery": 0.9461641410870785
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.18659272875966054,
+   "recovery": 0.9526629117925516
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.26531801838329006,
+   "recovery": 0.759222450200906
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.26531801838329006,
+   "recovery": 0.885415386296281
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.26531801838329006,
+   "recovery": 0.8848332706867852
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.26531801838329006,
+   "recovery": 0.9056777270389474
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.25994557473106766,
+   "recovery": 0.8375315024232636
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.25994557473106766,
+   "recovery": 0.8338931004702044
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.25994557473106766,
+   "recovery": 0.8740427818662205
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.25994557473106766,
+   "recovery": 0.9024618452335302
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.2616753246831692,
+   "recovery": 0.8366213517170284
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.2616753246831692,
+   "recovery": 0.850243921891824
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.2616753246831692,
+   "recovery": 0.881185902368727
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.2616753246831692,
+   "recovery": 0.8753153739724913
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.3803325667824502,
+   "recovery": 0.6576723498888065
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.3803325667824502,
+   "recovery": 0.7316788172835116
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.3803325667824502,
+   "recovery": 0.7270508018014221
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.3803325667824502,
+   "recovery": 0.8057312988462967
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.3831110972754094,
+   "recovery": 0.634744635521499
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.3831110972754094,
+   "recovery": 0.7262958574382564
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.3831110972754094,
+   "recovery": 0.7423262471505061
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.3831110972754094,
+   "recovery": 0.8418655518024257
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.3836850990063078,
+   "recovery": 0.7348463880431775
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.3836850990063078,
+   "recovery": 0.657054455445545
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.3836850990063078,
+   "recovery": 0.7469147919856567
+  },
+  {
+   "source": "weibo",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.3836850990063078,
+   "recovery": 0.8015974255646069
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.5000640599622479,
+   "recovery": 0.09824328803447138
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.5000640599622479,
+   "recovery": 0.515204033401607
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.5000640599622479,
+   "recovery": 0.5632544726029146
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.5000640599622479,
+   "recovery": 0.7084417640822285
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.4806449469288189,
+   "recovery": 0.4027491546449511
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.4806449469288189,
+   "recovery": 0.4058365940003722
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.4806449469288189,
+   "recovery": 0.6039619329647631
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.4806449469288189,
+   "recovery": 0.6798463286295144
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.5043794722413828,
+   "recovery": 0.4279654692009156
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.5043794722413828,
+   "recovery": 0.5670033748129938
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.5043794722413828,
+   "recovery": 0.5580786144741848
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.5043794722413828,
+   "recovery": 0.6551816318650305
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.6838313448724498,
+   "recovery": 0.18274263248260272
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.6838313448724498,
+   "recovery": 0.11107789465817126
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.6838313448724498,
+   "recovery": 0.10527546649598767
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.6838313448724498,
+   "recovery": 0.3227796218402701
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.6642935106960559,
+   "recovery": 0.0948828559243232
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.6642935106960559,
+   "recovery": -0.03204821053407534
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.6642935106960559,
+   "recovery": 0.1120977635179773
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.6642935106960559,
+   "recovery": 0.30752220453689394
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.678746646117702,
+   "recovery": 0.176131619873946
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.678746646117702,
+   "recovery": 0.1637746508526915
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.678746646117702,
+   "recovery": 0.1445776268714533
+  },
+  {
+   "source": "weibo",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.678746646117702,
+   "recovery": 0.388256146780201
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.7954566725742105,
+   "recovery": -0.1166565453484191
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.7954566725742105,
+   "recovery": -0.2004594135892783
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.7954566725742105,
+   "recovery": 0.19720034711802784
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.7954566725742105,
+   "recovery": 0.0541119595671045
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.8122869397640489,
+   "recovery": -0.2521993714031486
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.8122869397640489,
+   "recovery": -0.4520183780000152
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.8122869397640489,
+   "recovery": -0.19738987409051398
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.8122869397640489,
+   "recovery": 0.19890162368672384
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.8012395969133443,
+   "recovery": 0.07387981022667357
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.8012395969133443,
+   "recovery": -0.13110862121651362
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.8012395969133443,
+   "recovery": -0.15338938563351392
+  },
+  {
+   "source": "weibo",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.8012395969133443,
+   "recovery": 0.27695300934737554
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.027077930736809877,
+   "recovery": 0.9950276441425325
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.027077930736809877,
+   "recovery": 0.9958132692659276
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.027077930736809877,
+   "recovery": 0.9967929076275687
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.027077930736809877,
+   "recovery": 0.9977405847664711
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.02717962186482125,
+   "recovery": 0.995106489630586
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.02717962186482125,
+   "recovery": 0.9952021140350793
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.02717962186482125,
+   "recovery": 0.9966841687599206
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.02717962186482125,
+   "recovery": 0.9977455293486024
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.02692146719976142,
+   "recovery": 0.9943006628421206
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.02692146719976142,
+   "recovery": 0.9954944971606776
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.02692146719976142,
+   "recovery": 0.9966550885797788
+  },
+  {
+   "source": "x",
+   "sigma": 0.05,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.02692146719976142,
+   "recovery": 0.9977964075910349
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.05432511497214483,
+   "recovery": 0.9796439726638138
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.05432511497214483,
+   "recovery": 0.9821042721145279
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.05432511497214483,
+   "recovery": 0.986919742689434
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.05432511497214483,
+   "recovery": 0.9910924292204839
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.054249311900448294,
+   "recovery": 0.9793902418678198
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.054249311900448294,
+   "recovery": 0.9820716814300194
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.054249311900448294,
+   "recovery": 0.9874213202549044
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.054249311900448294,
+   "recovery": 0.9912821639841991
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.05383122901963567,
+   "recovery": 0.9773522024879967
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.05383122901963567,
+   "recovery": 0.9829624799769991
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.05383122901963567,
+   "recovery": 0.9868901915909304
+  },
+  {
+   "source": "x",
+   "sigma": 0.1,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.05383122901963567,
+   "recovery": 0.9913678286824189
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.1084157791887263,
+   "recovery": 0.9137158147995095
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.1084157791887263,
+   "recovery": 0.9327392782423235
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.1084157791887263,
+   "recovery": 0.9514936460069937
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.1084157791887263,
+   "recovery": 0.9655295521785108
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.1079331466998739,
+   "recovery": 0.9216404920950823
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.1079331466998739,
+   "recovery": 0.9309786588137391
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.1079331466998739,
+   "recovery": 0.9491615168685522
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.1079331466998739,
+   "recovery": 0.9646607778903683
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.10804515952530738,
+   "recovery": 0.9197312018875112
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.10804515952530738,
+   "recovery": 0.9333953126413639
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.10804515952530738,
+   "recovery": 0.9507602808839385
+  },
+  {
+   "source": "x",
+   "sigma": 0.2,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.10804515952530738,
+   "recovery": 0.9658435542396013
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.1879288026930877,
+   "recovery": 0.7549150614095478
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.1879288026930877,
+   "recovery": 0.8102353438797133
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.1879288026930877,
+   "recovery": 0.8555904210866124
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.1879288026930877,
+   "recovery": 0.8973711923097557
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.18775148887806184,
+   "recovery": 0.7590725834824453
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.18775148887806184,
+   "recovery": 0.8074537888663423
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.18775148887806184,
+   "recovery": 0.8559869464577657
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.18775148887806184,
+   "recovery": 0.8987969820098374
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.18793068043026828,
+   "recovery": 0.7625970282397113
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.18793068043026828,
+   "recovery": 0.8160262155354987
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.18793068043026828,
+   "recovery": 0.854195340599483
+  },
+  {
+   "source": "x",
+   "sigma": 0.35,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.18793068043026828,
+   "recovery": 0.8964909477948901
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.2650867520375477,
+   "recovery": 0.551826928967139
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.2650867520375477,
+   "recovery": 0.6494013841358697
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.2650867520375477,
+   "recovery": 0.7210224150383624
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.2650867520375477,
+   "recovery": 0.7993411837539386
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.2654735766347335,
+   "recovery": 0.5784914775279124
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.2654735766347335,
+   "recovery": 0.6641707962898992
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.2654735766347335,
+   "recovery": 0.7210491333051071
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.2654735766347335,
+   "recovery": 0.8013916158858545
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.26620395267952984,
+   "recovery": 0.5762214011956683
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.26620395267952984,
+   "recovery": 0.6474257085204403
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.26620395267952984,
+   "recovery": 0.7228030286882657
+  },
+  {
+   "source": "x",
+   "sigma": 0.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.26620395267952984,
+   "recovery": 0.7988460668258371
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.38643780101421454,
+   "recovery": 0.26049135630430115
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.38643780101421454,
+   "recovery": 0.374447264676167
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.38643780101421454,
+   "recovery": 0.4703490824294699
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.38643780101421454,
+   "recovery": 0.5870692675178563
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.38690504021654515,
+   "recovery": 0.2575745980003301
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.38690504021654515,
+   "recovery": 0.3664447193924497
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.38690504021654515,
+   "recovery": 0.47741259452687707
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.38690504021654515,
+   "recovery": 0.6041401174192009
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.3867887886749731,
+   "recovery": 0.212914690678685
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.3867887886749731,
+   "recovery": 0.35762732686607734
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.3867887886749731,
+   "recovery": 0.47298455990102867
+  },
+  {
+   "source": "x",
+   "sigma": 0.75,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.3867887886749731,
+   "recovery": 0.5937403924411162
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.4988904338655579,
+   "recovery": 0.020164830677699523
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.4988904338655579,
+   "recovery": 0.13496903025820894
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.4988904338655579,
+   "recovery": 0.23929552555159156
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.4988904338655579,
+   "recovery": 0.3450328219831572
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.4984312468024975,
+   "recovery": -0.017073534097791408
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.4984312468024975,
+   "recovery": 0.14410723007440854
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.4984312468024975,
+   "recovery": 0.23507174686118118
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.4984312468024975,
+   "recovery": 0.34872109786801575
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.49721703718269167,
+   "recovery": -0.03699824201582197
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.49721703718269167,
+   "recovery": 0.10633322672896076
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.49721703718269167,
+   "recovery": 0.2230848814337811
+  },
+  {
+   "source": "x",
+   "sigma": 1.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.49721703718269167,
+   "recovery": 0.3571911860940066
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.6838295364820348,
+   "recovery": -0.15988221188846166
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.6838295364820348,
+   "recovery": -0.13301772777707094
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.6838295364820348,
+   "recovery": -0.10463195303183283
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.6838295364820348,
+   "recovery": -0.06968565524930556
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.684469047675285,
+   "recovery": -0.1566735741871708
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.684469047675285,
+   "recovery": -0.15728570909963854
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.684469047675285,
+   "recovery": -0.11309921681957628
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.684469047675285,
+   "recovery": -0.061339852789367266
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.6786903769485831,
+   "recovery": -0.165493144987028
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.6786903769485831,
+   "recovery": -0.14890105999543424
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.6786903769485831,
+   "recovery": -0.11157298765633221
+  },
+  {
+   "source": "x",
+   "sigma": 1.5,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.6786903769485831,
+   "recovery": -0.06083592995971311
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.02,
+   "ratio": 0.8099232900873674,
+   "recovery": -0.11178103347623101
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.05,
+   "ratio": 0.8099232900873674,
+   "recovery": -0.16776066234450893
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.1,
+   "ratio": 0.8099232900873674,
+   "recovery": -0.24620712941053943
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 0,
+   "budget": 0.2,
+   "ratio": 0.8099232900873674,
+   "recovery": -0.3432188316507175
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.02,
+   "ratio": 0.8087231816954521,
+   "recovery": -0.10254429587789214
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.05,
+   "ratio": 0.8087231816954521,
+   "recovery": -0.18209186376707134
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.1,
+   "ratio": 0.8087231816954521,
+   "recovery": -0.2340057984222812
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 1,
+   "budget": 0.2,
+   "ratio": 0.8087231816954521,
+   "recovery": -0.3200379714859333
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.02,
+   "ratio": 0.8070443065217694,
+   "recovery": -0.10026160826859085
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.05,
+   "ratio": 0.8070443065217694,
+   "recovery": -0.17600436060183516
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.1,
+   "ratio": 0.8070443065217694,
+   "recovery": -0.2901248583326647
+  },
+  {
+   "source": "x",
+   "sigma": 2.0,
+   "draw": 2,
+   "budget": 0.2,
+   "ratio": 0.8070443065217694,
+   "recovery": -0.3428279352167188
+  }
+ ],
+ "spearman_all": -0.9750106286329199,
+ "by_ratio_bin": {
+  "0-0.25": {
+   "n": 144,
+   "median_recovery": 0.9820879767722737
+  },
+  "0.25-0.5": {
+   "n": 88,
+   "median_recovery": 0.6470400385634234
+  },
+  "0.5-0.75": {
+   "n": 44,
+   "median_recovery": 0.1541761388620724
+  },
+  "0.75-1": {
+   "n": 48,
+   "median_recovery": -0.06694492884822856
+  },
+  "1-1.5": {
+   "n": 0,
+   "median_recovery": null
+  },
+  "1.5-inf": {
+   "n": 0,
+   "median_recovery": null
+  }
+ },
+ "seconds": 20.7
+}

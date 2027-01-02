@@ -1,0 +1,10 @@
+{
+  "N_n": 33599,
+  "treated": 16429,
+  "control": 17170,
+  "N_ids_sha256": "31ad0271078de1f2b0ab3b07666c656342de42939fb2575b9928862ab2bfbf12",
+  "A_sha256": "34db8fc80fbe36b1d779a8379e5a0354718612702737a5cb2eef9c8183c4fc9f",
+  "propensity_min": 0.10000375514581795,
+  "propensity_max": 0.8999659550212952,
+  "assignment_seed": 20261211
+}

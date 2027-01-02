@@ -1,0 +1,52 @@
+{
+  "source_url": "https://dataverse.harvard.edu/api/access/datafile/12126210",
+  "source_sha256": "35eadd34f843353c9c06f467bdbfdd02564cb9eafd7814c86e101bdf402e9ddf",
+  "prefix_sha256": "ece9cea690a05d8120d4b230ddf1898fcb18873e079be6dbdce753721b8eab57",
+  "prefix_bytes": 67108864,
+  "limits": {
+    "new_compressed_bytes": 536870912,
+    "wall_seconds": 150,
+    "extracted_member_bytes": 268435456
+  },
+  "free_bytes_before": 6979629056,
+  "members": [
+    {
+      "name": "data",
+      "bytes": 0
+    },
+    {
+      "name": "data/tweet_metadata.parquet",
+      "bytes": 24394080
+    },
+    {
+      "name": "data/README.md",
+      "bytes": 787
+    },
+    {
+      "name": "data/cn_effect_output",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20",
+      "bytes": 0
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20/final_treatment_effects.parquet",
+      "bytes": 194909708
+    }
+  ],
+  "selected": [],
+  "full_archive_checksum_verified": false,
+  "bulk_archive_stored": false,
+  "single_connection": true,
+  "status": "bounded_stop_or_error",
+  "error": "FileNotFoundError(2, 'No such file or directory')",
+  "new_compressed_bytes_read": 0,
+  "new_compressed_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "wall_seconds": 0.03100000007543713,
+  "interpretation": "Complete selected member checksum only; archive transport and published full archive MD5 remain unverified. Cached estimated effects are not causal ground truth."
+}

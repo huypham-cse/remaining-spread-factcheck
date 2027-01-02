@@ -1,0 +1,7 @@
+{
+  "source_sha256": "5cf1ff9a6ae5d5e354104862fb921296a01743dd566e99fab06950f95de58272",
+  "population_metadata_clarification": "population.json static_seed_convention says aligned greedy copied across3seeds. Actual checkpoints/log timings show an independent replay at each seed with identical non-model score and common tie seed. Other unchanged full-grid policies are explicitly identity-reused. This wording clarification preserves the original immutable metadata.",
+  "all_shapes_have_validated_invariants": true,
+  "source_and_input_binding_unchanged_after_run": true,
+  "private_model_and_score_files_not_release_artifacts": true
+}

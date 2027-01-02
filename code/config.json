@@ -1,0 +1,13 @@
+{
+ "seed": 20261005,
+ "rho_main": null,
+ "budgets": [0.05, 0.1, 0.2],
+ "n_delay_draws": 40,
+ "n_bootstrap": 200,
+ "n_folds": 5,
+ "delay_scales": [0.03125, 0.0625, 0.125, 0.25, 0.5, 1.0, 2.0],
+ "fixed_delays_hours": [0.5, 1, 2, 4, 8, 16, 32],
+ "copula_correlations": [-0.6, -0.3, 0.0, 0.3, 0.6],
+ "velocity_window_min": 60,
+ "primary_label": "false"
+}

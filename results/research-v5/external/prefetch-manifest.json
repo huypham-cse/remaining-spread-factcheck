@@ -1,0 +1,16 @@
+{
+  "source_url": "https://dataverse.harvard.edu/api/access/datafile/12126210",
+  "source_sha256": "ef2103e6afcd431c48bdc42bfc5254f428b168052f736d3549bd98a6990e13e0",
+  "limits": {
+    "compressed_bytes": 67108864,
+    "wall_seconds": 45,
+    "members": 1500,
+    "extract_bytes": 268435456
+  },
+  "free_bytes_before": 7151792128,
+  "single_connection": true,
+  "bulk_archive_stored": false,
+  "full_external_data_validated": false,
+  "members_seen": [],
+  "selected_files": []
+}

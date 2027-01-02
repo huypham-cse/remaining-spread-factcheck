@@ -1,0 +1,69 @@
+{
+  "source_url": "https://dataverse.harvard.edu/api/access/datafile/12126210",
+  "source_sha256": "ef2103e6afcd431c48bdc42bfc5254f428b168052f736d3549bd98a6990e13e0",
+  "limits": {
+    "compressed_bytes": 67108864,
+    "wall_seconds": 45,
+    "members": 1500,
+    "extract_bytes": 268435456
+  },
+  "free_bytes_before": 7151792128,
+  "single_connection": true,
+  "bulk_archive_stored": false,
+  "full_external_data_validated": false,
+  "members_seen": [
+    {
+      "name": "data",
+      "bytes": 0,
+      "type": "5"
+    },
+    {
+      "name": "data/tweet_metadata.parquet",
+      "bytes": 24394080,
+      "type": "0"
+    },
+    {
+      "name": "data/README.md",
+      "bytes": 787,
+      "type": "0"
+    },
+    {
+      "name": "data/cn_effect_output",
+      "bytes": 0,
+      "type": "5"
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects",
+      "bytes": 0,
+      "type": "5"
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20",
+      "bytes": 0,
+      "type": "5"
+    },
+    {
+      "name": "data/cn_effect_output/treatment_effects/main_embd_20/final_treatment_effects.parquet",
+      "bytes": 194909708,
+      "type": "0"
+    }
+  ],
+  "selected_files": [
+    {
+      "path": "artifact\\work\\research-v5\\external\\selected\\data\\tweet_metadata.parquet",
+      "bytes": 24394080,
+      "sha256": "ef241ca55edee6b59accc392146c29504b7e18d8b2d02c60c9923cee87bfcc44",
+      "complete_member": true
+    }
+  ],
+  "http_status": 206,
+  "content_range": "bytes 0-67108863/2097152000",
+  "redirect_host": "dvn-cloud-iqss.s3.amazonaws.com",
+  "status": "bounded_probe_stopped",
+  "reason": "compressed_byte_budget",
+  "compressed_bytes_read": 67108864,
+  "partial_prefix_sha256": "ece9cea690a05d8120d4b230ddf1898fcb18873e079be6dbdce753721b8eab57",
+  "elapsed_seconds": 11.827999999979511,
+  "extracted_bytes": 24394080,
+  "interpretation": "Bounded first-part probe only; no complete archive checksum or synchronized numerical external validation is claimed. Failure/caps are preserved."
+}
